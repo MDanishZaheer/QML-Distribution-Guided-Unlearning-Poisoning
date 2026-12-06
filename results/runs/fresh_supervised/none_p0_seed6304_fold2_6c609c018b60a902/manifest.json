@@ -1,0 +1,150 @@
+{
+  "artifact_sha256": {
+    "checkpoints/model.json": "bba9d54200c64c5dadab0c11a54e6a497861ac18ac2e325609b1731303306379",
+    "checkpoints/model.npz": "8ab10136f47c03d001722d14241c43ee39ad35e06a1555d4f0ab9ed4a340f49e",
+    "checkpoints/model.resume.json": "debabe2553f4f578ccdf1a5a9ce8ffe6c31138c80e094582c75349bb29f71994",
+    "checkpoints/model.resume.json.receipt.json": "cc4d1cd9164a4a59bef3847dd639ed55587c6aa68cf4e30935582fade6fec494",
+    "classical_models.joblib": "10986154d7be7a4cc4d3ee5a751f0e90e3079aeaa3bf5fb9e2ac21b3e1fc26f9",
+    "config.json": "75188b872cd302716bd4cd558368cccb917a00f51066c6d28f02c50ac5a0ab3e",
+    "features.npz": "c52415706d54cae8f20734b0de26c4d213c9d861f7b4b525c6df06739698bfab",
+    "histories/model.csv": "37c63440d150c14c60427dbc52b2c5c9c67d668c0a82c579e42d51ff5b0c18c4",
+    "history.csv": "e998e55533bfaba85b20ea2838da9f7b1f7650ee6994517e2eb528064e7ccf48",
+    "metrics.json": "4d9d8ffb6af08823cbd9b8d1f2fa279255a15b774c05a88cd677b30972f2bbb6",
+    "predictions.npz": "d02de522cc7bee056d44963927297a44393a661284b1973129228b6a802aaee8",
+    "preprocessing.joblib": "21ed30fc61c45a12e8079df859b06270adaffeee51d142d67d8e48514d5dd279",
+    "preprocessing.json": "6f0235cf80c7982056274c82e74f46ece0e461adc510e14093bf5ec04e8ad608",
+    "provenance.json": "3c62f47480da05ee4e92a6ce32af643ceec1dd340bea74b84fcaa69d7f810447",
+    "resources.json": "5d27e0cbbb49a558b99efe9dc02080c28f6cd013adf73186507efc6571e29a10",
+    "source.zip": "5db5735a3daa950f73f1883cf82462e719a24f994164238b21eae2968fdf26cf",
+    "weights.npz": "72e2385b4afb64e253be3a8843874313fa341128c8d67be17ffe32a3e715b231"
+  },
+  "created_utc": "2026-11-30T09:01:36.153186+00:00",
+  "finished_utc": "2026-11-30T09:15:34.273019+00:00",
+  "identity": {
+    "code_fingerprint": "33e7d93dcd55487c2da052c79771c5a2ebc228bd84a46782cc524e646971032f",
+    "config": {
+      "backend": {
+        "allow_cpu_fallback": true,
+        "circuit_batch_size": 2048,
+        "device": "auto",
+        "ibm_backend_name": null,
+        "max_memory_mb": 3072,
+        "max_parallel_threads": 2,
+        "method": "statevector",
+        "one_qubit_error": 0.0,
+        "optimization_level": 0,
+        "readout_error": 0.0,
+        "shots": null,
+        "two_qubit_error": 0.0,
+        "use_ibm_hardware": false
+      },
+      "circuit": {
+        "ansatz_reps": 3,
+        "entanglement": true,
+        "logit_scale": 1.0,
+        "n_features": 6,
+        "reuploads": 2
+      },
+      "classical_baselines": true,
+      "data": {
+        "fold": 2,
+        "n_folds": 3,
+        "preprocessing": "refit",
+        "seed": 6304,
+        "split_strategy": "stratified_kfold",
+        "test_per_class": null,
+        "train_per_class": 333,
+        "validation_fraction": 0.2
+      },
+      "poison": {
+        "kind": "none",
+        "rate": 0.0
+      },
+      "seed": 6304,
+      "training": {
+        "batch_size": 10,
+        "evaluate_every": 10,
+        "gradient_clip": null,
+        "initialization_std": 0.1,
+        "learning_rate": 0.02,
+        "minimum_learning_rate": 0.001,
+        "patience": null,
+        "steps": 300
+      }
+    },
+    "environment": {
+      "aer_devices": [
+        "CPU"
+      ],
+      "aer_runtime_version": "0.18.4",
+      "nvidia_gpu": "Tesla T4, 15360 MiB, 580.82.07",
+      "packages": {
+        "joblib": "1.6.0",
+        "matplotlib": "3.10.0",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "qiskit": "2.6.2",
+        "qiskit-aer": "0.18.4",
+        "qiskit-ibm-runtime": null,
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3"
+      },
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "qiskit_aer_gpu": null
+    },
+    "forget_class": 2,
+    "fresh_protocol": {
+      "environment": {
+        "aer_devices": [
+          "CPU"
+        ],
+        "aer_runtime_version": "0.18.4",
+        "nvidia_gpu": "Tesla T4, 15360 MiB, 580.82.07",
+        "packages": {
+          "joblib": "1.6.0",
+          "matplotlib": "3.10.0",
+          "numpy": "2.4.6",
+          "pandas": "2.2.3",
+          "qiskit": "2.6.2",
+          "qiskit-aer": "0.18.4",
+          "qiskit-ibm-runtime": null,
+          "scikit-learn": "1.6.1",
+          "scipy": "1.16.3"
+        },
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "python": "3.13.16",
+        "qiskit_aer_gpu": null
+      },
+      "execution": {
+        "circuit_batch_size": 2048,
+        "device": "CPU",
+        "gather_ms": 2,
+        "gpu_parameter_batching": false,
+        "memory_mb": 2842,
+        "runtime_binding": false,
+        "threads": 2,
+        "workers": 3
+      },
+      "input_policy": {
+        "adaptation": "Malik six-qubit angle circuit and class-level forgetting; not amplitude encoding or binary sampling",
+        "angle_scaling": "training-fitted MinMaxScaler [0, pi], clip=True",
+        "eligible_class": 2,
+        "labels_preserved": true,
+        "normalization": "all clean/corrupt inputs divided by 255 then per-record L2 normalized before PCA",
+        "pca": "training-only components recorded in circuit.n_features and preprocessing artifacts; refit policy",
+        "replacement": "full 784-vector, real N(0, 0.1**2), then unit L2 norm",
+        "source": "https://github.com/yutuer21/quantum-machine-unlearning/blob/main/src/datar.py",
+        "version": "real_gaussian_unit_input_v1",
+        "zero_input": "leave a zero vector unchanged"
+      },
+      "protocol_label": "poisoning_mechanisms_six_input_v1_7295ca8b1f37e7e1"
+    },
+    "imported_gold": null,
+    "split_fingerprint": "ff706458e9e5b5d18d9c3b33a6b11bd4280791af6381db4ffde71644ffca92a2",
+    "stage": "supervised_model",
+    "train_fingerprint": "fe664f1ca77686f9a277c5bb86cc1047564bc423342c88a53d0e8e4a804e4c1d",
+    "validation_fingerprint": "5a1bf0ad1726c271f8f80c6f2a3f5641e17b6056eb08703b0cabb1d6b21a6924"
+  },
+  "status": "complete"
+}

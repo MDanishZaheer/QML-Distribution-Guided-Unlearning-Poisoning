@@ -1,0 +1,67 @@
+{
+  "ablation_execution": {
+    "circuit_batch_size": 2048,
+    "device": "CPU",
+    "gather_ms": 2,
+    "gpu_parameter_batching": false,
+    "memory_mb": 2842,
+    "runtime_binding": false,
+    "threads": 2,
+    "workers": 3
+  },
+  "actual_device": "CPU",
+  "actual_method": "statevector",
+  "available_aer_devices": [
+    "CPU"
+  ],
+  "compiled_circuit": {
+    "depth": 74,
+    "operations": {
+      "cx": 56,
+      "ry": 48,
+      "rz": 46,
+      "save_expval": 3
+    },
+    "parameters": 78,
+    "qubits": 6,
+    "two_qubit_gates": 56
+  },
+  "expectation_mode": "exact",
+  "fallback_reason": null,
+  "ibm_job_ids": [],
+  "logit_scale": 1.0,
+  "nominal_trainable_parameters": 72,
+  "original_circuit": {
+    "depth": 74,
+    "operations": {
+      "cx": 56,
+      "ry": 48,
+      "rz": 46
+    },
+    "parameters": 78,
+    "qubits": 6,
+    "two_qubit_gates": 56
+  },
+  "requested": {
+    "allow_cpu_fallback": false,
+    "circuit_batch_size": 2048,
+    "device": "CPU",
+    "ibm_backend_name": null,
+    "max_memory_mb": 2842,
+    "max_parallel_threads": 2,
+    "method": "statevector",
+    "one_qubit_error": 0.0,
+    "optimization_level": 0,
+    "readout_error": 0.0,
+    "shots": null,
+    "two_qubit_error": 0.0,
+    "use_ibm_hardware": false
+  },
+  "resource_scope": "per-model logical requests; physical jobs recorded at study level",
+  "resources": {
+    "circuit_evaluations": 293392,
+    "jobs": 225,
+    "shots": 0
+  },
+  "training_seconds": 512.2576498060002
+}

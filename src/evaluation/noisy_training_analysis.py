@@ -1,4 +1,4 @@
-"""Compare noisy-trained and historical models under matched deployment noise."""
+"""Evaluate this study's new models under matched deployment noise."""
 
 from pathlib import Path
 
@@ -39,7 +39,7 @@ def noisy_training_tables(index_file, root):
             raise ValueError("Duplicate noisy-training deployment evaluation.")
         evaluations[key] = load_arrays(file)
     def select(binding, regime):
-        if regime == "historical":
+        if regime == "noiseless_trained":
             return old[binding["run_id"]], old[binding["reference_id"]]
         if binding["role"] in ("original", "retrained"):
             candidate = index["supervised"].get(binding["run_id"])
@@ -48,13 +48,13 @@ def noisy_training_tables(index_file, root):
         reference = index["supervised"].get(binding["reference_id"])
         return (new[candidate["run"]] if candidate else None, new[reference["run"]] if reference else None)
     def arrays(run, regime, deployment):
-        if (regime == "historical" and deployment == "ideal") or (regime == "noisy_trained" and deployment == "noisy"):
+        if (regime == "noiseless_trained" and deployment == "ideal") or (regime == "noisy_trained" and deployment == "noisy"):
             pred = run["predictions"]
             return {"probabilities": pred["model__test"], "labels": pred["test_labels"], "sample_ids": pred["test_sample_ids"]}
         return evaluations.get((regime, deployment, run["path"].name))
     rows, coverage, targets = [], [], []
     for binding in index["protocol"]["bindings"]:
-        for regime in ("historical", "noisy_trained"):
+        for regime in ("noiseless_trained", "noisy_trained"):
             run, reference = select(binding, regime)
             if run is not None and binding["role"] in ("guided", "uniform"):
                 targets.append({**binding, "training_regime": regime, "run_id": run["path"].name,
@@ -82,7 +82,7 @@ def noisy_training_tables(index_file, root):
     if not summary.empty:
         lookup = {(r.condition, r.fold, r.role, r.training_regime, r.deployment): r for r in summary.itertuples()}
         for r in summary.loc[summary.training_regime == "noisy_trained"].itertuples():
-            baseline = lookup.get((r.condition, r.fold, r.role, "historical", r.deployment))
+            baseline = lookup.get((r.condition, r.fold, r.role, "noiseless_trained", r.deployment))
             if baseline is not None:
                 gains.append({**{key: getattr(r, key) for key in ("condition", "attack", "poison_rate", "role", "deployment", "fold")},
                               **{f"gain_{metric}": getattr(r, metric) - getattr(baseline, metric) for metric in METRICS}})
@@ -93,7 +93,7 @@ def noisy_training_tables(index_file, root):
                        ["condition", "attack", "poison_rate", "role", "deployment"], [f"gain_{m}" for m in METRICS], folds)}
 
 
-def noisy_training_figures(tables, conditions=("clean", "label_flip_50pct", "feature_randomization_50pct")):
+def noisy_training_figures(tables, conditions=("clean", "label_flip_10pct", "feature_randomization_10pct")):
     frame = tables["summary"]
     if frame.empty:
         return {}
@@ -107,7 +107,7 @@ def noisy_training_figures(tables, conditions=("clean", "label_flip_50pct", "fea
         for row_axes, condition in zip(axes, conditions):
             selected = frame[(frame.condition == condition) & (frame.deployment == deployment)]
             for axis, metric in zip(row_axes, ("retained_accuracy", "forget_confidence", "conditional_kl_mean")):
-                for regime, style, label in (("historical", "--", "Noiseless-trained"), ("noisy_trained", "-", "Noisy-trained")):
+                for regime, style, label in (("noiseless_trained", "--", "Noiseless-trained"), ("noisy_trained", "-", "Noisy-trained")):
                     data = selected[selected.training_regime == regime]
                     stats = data.groupby("role")[metric].agg(["mean", "std"]).reindex(colors)
                     axis.errorbar(range(4), stats["mean"], yerr=stats["std"].fillna(0), fmt="o" + style,
@@ -161,6 +161,6 @@ def export_noisy_training(index_file, root, figures=None, *, tables=None, destin
     save_json(destination / "provenance.json", {"protocol": index["protocol"], "complete": index["complete"],
               "completed_model_fits": len(index["supervised"]) + len(index["unlearned"]),
               "planned_model_fits": len(index["protocol"]["plan"]),
-              "comparison": "Historical and noisy-trained checkpoints compared under matched ideal/noisy deployment.",
+              "comparison": "New noiseless-trained and noisy-trained checkpoints compared under matched ideal/noisy deployment.",
               "limitations": "One seed; descriptive fold SD; synthetic noise; exact noisy expectations rather than finite-shot optimization."})
     return destination

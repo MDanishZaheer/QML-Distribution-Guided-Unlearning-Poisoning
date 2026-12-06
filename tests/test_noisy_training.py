@@ -193,11 +193,15 @@ class NoisyTrainingTests(unittest.TestCase):
             self.assertEqual(load_json(progress)["step"], 1)
         self.assertEqual(_read_checkpoint(durable)[0]["step"], 1)
         report = verify_checkpoint_storage(self.root)
-        self.assertTrue(report["verified"]); self.assertFalse(report["runtime_mirror"])
+        self.assertTrue(report["verified"])
+        self.assertTrue(report["runtime_mirror"])
+        self.assertEqual(report["checkpoint_policy"], "model_complete")
+        self.assertIsNone(report["backup_interval_seconds"])
         self.assertEqual(checkpoint_status(self.root), [])
         with self.assertRaises(FileNotFoundError):
             verify_checkpoint_storage(self.root / "missing")
 
+    @patch.dict("os.environ", {"QML_CHECKPOINT_POLICY": "periodic"})
     def test_interrupted_stage_resumes_its_saved_models_and_forced_session_is_separate(self):
         original_fit = training.fit_vqc
         def interrupted_fit(*args, **kwargs):

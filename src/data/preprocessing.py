@@ -24,15 +24,15 @@ class ImagePreprocessor:
     saved with the fitted transformer; it never refits on validation/test data.
     """
 
-    def __init__(self, seed: int = DEFAULT_SEED):
+    def __init__(self, seed: int = DEFAULT_SEED, n_components: int = 4):
         self.seed = seed
-        self.pca = PCA(n_components=4, svd_solver="randomized", random_state=seed)
+        self.pca = PCA(n_components=n_components, svd_solver="randomized", random_state=seed)
         self.scaler = MinMaxScaler(feature_range=(0.0, np.pi), clip=True)
 
     def fit(self, images: np.ndarray, sample_ids=None):
         values = normalize_images(images)
-        if len(values) < 4:
-            raise ValueError("Four-component PCA requires at least four training examples.")
+        if len(values) < self.pca.n_components:
+            raise ValueError("The PCA dimension exceeds the training sample count.")
         components = self.pca.fit_transform(values)
         self.scaler.fit(components)
         self.fit_sample_ids_ = None if sample_ids is None else np.asarray(sample_ids, dtype=str).copy()

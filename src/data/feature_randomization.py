@@ -25,7 +25,7 @@ INPUT_POLICY = {
     "eligible_class": 2, "labels_preserved": True,
     "normalization": "all clean/corrupt inputs divided by 255 then per-record L2 normalized before PCA",
     "zero_input": "leave a zero vector unchanged",
-    "pca": "four components; fit on the model's training records only; original refit policy",
+    "pca": "training-only components recorded in circuit.n_features and preprocessing artifacts; refit policy",
     "angle_scaling": "training-fitted MinMaxScaler [0, pi], clip=True",
     "adaptation": "Malik six-qubit angle circuit and class-level forgetting; not amplitude encoding or binary sampling",
     "source": "https://github.com/yutuer21/quantum-machine-unlearning/blob/main/src/datar.py",
@@ -89,8 +89,8 @@ class UnitInputPreprocessor(ImagePreprocessor):
 
     def fit(self, images, sample_ids=None):
         values = unit_inputs(images)
-        if len(values) < 4:
-            raise ValueError("Four-component PCA requires at least four training examples.")
+        if len(values) < self.pca.n_components:
+            raise ValueError("The PCA dimension exceeds the training sample count.")
         self.scaler.fit(self.pca.fit_transform(values))
         self.fit_sample_ids_ = None if sample_ids is None else np.asarray(sample_ids, dtype=str).copy()
         if self.fit_sample_ids_ is not None and len(self.fit_sample_ids_) != len(values):

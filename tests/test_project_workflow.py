@@ -160,7 +160,7 @@ class ProjectWorkflowTests(unittest.TestCase):
             self.assertEqual(execution.device, "GPU")
             self.assertLess(execution.memory_mb, 6144)
 
-    def test_current_notebook_preserves_review_outputs_and_safe_local_controls(self):
+    def test_current_notebook_has_safe_local_review_controls(self):
         root = Path(__file__).resolve().parents[1]
         notebook = json.loads((root / "main_project.ipynb").read_text(encoding="utf-8"))
         sections, sources = [], []
@@ -168,23 +168,28 @@ class ProjectWorkflowTests(unittest.TestCase):
             source = "".join(cell["source"])
             sources.append(source)
             if cell["cell_type"] == "code":
-                self.assertTrue(cell["execution_count"] is None or isinstance(cell["execution_count"], int))
-                self.assertIsInstance(cell["outputs"], list)
+                self.assertFalse(any(o["output_type"] == "error" for o in cell["outputs"]))
+                if cell["execution_count"] is not None:
+                    review = notebook["metadata"]["qml_saved_review"]
+                    self.assertTrue(review["saved_results_only"])
+                    self.assertFalse(review["experimental_training_performed"])
                 ast.parse(source)
                 self.assertLessEqual(len(source.splitlines()), 28)
             elif source.startswith("## "):
                 sections.append(int(source.split()[1].split(".")[0]))
-        self.assertEqual(sections, list(range(1, 16)))
-        self.assertEqual(notebook["cells"][-1]["source"], [])
+        self.assertEqual(sections, list(range(1, 11)))
         text = "\n".join(sources)
         self.assertNotIn("/content/", text)
         self.assertNotIn("colab", text.lower())
         self.assertIn("SAVED_RESULTS_ONLY = True", text)
-        self.assertIn("SHOW_NOISY_TRAINING_ANALYSIS = True", text)
-        self.assertIn("prepare_aer_noisy_execution", text)
-        for flag in ("RUN_PRIMARY_STUDY", "RUN_ABLATIONS", "RUN_FIXED_WEIGHT_NOISE", "RUN_NOISY_TRAINING",
-                     "FORCE_RETRAIN", "DOWNLOAD_MNIST", "USE_IBM_HARDWARE"):
-            self.assertIn(flag + " = False", text)
+        self.assertIn("workflow.noisy_study", text)
+        self.assertIn("noisy_training_tables(noisy_index, PROJECT_ROOT)", text)
+        controls = next(source for source in sources if source.startswith("SAVED_RESULTS_ONLY"))
+        namespace = {}
+        exec(controls, namespace)
+        for flag, enabled in namespace.items():
+            if flag.startswith(("RUN_", "FORCE_", "DOWNLOAD_")):
+                self.assertFalse(enabled, flag)
 
     def test_export_reuses_loaded_tables_without_reading_predictions_twice(self):
         # A small explicit analysis payload exercises all three export paths.

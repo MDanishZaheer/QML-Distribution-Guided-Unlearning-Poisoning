@@ -18,6 +18,11 @@ METRICS = ("retained_accuracy", "forget_recall", "forget_confidence", "full_kl_m
 
 def study_tables(index_file, root):
     index, summary = load_study(index_file, root)
+    return index, tables_from_summary(index, summary)
+
+
+def tables_from_summary(index, summary):
+    """Aggregate verified rows; duplicate configurations never get extra weight."""
     expected_folds = sorted({int(key.split("_")[1]) for key in index["protocol"]["problems"]})
     groups = ["condition", "parameter", "value"]
     if summary.duplicated(groups + ["fold"]).any():
@@ -57,65 +62,77 @@ def study_tables(index_file, root):
                 coverage.append({"problem": problem, "parameter": parameter, "value": value,
                                  "completed": len(match) == 1,
                                  "run_id": match.iloc[0].run_id if len(match) else None})
-    return index, {"summary": summary, "fold_summary": pd.DataFrame(aggregates),
+    return {"summary": summary, "fold_summary": pd.DataFrame(aggregates),
                    "paired_changes": paired, "paired_fold_summary": pd.DataFrame(changes),
                    "coverage": pd.DataFrame(coverage)}
 
 
 def comparison_figures(tables):
-    """One figure per parameter, plus beta targets; SD is descriptive fold variability."""
+    """Paginate all conditions; SD describes fold variability, not seed uncertainty."""
     summary = tables["summary"]
     if summary.empty:
         return {}
-    conditions = sorted(summary.condition.unique())
     panels = (("retained_accuracy", "Retained accuracy (0/1)"),
               ("forget_recall", "Digit-2 recall"),
               ("forget_confidence", "Mean p(2) on digit 2"),
               ("conditional_kl_mean", "Retained-label KL to retraining"))
     figures = {}
     for parameter, values in SWEEPS.items():
-        figure, axes = plt.subplots(len(conditions), len(panels),
-                                    figsize=(18, 4 * len(conditions)), squeeze=False)
-        for row, condition in enumerate(conditions):
-            selected = summary[(summary.condition == condition) & summary.parameter.isin([parameter, "baseline"])].copy()
-            selected.loc[selected.parameter == "baseline", "value"] = DEFAULTS[parameter]
-            uniform = summary[(summary.condition == condition) & (summary.parameter == "uniform")]
-            for column, (metric, label) in enumerate(panels):
-                axis = axes[row, column]
-                stats = selected.groupby("value")[metric].agg(["mean", "std", "count"]).reindex(values)
-                axis.errorbar(values, stats["mean"], yerr=stats["std"].fillna(0),
-                              marker="o", capsize=3, label="Guided: mean +/- fold SD")
-                if not uniform.empty:
-                    axis.axhline(uniform[metric].mean(), color="tab:orange", linestyle="--", label="Matched uniform mean")
-                baseline_mean = selected[selected.parameter == "baseline"][metric].mean()
-                axis.scatter([DEFAULTS[parameter]], [baseline_mean], marker="*", s=140, color="black", zorder=4,
-                             label="Guided default")
-                if parameter == "regularization":
-                    axis.set_xscale("symlog", linthresh=0.001)
-                axis.set_xticks(values, [f"{value:g}" for value in values])
-                axis.set_xlabel("lambda" if parameter == "regularization" else parameter)
-                axis.set_ylabel(label)
-                axis.set_title(condition.replace("_", " "))
-                axis.grid(alpha=0.2)
-        handles, labels = axes[0, 0].get_legend_handles_labels()
-        figure.legend(handles, labels, loc="lower center", ncol=3)
-        figure.suptitle(f"One-factor ablation: {parameter}; seed 6304; SD is not a confidence interval")
-        figure.tight_layout(rect=(0, 0.07, 1, 0.94))
-        figures[f"ablation_{parameter}"] = figure
-    figure, axes = plt.subplots(1, len(conditions), figsize=(6 * len(conditions), 4), squeeze=False)
-    for axis, condition in zip(axes[0], conditions):
-        selected = summary[(summary.condition == condition) & summary.parameter.isin(["beta", "baseline"])].copy()
-        selected.loc[selected.parameter == "baseline", "value"] = 1.0
-        for digit in (0, 1):
-            stats = selected.groupby("value")[f"target_{digit}"].agg(["mean", "std"]).reindex(SWEEPS["beta"])
-            axis.errorbar(stats.index, stats["mean"], yerr=stats["std"].fillna(0), marker="o", capsize=3,
-                          label=f"Target q({digit})")
-        axis.axhline(0.5, color="grey", linestyle="--", label="Uniform target")
-        axis.set(xlabel="beta", ylabel="Target probability", title=condition.replace("_", " "))
-        axis.legend()
-    figure.suptitle("Guided target sharpness; q(2)=0; means +/- descriptive fold SD")
-    figure.tight_layout()
-    figures["ablation_beta_targets"] = figure
+        tested_conditions = sorted(summary.loc[summary.parameter == parameter, "condition"].unique())
+        for start in range(0, len(tested_conditions), 3):
+            page = tested_conditions[start:start + 3]
+            figure, axes = plt.subplots(len(page), len(panels),
+                                        figsize=(18, 4 * len(page)), squeeze=False)
+            for row, condition in enumerate(page):
+                selected = summary[(summary.condition == condition) & summary.parameter.isin([parameter, "baseline"])].copy()
+                selected.loc[selected.parameter == "baseline", "value"] = DEFAULTS[parameter]
+                uniform = summary[(summary.condition == condition) & (summary.parameter == "uniform")]
+                for column, (metric, label) in enumerate(panels):
+                    axis = axes[row, column]
+                    stats = selected.groupby("value")[metric].agg(["mean", "std", "count"]).reindex(values)
+                    axis.errorbar(values, stats["mean"], yerr=stats["std"].fillna(0),
+                                  marker="o", capsize=3, label="Guided: mean +/- fold SD")
+                    if not uniform.empty:
+                        axis.axhline(uniform[metric].mean(), color="tab:orange", linestyle="--", label="Matched uniform mean")
+                    baseline_mean = selected[selected.parameter == "baseline"][metric].mean()
+                    axis.scatter([DEFAULTS[parameter]], [baseline_mean], marker="*", s=140, color="black", zorder=4,
+                                 label="Guided default")
+                    if parameter == "regularization":
+                        axis.set_xscale("symlog", linthresh=0.001)
+                    axis.set_xticks(values, [f"{value:g}" for value in values])
+                    axis.set_xlabel("lambda" if parameter == "regularization" else parameter)
+                    axis.set_ylabel(label)
+                    counts = ", ".join(f"{value:g}: {int(count)}" for value, count in stats["count"].dropna().items())
+                    axis.set_title(condition.replace("_", " ") + "\nAvailable folds (value: n): " + counts)
+                    axis.grid(alpha=0.2)
+            handles, labels = axes[0, 0].get_legend_handles_labels()
+            figure.legend(handles, labels, loc="lower center", ncol=3)
+            figure.suptitle(f"One-factor ablation: {parameter}; seed 6304; SD is not a confidence interval")
+            figure.tight_layout(rect=(0, 0.07, 1, 0.94))
+            suffix = f"_page_{start // 3 + 1:02d}" if len(tested_conditions) > 3 else ""
+            figures[f"ablation_{parameter}{suffix}"] = figure
+    beta_conditions = sorted(summary.loc[summary.parameter == "beta", "condition"].unique())
+    for start in range(0, len(beta_conditions), 9):
+        page = beta_conditions[start:start + 9]
+        columns = min(3, len(page))
+        rows = (len(page) + columns - 1) // columns
+        figure, axes = plt.subplots(rows, columns, figsize=(6 * columns, 4 * rows), squeeze=False)
+        for axis in axes.flat[len(page):]:
+            axis.set_visible(False)
+        for axis, condition in zip(axes.flat, page):
+            selected = summary[(summary.condition == condition) & summary.parameter.isin(["beta", "baseline"])].copy()
+            selected.loc[selected.parameter == "baseline", "value"] = 1.0
+            for digit in (0, 1):
+                stats = selected.groupby("value")[f"target_{digit}"].agg(["mean", "std"]).reindex(SWEEPS["beta"])
+                axis.errorbar(stats.index, stats["mean"], yerr=stats["std"].fillna(0), marker="o", capsize=3,
+                              label=f"Target q({digit})")
+            axis.axhline(0.5, color="grey", linestyle="--", label="Uniform target")
+            axis.set(xlabel="beta", ylabel="Target probability", title=condition.replace("_", " "))
+            axis.legend()
+        figure.suptitle("Guided target sharpness; q(2)=0; means +/- descriptive fold SD")
+        figure.tight_layout()
+        suffix = f"_page_{start // 9 + 1:02d}" if len(beta_conditions) > 9 else ""
+        figures[f"ablation_beta_targets{suffix}"] = figure
     return figures
 
 

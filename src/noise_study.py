@@ -139,7 +139,7 @@ def benchmark_noise(model, root, *, require_gpu_device=True, candidates=None):
     w = np.broadcast_to(model.run["weights"]["model"], (len(x), model.circuit.n_parameters))
     setting = NoiseSetting("depolarizing", 0.01)
     rows = []
-    with protect_review():
+    with protect_review(allow_inference=True):
         reference = DensityReadoutExecutor(model.circuit, setting, NoiseExecution("CPU", 128, 1)).run(x[:3], w[:3])
         for candidate in candidates:
             row = {**asdict(candidate), "status": "failed"}
@@ -231,7 +231,7 @@ in one parameter-binding batch. Separate weights/features remain aligned.
     save_json(index_file, index)
     densities = {}
     resources = []
-    with protect_review(), GpuMonitor() as monitor:
+    with protect_review(allow_inference=True), GpuMonitor() as monitor:
         try:
             circuits = {fingerprint(model.circuit): model.circuit for model in models.values()}
             for setting in gates:

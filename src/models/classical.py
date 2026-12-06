@@ -1,4 +1,4 @@
-"""Fixed-hyperparameter classical baselines on the same four input features."""
+"""Fixed-hyperparameter classical baselines on the same recorded PCA features."""
 
 import numpy as np
 from sklearn.dummy import DummyClassifier

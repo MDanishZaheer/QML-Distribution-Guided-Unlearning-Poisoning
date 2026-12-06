@@ -1,6 +1,6 @@
 """Serializable settings with legacy-compatible defaults.
 
-Use ``src.fresh_study.base_config()`` for the current registered Phase 1 protocol.
+Use ``src.study_protocol.StudyProtocol().base_config()`` for the new study.
 Saved configurations always record every setting; none are tuned test results.
 """
 
@@ -71,8 +71,11 @@ class CircuitConfig:
     ansatz_reps: int = 3
     entanglement: bool = True
     logit_scale: float = 1.0
+    n_features: int = 4
 
     def __post_init__(self):
+        if self.n_features not in (4, 6):
+            raise ValueError("Use the four-input reference construction or the declared six-input adaptation.")
         if self.reuploads < 1 or self.ansatz_reps < 1 or self.logit_scale <= 0:
             raise ValueError("Circuit repetitions and logit_scale must be positive.")
 

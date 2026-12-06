@@ -123,7 +123,7 @@ class NoiseStudyTests(unittest.TestCase):
 
     def test_all_roles_use_matched_noisy_reference_and_preserve_saved_models(self):
         parents = {file: file.read_bytes() for model in self.models.values() for file in model.run["path"].rglob("*") if file.is_file()}
-        with protect_review():
+        with protect_review(allow_inference=True):
             index_file = run_noise_study(self.review, self.models, self.bindings, self.execution,
                 levels=(0, 0.01), families=("depolarizing", "combined", "readout"), allow_execution=True)
             import src.training

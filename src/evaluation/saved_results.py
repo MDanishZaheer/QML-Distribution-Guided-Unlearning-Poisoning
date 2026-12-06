@@ -30,7 +30,7 @@ def _blocked(*args, **kwargs):
                        "Load the completed result instead; no training has started.")
 
 
-def protect_review():
+def protect_review(*, allow_inference=False):
     """Keep this returned guard alive until kernel restart (or explicitly close it)."""
     targets = [
         "src.checkpoints.CheckpointSession.open", "src.checkpoints.retire_pilot_checkpoints",
@@ -43,7 +43,13 @@ def protect_review():
         "src.experiment_stages.fit_vqc", "src.experiment_stages.unlearn",
         "src.experiment_stages.fit_classical_baselines",
         "src.models.vqc.VQC.predict_proba",
+        "src.data.feature_randomization.UnitInputPreprocessor.fit",
+        "sklearn.decomposition.PCA.fit", "sklearn.decomposition.PCA.fit_transform",
+        "src.training.optimize", "src.unlearning.methods.optimize",
+        "tools.torch_noisy_service.TorchProcess.call",
     ]
+    if not allow_inference:
+        targets.append("src.models.backends.CircuitExecutor.run")
     guard = ExitStack()
     try:
         for target in targets:

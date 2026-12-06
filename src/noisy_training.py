@@ -453,7 +453,7 @@ def run_noisy_training(review, problems, historical, bindings, execution, *, set
                 _evaluation(file, {"input": old.identity(root), "noise": setting, **common}, lambda old=old:
                     {"probabilities": service.model().predict_proba(old.features, old.run["weights"]["model"]),
                      "labels": old.labels, "sample_ids": old.sample_ids})
-                index["evaluations"].append({"regime": "historical", "deployment": "noisy", "run_id": key,
+                index["evaluations"].append({"regime": "noiseless_trained", "deployment": "noisy", "run_id": key,
                     "file": file.relative_to(root).as_posix(), "sha256": artifacts._file_digest(file)})
             # Ideal deployment is evaluated separately without changing any completed fit.
             with NoisyBatchService(problems[0].config.circuit, problems[0].config.backend, execution, NoiseSetting()) as ideal:

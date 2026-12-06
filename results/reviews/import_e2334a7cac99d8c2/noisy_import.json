@@ -1,0 +1,48 @@
+{
+  "active_source_replaced": false,
+  "actual_training_runtime": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda": "13.0",
+    "deterministic_algorithms": true,
+    "device": "cuda:0",
+    "dtype": "complex128/float64",
+    "engine": "torch_exact_density_autograd_v2",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208,
+    "numpy": "2.4.6",
+    "python": "3.13.16",
+    "source": {
+      "src/config.py": "171fbf9aab6bb25d5c5f63c93e360de1da03a27e14de4b63452c14c95f54de1c",
+      "src/models/circuits.py": "62997aaa2a3a65e6e412e1fdf1898481fa94eec5b31b7895e1c71188d7c581e1",
+      "src/models/torch_schedule.py": "672116887bb8bca0e524f1fcbe2cc3996ee4abb95d39652b4c48674d45b8bf76",
+      "tools/torch_density_probe.py": "545382f6eb5fe6883204b9584599e7737d38373c8db2c55932ff6f0d164e3d75",
+      "tools/torch_noisy_service.py": "f7bdf0a7d6d5e8001008b5a8585c538ceabdd4666d8b602e1d9c688c373a145e",
+      "tools/torch_noisy_worker.py": "39d685ab0083bb2d52fb4efef5b52ab0f679fcbbc01c2bff9d0ba89936c60ab6"
+    },
+    "torch": "2.14.1+cu130"
+  },
+  "archive": "Colab-20261206T045425Z-1-001.zip",
+  "archive_sha256": "e2334a7cac99d8c2f90b3ca6910c5e481487063659aa7250f8604f73b58b5e62",
+  "bindings": 324,
+  "complete": true,
+  "copied_files": 6239,
+  "deployment_prediction_files": 570,
+  "files": 6239,
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "optimizer_checkpoints_verified": 285,
+  "original_source": "33e7d93dcd55487c2da052c79771c5a2ebc228bd84a46782cc524e646971032f",
+  "predictions_generated": false,
+  "provenance_preserved": true,
+  "research_training_executed_during_import": false,
+  "source_fingerprint": "55eaeb9cbeff6be08317a9ad4c2c3c76a2870b76bb95c181b5bddd64e7700d66",
+  "source_index_sha256": "a844500d97690704dab73632f64c97365ea4cf1121ba5b4e12f0317648fe0160",
+  "study_index": "results/noisy_training/95e65142cfa0e945/study.json",
+  "supervised": 123,
+  "training_elapsed_seconds": 11888.685239701,
+  "training_engine": "torch_exact_density_autograd_v2",
+  "unlearning": 162
+}

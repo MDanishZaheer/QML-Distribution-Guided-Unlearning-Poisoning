@@ -1,0 +1,36 @@
+{
+  "models": {
+    "model": {
+      "accuracy": 0.7447447447447447,
+      "confusion_matrix": [
+        [
+          95,
+          12,
+          4
+        ],
+        [
+          6,
+          82,
+          23
+        ],
+        [
+          8,
+          32,
+          71
+        ]
+      ],
+      "forget_confidence": 0.3451073659915964,
+      "forget_recall": 0.6396396396396397,
+      "forgotten_mass_on_retained": 0.3274165973769883,
+      "n_forget": 111,
+      "n_retained": 222,
+      "n_samples": 333,
+      "recall_by_class": {
+        "0": 0.8558558558558559,
+        "1": 0.7387387387387387,
+        "2": 0.6396396396396397
+      },
+      "retained_accuracy": 0.7972972972972973
+    }
+  }
+}

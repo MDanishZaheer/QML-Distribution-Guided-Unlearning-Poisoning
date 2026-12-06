@@ -1,7 +1,63 @@
 {
-  "0454b6a43a1ef854584d67c0": {
-    "identity": "85901fa2a7ec808b107be8b69b7892dd3141d5ea07e38bf163b07042c11d5d51",
-    "run": "none_p0_seed6304_fold1_85901fa2a7ec808b",
+  "00dd0b3b5e7d611af9f0c0a8": {
+    "identity": "c29c7be10bb767e349447440f79b7f4b19691da51633e4e17c52421e57c854cd",
+    "run": "none_p0_seed6304_fold1_c29c7be10bb767e3",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.015,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "05b8e37c51a371738bacc01c": {
+    "identity": "283f08a8c082caf1c92a10caebf4bf21892542d97f45974c9546a9ce241fcfb1",
+    "run": "none_p0_seed6304_fold2_283f08a8c082caf1",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.01,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "066f3020a04d62413223a475": {
+    "identity": "865adb6f903594b0b026d278736f32908c91fa011879411d1a5180dc6e14493d",
+    "run": "none_p0_seed6304_fold2_865adb6f903594b0",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.025,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "07b696f02286a508df5f31d0": {
+    "identity": "4595ddf88695de0a00352b491f909064ea02326100d98d0fc7ebcc017419eaa3",
+    "run": "none_p0_seed6304_fold1_4595ddf88695de0a",
     "slot": {
       "fold": 1,
       "poison": {
@@ -9,44 +65,25 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.025,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "poisoned"
+      "role": "retrained_poisoned"
     }
   },
-  "048781323def8c6a29ef137a": {
-    "identity": "73d8389863636b921000c6c641bf224b037755872ea62657104961b6564b7c32",
-    "run": "none_p0_seed6304_fold4_73d8389863636b92",
+  "0ce8a629e3d24717ca471ce2": {
+    "identity": "5f3dad3457d891b0f3bc3936b8126a9013248a5bf41ea7337408ef3a1a96f16b",
+    "run": "none_p0_seed6304_fold1_5f3dad3457d891b0",
     "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.25,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "0bea744f0ff6ce80d5611361": {
-    "identity": "fe6a37cc2b39318cfa69fcca4185e8f4aefe27546e948032c5570ed15ae69809",
-    "run": "none_p0_seed6304_fold3_fe6a37cc2b39318c",
-    "slot": {
-      "fold": 3,
+      "fold": 1,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.035,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -55,8 +92,8 @@
     }
   },
   "0d4093e916e1222127bbb97f": {
-    "identity": "a2ef4c53cff6fcf28c877e9927b10e82a1838179574ddc695a8b37f593296420",
-    "run": "none_p0_seed6304_fold1_a2ef4c53cff6fcf2",
+    "identity": "1c05f2c7861378089ce1088bb84ab63890ff0584c88414dd503df0da389b2baf",
+    "run": "none_p0_seed6304_fold1_1c05f2c786137808",
     "slot": {
       "fold": 1,
       "poison": {
@@ -72,28 +109,27 @@
       "role": "retrained_poisoned"
     }
   },
-  "0d992d3863922c47d351c7a7": {
-    "identity": "f596ae99e5d03054524f94e34cb8fa111dad9fa0d374538f445fd51b4b1c3d93",
-    "run": "none_p0_seed6304_fold4_f596ae99e5d03054",
+  "0e2b0884994e845dfffeb117": {
+    "identity": "371d76be5921ff9e73571c36badf4b79500d4fff6359f9b64b050475f822064b",
+    "run": "none_p0_seed6304_fold1_371d76be5921ff9e",
     "slot": {
-      "fold": 4,
+      "fold": 1,
       "poison": {
         "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
+        "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.05,
+        "rate": 0.08,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "poisoned"
+      "role": "retrained_poisoned"
     }
   },
   "0f921629f6b453025c8a6824": {
-    "identity": "c8ac3a461242e86ffb28dbce6c1175d1acf367c194af0798eb60cecc7bb2ff1a",
-    "run": "none_p0_seed6304_fold0_c8ac3a461242e86f",
+    "identity": "f263bcad3d0ac7047ae99144a0754efcf71f8a775bacff09b36f78e4263cacc2",
+    "run": "none_p0_seed6304_fold0_f263bcad3d0ac704",
     "slot": {
       "fold": 0,
       "poison": {
@@ -110,8 +146,8 @@
     }
   },
   "10507f36431c0f59e80ea911": {
-    "identity": "ff54a9faf68b4facb296a033f83bf54b60e8a4d98132a7f2edb31ae2a097c044",
-    "run": "none_p0_seed6304_fold1_ff54a9faf68b4fac",
+    "identity": "4d5a7abbc2696ff04469b35ea43b509bde4242d950fd1e9fb13c381e9862ab71",
+    "run": "none_p0_seed6304_fold1_4d5a7abbc2696ff0",
     "slot": {
       "fold": 1,
       "poison": {
@@ -127,45 +163,9 @@
       "role": "poisoned"
     }
   },
-  "114540707a9df2bd963f2910": {
-    "identity": "295482c3159f090c4bc2df91e57ff1967a6dc186811bb411e0a80e33b03d86f1",
-    "run": "none_p0_seed6304_fold0_295482c3159f090c",
-    "slot": {
-      "fold": 0,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.05,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "1336f41a4e510374e53f4037": {
-    "identity": "d2129472e147fbbc1ecd097266b681e92f2a4804e0dd92d46d39f271b104faae",
-    "run": "none_p0_seed6304_fold4_d2129472e147fbbc",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.2,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "1369ecb7efcf0000fd02b55b": {
-    "identity": "c62e8c048e593187fe2bdee1bba9e94e4476583ac7bb6212963caa6c97c73270",
-    "run": "none_p0_seed6304_fold1_c62e8c048e593187",
+  "10825f8cac74c0c1b998e022": {
+    "identity": "5075bb1e7468a972072a72acc75f7eb9ecbbde1b4fffcff7d9ac6470289019bc",
+    "run": "none_p0_seed6304_fold1_5075bb1e7468a972",
     "slot": {
       "fold": 1,
       "poison": {
@@ -173,7 +173,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.05,
+        "rate": 0.09,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -181,45 +181,9 @@
       "role": "retrained_poisoned"
     }
   },
-  "18d3efc04bd2ff6b598116d2": {
-    "identity": "18adb3d7ee4ae6e9f63e17adafc968b1d38088bc89c609dd9bee10b7128f32f3",
-    "run": "none_p0_seed6304_fold4_18adb3d7ee4ae6e9",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "none",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.0,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "1a626438fa6fe9e8a4ef0499": {
-    "identity": "9427a3c02da572da9e67e1ca1da49637d993d9ae7f22756b376620e38e390658",
-    "run": "none_p0_seed6304_fold4_9427a3c02da572da",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.25,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "1bb6873140ed8f62235b934c": {
-    "identity": "81568208d0e113a4070ba0adc7bebdc3ea2a211e1fafd59287ceab212e05f698",
-    "run": "none_p0_seed6304_fold0_81568208d0e113a4",
+  "13c6627d07b3b0acb030660d": {
+    "identity": "dc1431c1086c94c655f37384b6a554d8610879d1fa8be6cdba8d0f2ed01bc483",
+    "run": "none_p0_seed6304_fold0_dc1431c1086c94c6",
     "slot": {
       "fold": 0,
       "poison": {
@@ -227,25 +191,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "1db98126b004163e84ce8aed": {
-    "identity": "93ab974e5c008869575f077ac6e9d085d58ce4254360dec7b7df0be8fd6f3b90",
-    "run": "none_p0_seed6304_fold1_93ab974e5c008869",
-    "slot": {
-      "fold": 1,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
+        "rate": 0.025,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -253,9 +199,9 @@
       "role": "retrained_poisoned"
     }
   },
-  "1f952f01527e0cb61301558a": {
-    "identity": "e6c19d70bddd9534b6a59847a5a01a8b25a1c2d79470b7cf02dd88e89599de17",
-    "run": "none_p0_seed6304_fold1_e6c19d70bddd9534",
+  "14507462d44928beeaf4be8a": {
+    "identity": "2dc27da9b22fcb96168489f36e6f3d7572e709676daf11781a36773824c58059",
+    "run": "none_p0_seed6304_fold1_2dc27da9b22fcb96",
     "slot": {
       "fold": 1,
       "poison": {
@@ -264,7 +210,62 @@
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.02,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "1be5feda373a02bc01397ba2": {
+    "identity": "5df3d0aaf7ba191652064e2f17044ec4d37e87b9d5066324e7600a9b79c46cf7",
+    "run": "none_p0_seed6304_fold0_5df3d0aaf7ba1916",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.09,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "1c7131e821aea0c1d0302371": {
+    "identity": "a7ddd84ec6ecac59bc58f39b83374c87e9145a0df6819bbfffb28e0c1f5c8fb0",
+    "run": "none_p0_seed6304_fold2_a7ddd84ec6ecac59",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.07,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "1dd5a4f62b222c414cb79737": {
+    "identity": "65cbec60484d3bc2e3efb5a33d2e80eb8d7a05a41a3d7626bacb8fe1eef13b98",
+    "run": "none_p0_seed6304_fold1_65cbec60484d3bc2",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.08,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -273,8 +274,8 @@
     }
   },
   "2058ae70b7b2edd644949de8": {
-    "identity": "72792008ad257869788c24994ddf7ee12849c243c2df0e82264cf08697b1c090",
-    "run": "none_p0_seed6304_fold0_72792008ad257869",
+    "identity": "8dca62bf8138f666c5d6fd74951fb3233e64c5cc2d25624f590b6faac9710b3a",
+    "run": "none_p0_seed6304_fold0_8dca62bf8138f666",
     "slot": {
       "fold": 0,
       "poison": {
@@ -290,18 +291,35 @@
       "role": "retrained_poisoned"
     }
   },
-  "23d14923b60d6631ddab9fd7": {
-    "identity": "122cdb8bbea59c0e5c372dc5ec434b8d2a2607ef11d56f11d08f11a28fe4b85d",
-    "run": "none_p0_seed6304_fold0_122cdb8bbea59c0e",
+  "20dfed2cf624e2006a9bce80": {
+    "identity": "bc6b728b24dab3082dd38bb09a42de79e1ebffbfee9f7fe50d6df7d81e2ce065",
+    "run": "none_p0_seed6304_fold2_bc6b728b24dab308",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.035,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "239bdf2bb8c9094fef50a3a8": {
+    "identity": "889931cd8f4baad8226bdc0e2254962ecc1adfa8489fb7120c2cf1e1c16672cf",
+    "run": "none_p0_seed6304_fold0_889931cd8f4baad8",
     "slot": {
       "fold": 0,
       "poison": {
         "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
+        "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.01,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -309,53 +327,18 @@
       "role": "poisoned"
     }
   },
-  "269af0b900d2d83662eb10d9": {
-    "identity": "ff42f37cbeb3b25fbe20c380e03b6481b60881f51eb0ac0367828542640b73a2",
-    "run": "none_p0_seed6304_fold4_ff42f37cbeb3b25f",
+  "29ee50f4656e39bcd6f29214": {
+    "identity": "79f3038dbff4e363813a26b78ca5025fd89919d8f0ea347f578d6006d56d6bd1",
+    "run": "none_p0_seed6304_fold2_79f3038dbff4e363",
     "slot": {
-      "fold": 4,
+      "fold": 2,
       "poison": {
         "denominator": "eligible",
-        "kind": "label_flip",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "2827942c96ff0656378cf153": {
-    "identity": "1e9d000546bb2afb7cfc141d25e4d337b26dd5e6790e43370ccf50be5a2c9681",
-    "run": "none_p0_seed6304_fold3_1e9d000546bb2afb",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.5,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "28f449f80429644f45b6d174": {
-    "identity": "da76ec31bd29bdd5b859efc27dc5a1a5f22234a45ca9ab830f4c89ee6780b614",
-    "run": "none_p0_seed6304_fold1_da76ec31bd29bdd5",
-    "slot": {
-      "fold": 1,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
+        "rate": 0.08,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -363,18 +346,17 @@
       "role": "poisoned"
     }
   },
-  "292c5a2e07306efaa0c5a2bb": {
-    "identity": "fad34e0ad3a01e44574feba15730d93926fe67fbc607970f4c934c0c1579b016",
-    "run": "none_p0_seed6304_fold1_fad34e0ad3a01e44",
+  "2ac6a6053d4d11b6ffab9c10": {
+    "identity": "08ff5ce4f2369012ced12fb4359f8b0bf006ec87e3c3db996a96cc59a66787e4",
+    "run": "none_p0_seed6304_fold0_08ff5ce4f2369012",
     "slot": {
-      "fold": 1,
+      "fold": 0,
       "poison": {
         "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
+        "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.4,
+        "rate": 0.045,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -383,8 +365,8 @@
     }
   },
   "2b6736370046253c1bb2ab5f": {
-    "identity": "9ce5099c2f234edbe651293ecf053d4424a00024e1b3503e5e297db274789b21",
-    "run": "none_p0_seed6304_fold1_9ce5099c2f234edb",
+    "identity": "85dba3e3156bedd33e162b3aee468da4e1807a804f347e52f787fd64a0968eb9",
+    "run": "none_p0_seed6304_fold1_85dba3e3156bedd3",
     "slot": {
       "fold": 1,
       "poison": {
@@ -401,27 +383,9 @@
       "role": "poisoned"
     }
   },
-  "2bdd414ff431edd2d199c97c": {
-    "identity": "a945cea1465926598fb600aafaf6f6fbf144b844942dbe15e8d8164d877c24cf",
-    "run": "none_p0_seed6304_fold4_a945cea146592659",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.1,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "2c1419da24fcdd1aa2107270": {
-    "identity": "47c5d40a2ddb473bae263e197c2b3da45b61bb59c0c3fedfcb3a47b33827f547",
-    "run": "none_p0_seed6304_fold0_47c5d40a2ddb473b",
+  "2e7217ccf9156b01578fba34": {
+    "identity": "04db944c218aecd2752282ab1a74b6ca01e798c576722279db8f8a07020ec3ad",
+    "run": "none_p0_seed6304_fold0_04db944c218aecd2",
     "slot": {
       "fold": 0,
       "poison": {
@@ -429,7 +393,61 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.4,
+        "rate": 0.07,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "313ac0e85301a5ed4a9a8288": {
+    "identity": "38c366803d29e32abd636534dd102b258c948664977de75ff96ac9d9e71e1f28",
+    "run": "none_p0_seed6304_fold2_38c366803d29e32a",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.015,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "3299c373b127498617cd9529": {
+    "identity": "3a36169eeff9f0b363221d0cafc6f4ea0d3a528526433c6aaa8f3f774fbcc8b3",
+    "run": "none_p0_seed6304_fold0_3a36169eeff9f0b3",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.06,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "3523425c5b8dc7dabb1acdbf": {
+    "identity": "5925ec9e32d47b664e5f2748841269d4042c008723dd5a7f4b8575e8ced73b27",
+    "run": "none_p0_seed6304_fold2_5925ec9e32d47b66",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.025,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -437,18 +455,72 @@
       "role": "poisoned"
     }
   },
-  "2f3d3650edfd6a8ab4d9fe69": {
-    "identity": "bf1fadfb73c39f28a679d0ee01097a60b0825f355408b1335dc72444cff91570",
-    "run": "none_p0_seed6304_fold2_bf1fadfb73c39f28",
+  "37e96e8dd8ee4733ce72f882": {
+    "identity": "838e18822f7aa4661f3211de418c7de59a2c8134441cb9b253965d1a90867f66",
+    "run": "none_p0_seed6304_fold2_838e18822f7aa466",
     "slot": {
       "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.09,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "38a39af9c455e5e1e984d623": {
+    "identity": "ab57b047f7e3dee4f92fb23a9f66c38c74215ea3b788a3f8d9044473654991c8",
+    "run": "none_p0_seed6304_fold0_ab57b047f7e3dee4",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "38e5c8cd3ec17baf026cd742": {
+    "identity": "292726e66b57e877d4edbbc13efa97b6d4d17e4d26613383a0dfcd1e1b8df35f",
+    "run": "none_p0_seed6304_fold0_292726e66b57e877",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.04,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "3a33df66c6bea6ee8d64ae48": {
+    "identity": "2146896e27d878e60f1d010159214417c768bffd94e611e17dd1a9d8c7a0f7ae",
+    "run": "none_p0_seed6304_fold0_2146896e27d878e6",
+    "slot": {
+      "fold": 0,
       "poison": {
         "denominator": "eligible",
         "gaussian_std": 0.1,
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.3,
+        "rate": 0.09,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -456,9 +528,45 @@
       "role": "poisoned"
     }
   },
-  "3029b801b8126ffa1524ae62": {
-    "identity": "ee06b1fe7c70864cbff89e58653225efe131a8c025739b7e793a5096aca54efe",
-    "run": "none_p0_seed6304_fold1_ee06b1fe7c70864c",
+  "3cf8a40a08092c844040877b": {
+    "identity": "1f084ed924f763cef4cb9c794411cbb288e38c34d3dd17fa8418056fe572455f",
+    "run": "none_p0_seed6304_fold2_1f084ed924f763ce",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.045,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "3e275a639ed0fa665d148032": {
+    "identity": "d14a812a419e63ce68b235c4eb07614e74ddbf7747333f08934d5933ad29c64a",
+    "run": "none_p0_seed6304_fold2_d14a812a419e63ce",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "428aecd5bf9f57295156aeb0": {
+    "identity": "6aafae3eccaf80d9c6cff112426b047c9a19baeac477d53f7eb190c3bcbccf57",
+    "run": "none_p0_seed6304_fold1_6aafae3eccaf80d9",
     "slot": {
       "fold": 1,
       "poison": {
@@ -467,7 +575,7 @@
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.025,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -475,318 +583,9 @@
       "role": "poisoned"
     }
   },
-  "330c35aa1903fa03c35e1e97": {
-    "identity": "a508c77421dfa3dbf51d69032654c4d09029dade841006cb91cdcfbff6294624",
-    "run": "none_p0_seed6304_fold2_a508c77421dfa3db",
-    "slot": {
-      "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "33b38506da2656546157675f": {
-    "identity": "bbcc3924ae4d7929d0e8ae9ed1334b78b712dda57ee4945db9238b00955b040f",
-    "run": "none_p0_seed6304_fold0_bbcc3924ae4d7929",
-    "slot": {
-      "fold": 0,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "33d0696626c0bdf43f085949": {
-    "identity": "039c66702366cab6c50d0b3938b999fb18ab3e268bf8d7a0b6b5152a0428fa13",
-    "run": "none_p0_seed6304_fold4_039c66702366cab6",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.5,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "350205ec4d07d679267ea119": {
-    "identity": "90340db888a7d38f2b7ee45845c273ad02713ff8524fdc21b7d8c9038c735b3d",
-    "run": "none_p0_seed6304_fold4_90340db888a7d38f",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "37d1dc0bc35c98f8840bb2c3": {
-    "identity": "bb8e5fef97c1c3e8ec01ec84bfe1257826f7ea4fa634c328178b5befd0b91cbc",
-    "run": "none_p0_seed6304_fold4_bb8e5fef97c1c3e8",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "37d6df6352d446add345c22e": {
-    "identity": "8ca2a86809ea22628078bf8ada9b5e74b3b5d4f6f3fd9ca8c729fb4254b9289c",
-    "run": "none_p0_seed6304_fold2_8ca2a86809ea2262",
-    "slot": {
-      "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.5,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "38f1273a867a0d0019ebb633": {
-    "identity": "0e3f8575bb0eb7f2072fc7a1cac8bb8dd13f2e7ef21aba3e0550b8027f870b1c",
-    "run": "none_p0_seed6304_fold1_0e3f8575bb0eb7f2",
-    "slot": {
-      "fold": 1,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.25,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "39d351d42ac421be60a2e7f0": {
-    "identity": "f4ee7906d2d4e60ec597ed8c0d0031704a04b6893ca58290557bedced3c71309",
-    "run": "none_p0_seed6304_fold4_f4ee7906d2d4e60e",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "3a6d900d8a9f36223f0b28c1": {
-    "identity": "8e866ad770ad8c8262b12b3eea4d0ba1d68fdcee2b0c9aa2b4f62d15979372d4",
-    "run": "none_p0_seed6304_fold0_8e866ad770ad8c82",
-    "slot": {
-      "fold": 0,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.2,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "3d3bb86c2353898d23201122": {
-    "identity": "311d92735a4bdccb9959d86d6f5c8ee2625a491246373d223af39ffa458727c9",
-    "run": "none_p0_seed6304_fold1_311d92735a4bdccb",
-    "slot": {
-      "fold": 1,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.2,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "419faa7012f1725a8f4b75a2": {
-    "identity": "21ff0aa4298f8a670360ff58588ab0e95eca9120096578f77d8f4a764277798c",
-    "run": "none_p0_seed6304_fold3_21ff0aa4298f8a67",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.05,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "426367c0165f74fdd40af3cf": {
-    "identity": "2e5b550a23c24d1711364f470eaa569c49b8eaaa5a13543c9c2c169aa4bd40ac",
-    "run": "none_p0_seed6304_fold4_2e5b550a23c24d17",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.05,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "4479ab5005d3fbf6e20c89cb": {
-    "identity": "608b15c87a2d0989653beefec0ef19d2377b01e4c517185f93e3e6cffcbeb9ab",
-    "run": "none_p0_seed6304_fold0_608b15c87a2d0989",
-    "slot": {
-      "fold": 0,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "44cf2c60fc9dd796957b3f9e": {
-    "identity": "fd6e39759b572baf45f26a711c5995a7f990a97bd47d797b61b23f332c5f3258",
-    "run": "none_p0_seed6304_fold4_fd6e39759b572baf",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.2,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "4bbdb41cbc7c1ea318fb8946": {
-    "identity": "36e0ad68b76ee477afa77aa1bcfdabb5884a5ad8b7bc0788e137e023418a66e4",
-    "run": "none_p0_seed6304_fold0_36e0ad68b76ee477",
-    "slot": {
-      "fold": 0,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.25,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "4d8f22691a90d3d6e91c681d": {
-    "identity": "a467562cc8bd7380d62e6888437524708684f7aaeefc1e2a72e9b1961f70db52",
-    "run": "none_p0_seed6304_fold2_a467562cc8bd7380",
-    "slot": {
-      "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "4effb47bc60ec880e429e183": {
-    "identity": "032d963eda1f2a9c3f8d0ee5a718d3873cc5bac9f1dcb244279f9b5b24c639ff",
-    "run": "none_p0_seed6304_fold2_032d963eda1f2a9c",
-    "slot": {
-      "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.2,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "4f4181821921654ee11e4233": {
-    "identity": "2f986664132a8fcc452ff7069b9e30df1194b8481e853dc30138671cdbd1b9a3",
-    "run": "none_p0_seed6304_fold1_2f986664132a8fcc",
+  "451d736c1597a2c8c034a7ce": {
+    "identity": "47335d3549083f4492f9d9c47a722df2842350b77a5ceafd55d9a14181a60cc1",
+    "run": "none_p0_seed6304_fold1_47335d3549083f44",
     "slot": {
       "fold": 1,
       "poison": {
@@ -795,7 +594,7 @@
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.07,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -803,17 +602,17 @@
       "role": "poisoned"
     }
   },
-  "50e103575b049edf7e79f17d": {
-    "identity": "218f6f726e695ca094799cde6c06a7db3b2b88cdb762776bd9adfda053a6c1e9",
-    "run": "none_p0_seed6304_fold3_218f6f726e695ca0",
+  "468077116951d6938d7a9fbe": {
+    "identity": "3ba0792b2d2d48308b7c4bfc70177d61553a3a17c462eb15c0b0af00ddafb089",
+    "run": "none_p0_seed6304_fold2_3ba0792b2d2d4830",
     "slot": {
-      "fold": 3,
+      "fold": 2,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.04,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -821,9 +620,83 @@
       "role": "retrained_poisoned"
     }
   },
-  "56525f6f8d79307c95fc6e4d": {
-    "identity": "7c03323d76847f479fdae9ed5b080147abe5bd4bfcc22e6ebdd073ccae734a76",
-    "run": "none_p0_seed6304_fold1_7c03323d76847f47",
+  "468b1a348837815fea336bc1": {
+    "identity": "ad00c42e44006b2c6ae7ebe8a41444d49cb9990f032a25a189f2b8ba5521e71b",
+    "run": "none_p0_seed6304_fold2_ad00c42e44006b2c",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.04,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "48248595fc214e4702fcb9ca": {
+    "identity": "1767544bef81c2687c30bc3a0e9d8343f649751d944f8d4536ee8e457e647536",
+    "run": "none_p0_seed6304_fold2_1767544bef81c268",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.08,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "4836d52240bc8267466fea26": {
+    "identity": "c681c23c7cba6a43b8cc6ca161a788729230758b0e776a61b138e0bb7596cdf7",
+    "run": "none_p0_seed6304_fold2_c681c23c7cba6a43",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.045,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "4ef031fdc36f91602020e380": {
+    "identity": "90b5ed90c82f59702407d5ad749c15b439ee60636a370a6e6d5b4b3272088826",
+    "run": "none_p0_seed6304_fold0_90b5ed90c82f5970",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.035,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "4f6e5565b86ccdbe3f63ec07": {
+    "identity": "30e8bfc6a0262c06c2dee6661344fb82cf25e6f7a88d12683ce299cd09010f17",
+    "run": "none_p0_seed6304_fold1_30e8bfc6a0262c06",
     "slot": {
       "fold": 1,
       "poison": {
@@ -831,45 +704,62 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.03,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "poisoned"
+      "role": "retrained_poisoned"
     }
   },
-  "5a3fc6f61c14a1409ebfc570": {
-    "identity": "2140d2fa81a5209fce94ca6c2d62d6980d7ae3f735b18656a645ea7008a11622",
-    "run": "none_p0_seed6304_fold3_2140d2fa81a5209f",
+  "51b1b55d1832b73d0f90dee2": {
+    "identity": "69fd4c438294e2d1d0ad0e9fed4702c4eb7baf07085f238785fd88dcfc5ff917",
+    "run": "none_p0_seed6304_fold1_69fd4c438294e2d1",
     "slot": {
-      "fold": 3,
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.07,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "52a66f6a5dc966e7211e8b1c": {
+    "identity": "b2fde28b21858aa19ab96a922912710e8b9e24e6b49bef58c0ac0916b3156b16",
+    "run": "none_p0_seed6304_fold1_b2fde28b21858aa1",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.045,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "53c52f55bfb13eb9a12f531f": {
+    "identity": "fb4c4540cf4553caaf64c357b347aa77d4b9896a2028b011efa355905d9b2cc4",
+    "run": "none_p0_seed6304_fold0_fb4c4540cf4553ca",
+    "slot": {
+      "fold": 0,
       "poison": {
         "denominator": "eligible",
         "gaussian_std": 0.1,
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "5d66a5fa88386fc80cd4587b": {
-    "identity": "b99d49da70668fbbc4a9071d32b9616342881f3b23772040a25b2f3c3f84cd4e",
-    "run": "none_p0_seed6304_fold4_b99d49da70668fbb",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.1,
+        "rate": 0.07,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -878,8 +768,8 @@
     }
   },
   "5d75d8c0144990849a09d33c": {
-    "identity": "56a8213c67a61b93319a5466d004794eba8d182ad76c250ccb74aa90659a7f0e",
-    "run": "none_p0_seed6304_fold2_56a8213c67a61b93",
+    "identity": "1ceefa15726ae919919d184aa45d75fae97e9b2757d2d31230cb016b15e4242e",
+    "run": "none_p0_seed6304_fold2_1ceefa15726ae919",
     "slot": {
       "fold": 2,
       "poison": {
@@ -896,54 +786,17 @@
       "role": "poisoned"
     }
   },
-  "5d9953a52bfa394d3931b13e": {
-    "identity": "9500cbf9a5048ca068173a2f2133086a54bb5ca06172083d59bdbfa9cd8259fc",
-    "run": "none_p0_seed6304_fold3_9500cbf9a5048ca0",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "5f606ffc5742198eb3b4a811": {
-    "identity": "f75c9c22c466077d0debaee30b14b651d850f4900fd3c2996b8545b2b1a73e81",
-    "run": "none_p0_seed6304_fold1_f75c9c22c466077d",
+  "5f9885279fdcc5158a0613ee": {
+    "identity": "00c1a86f49febd6a2b48ce81bc291d72144c16944dd6c194a5759d871cc20f0a",
+    "run": "none_p0_seed6304_fold1_00c1a86f49febd6a",
     "slot": {
       "fold": 1,
       "poison": {
         "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "60061fa32b95d55452357eca": {
-    "identity": "eb4f64d17a2763b3253d70c0c6ca9a8b36dc9e29bf9362e0a0261238ccf70db9",
-    "run": "none_p0_seed6304_fold4_eb4f64d17a2763b3",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.015,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -951,17 +804,17 @@
       "role": "retrained_poisoned"
     }
   },
-  "6094fee2c4063ac81b307cd8": {
-    "identity": "1e7707f97d93934ede3b9ba5a6530bb36ede8fc5371030f8833d19b7858d3cbd",
-    "run": "none_p0_seed6304_fold3_1e7707f97d93934e",
+  "607a2ddc34be1aa7d8c13d4b": {
+    "identity": "071c9aa8c86642bda90e8a0868b27c8f043e6f9268cb5bd66926076d3aa61966",
+    "run": "none_p0_seed6304_fold2_071c9aa8c86642bd",
     "slot": {
-      "fold": 3,
+      "fold": 2,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.4,
+        "rate": 0.07,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -969,27 +822,27 @@
       "role": "retrained_poisoned"
     }
   },
-  "60a1d6ac3aec2ac133fca904": {
-    "identity": "6c05401f5f31ed56f16ca0625a4d6ebabdd0c605c98042820cdb525ab0377aa7",
-    "run": "none_p0_seed6304_fold4_6c05401f5f31ed56",
+  "610bb07696d3c8dbd27afeef": {
+    "identity": "e01eb59fb33098cdfd6482a95a1429bbed48a5581a8899ef9733487426a49b9c",
+    "run": "none_p0_seed6304_fold0_e01eb59fb33098cd",
     "slot": {
-      "fold": 4,
+      "fold": 0,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.015,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "poisoned"
+      "role": "retrained_poisoned"
     }
   },
   "61c76fb0942427bdd9a50d70": {
-    "identity": "5a92c7b85c0ff3e1fad8d64f78141f67a83b01be9b20c783aca0b498cb7707ec",
-    "run": "none_p0_seed6304_fold0_5a92c7b85c0ff3e1",
+    "identity": "e911deeba2386a94728dc780d130456f48fdac3b5b91256ab8acdd36db420c90",
+    "run": "none_p0_seed6304_fold0_e911deeba2386a94",
     "slot": {
       "fold": 0,
       "poison": {
@@ -999,6 +852,25 @@
         "patch_size": 3,
         "patch_value": 255.0,
         "rate": 0.1,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "62594b516adad48b4857dbf6": {
+    "identity": "5514b3bf2f938acfe2c607a6a8fe6aca3b390a22b32e77627250a805a246c3b6",
+    "run": "none_p0_seed6304_fold2_5514b3bf2f938acf",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1007,8 +879,8 @@
     }
   },
   "66c31f2ea2fd2ec092af26d9": {
-    "identity": "b9e29e78dc12ec96cfc342709adab992858dbf087916d6dc0a7c1662a443c411",
-    "run": "none_p0_seed6304_fold2_b9e29e78dc12ec96",
+    "identity": "bf4d701fa0632d87b5e1cdbe64549cdd91e70d23ae17e53bb190e2b7fd8bf201",
+    "run": "none_p0_seed6304_fold2_bf4d701fa0632d87",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1024,17 +896,35 @@
       "role": "poisoned"
     }
   },
-  "69afa5346c307d9eb32b5a3e": {
-    "identity": "42db5f48e70be1b0e7816a5d203a2ecd751cc202ffa628e7605254b3cc38f92e",
-    "run": "none_p0_seed6304_fold2_42db5f48e70be1b0",
+  "68587b516bf60827c4fd6d9a": {
+    "identity": "e888503e940133a47de3166e359556484aeef739715ccdab4a73ac7c94dad836",
+    "run": "none_p0_seed6304_fold0_e888503e940133a4",
     "slot": {
-      "fold": 2,
+      "fold": 0,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.06,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "6d424e54a2434baa6f3bcfbe": {
+    "identity": "7b9901ba9de3ee0e40f3a3286957ca07ec8af1c611972eacbff80217111baae8",
+    "run": "none_p0_seed6304_fold0_7b9901ba9de3ee0e",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.08,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1042,9 +932,64 @@
       "role": "retrained_poisoned"
     }
   },
-  "6a411f61a8ebaef86f15cd53": {
-    "identity": "6e49c03478ef347c95a04af2c582c99f55cc7fd54a3b9685f0e82154234fa72e",
-    "run": "none_p0_seed6304_fold0_6e49c03478ef347c",
+  "6ffb02b25953edf14fc67c98": {
+    "identity": "89757496072b31f1f6143ab3d44f7229d9b46a6a6a531fed94e7859671cb1098",
+    "run": "none_p0_seed6304_fold2_89757496072b31f1",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.09,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "7077a657efe7ed71df37eb4b": {
+    "identity": "2808847a6b09ce0b393a3d81ddf95b670d2887f0f2265c3dc1610471f6450aed",
+    "run": "none_p0_seed6304_fold2_2808847a6b09ce0b",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "73fc0f9f8ccc8fad3d2c8df7": {
+    "identity": "efdefc268fc95960a6a3f0adf2b6277d83b2d5fbd615914c3c2202fdf1c784e3",
+    "run": "none_p0_seed6304_fold2_efdefc268fc95960",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.06,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "74a0f57996e59bde176dfe2b": {
+    "identity": "07c761e6fcb722aaa552412b53cb9b6f41ea65d0a8604d0cc0d491b0f1a26870",
+    "run": "none_p0_seed6304_fold0_07c761e6fcb722aa",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1053,7 +998,7 @@
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.4,
+        "rate": 0.025,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1061,73 +1006,18 @@
       "role": "poisoned"
     }
   },
-  "6e9a5734dad14ef362f512e3": {
-    "identity": "e88c9aaa975f14a98cc379af8362ecd71d8b12a894dcb921021fc428996164b1",
-    "run": "none_p0_seed6304_fold3_e88c9aaa975f14a9",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.05,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "78c26923d80384c2d0c4e2d8": {
-    "identity": "c17640c65a50086cdcc4796314b571c503a0f3801777385d227dc729eabea42e",
-    "run": "none_p0_seed6304_fold4_c17640c65a50086c",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "7c1b05c743ec12dd9d5c0181": {
-    "identity": "d5aa80189e25ba1c2ac3547d3f46b0bcaab2e0b87c5317717907db93e00f0336",
-    "run": "none_p0_seed6304_fold1_d5aa80189e25ba1c",
+  "7d7598fa69ee8ee0505bd4ed": {
+    "identity": "e1b467bca12269605c3883d6dac23f504c93f7777e3d4c4c2bfcd71a8b3735a5",
+    "run": "none_p0_seed6304_fold1_e1b467bca1226960",
     "slot": {
       "fold": 1,
       "poison": {
         "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.05,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "7e0b0fdc824e75f0a25f8488": {
-    "identity": "f211752b968fb950544bc2157a3eca29f70f086780f489ca3d9d39716e50c919",
-    "run": "none_p0_seed6304_fold3_f211752b968fb950",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
         "gaussian_std": 0.1,
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.035,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1136,8 +1026,8 @@
     }
   },
   "7eb29b01361d41e455fe40f8": {
-    "identity": "a4438ecb8cfae90501771ccc72a5d00bd70205f6e6222e56bfd2a877b3615d79",
-    "run": "none_p0_seed6304_fold0_a4438ecb8cfae905",
+    "identity": "e2940688e4fe60e78d1e4e3790ca360c032d526003ae005ad187899793c3943d",
+    "run": "none_p0_seed6304_fold0_e2940688e4fe60e7",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1153,27 +1043,65 @@
       "role": "retrained_poisoned"
     }
   },
-  "81ef4893bfd8233da8b4af91": {
-    "identity": "dfc277206555a4f8ae26e330bf9cdf91cbcd0d4fb4140de0837b8721ad7e7cc8",
-    "run": "none_p0_seed6304_fold2_dfc277206555a4f8",
+  "7f3e5fb2f41452b281a0a6e9": {
+    "identity": "83b2cfb236f409980cabde93c9357bd28d5c9bc10a81cf704a56636a98d920b0",
+    "run": "none_p0_seed6304_fold0_83b2cfb236f40998",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.045,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "7fedd7fb8b5fe0d5ea94f7d5": {
+    "identity": "49baa667ce4ecb8dfc155882e245dad305d37f11fe168e673ee7e39879b0edaf",
+    "run": "none_p0_seed6304_fold2_49baa667ce4ecb8d",
     "slot": {
       "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.06,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "81d786dd071e2517360b38e6": {
+    "identity": "de460d1335e6c8b50ad90185f26b83f6305ca8b22acdd746907c72e3fe199e82",
+    "run": "none_p0_seed6304_fold1_de460d1335e6c8b5",
+    "slot": {
+      "fold": 1,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.3,
+        "rate": 0.08,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "retrained_poisoned"
+      "role": "poisoned"
     }
   },
   "888a8b020a52956e06ae3ec8": {
-    "identity": "5ec68c976873497453b8bc72fce39e45a45b15a412d3422109d7c04dc217784a",
-    "run": "none_p0_seed6304_fold2_5ec68c9768734974",
+    "identity": "67f2d5b46dd2e3c06bee74d89697b2d83b791ca3aa6bffaad5391974faeb5311",
+    "run": "none_p0_seed6304_fold2_67f2d5b46dd2e3c0",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1189,17 +1117,17 @@
       "role": "retrained_poisoned"
     }
   },
-  "89e4f10d963e951a4fb503f8": {
-    "identity": "1898cbd228c592a78dc7729d041152f582d4dec28fd0a368ef078d353b861364",
-    "run": "none_p0_seed6304_fold0_1898cbd228c592a7",
+  "889758f79ea4e5114a04e825": {
+    "identity": "7d157a5952d0054cdbe72d5d3e17c5cc36ce06af467a80511c629ce3b927fd56",
+    "run": "none_p0_seed6304_fold1_7d157a5952d0054c",
     "slot": {
-      "fold": 0,
+      "fold": 1,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.01,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1207,9 +1135,45 @@
       "role": "poisoned"
     }
   },
-  "8b5b3ce185421d20a48f1c99": {
-    "identity": "959501761913fce4c717d3c71308a36587e387a9a28f864a77c58a09428e24bc",
-    "run": "none_p0_seed6304_fold2_959501761913fce4",
+  "8c7913dadca5e06761625be6": {
+    "identity": "4de225ed66a6a57ebd60f51d06f9f41d845411524bcdbc59873bc25a9ce1e9b2",
+    "run": "none_p0_seed6304_fold1_4de225ed66a6a57e",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "8db56aee76b7e35e7ef2c1d0": {
+    "identity": "83c6c6a54d5d29eaa10cc9584e8e797b1278c5fe9d740eaa45e223b915853140",
+    "run": "none_p0_seed6304_fold1_83c6c6a54d5d29ea",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.025,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "8dfcc4e8ed24d38c031ec59e": {
+    "identity": "1ef1803a55d5677d12e2e0957d9296037837476b589320f6804a50597e5e6c7b",
+    "run": "none_p0_seed6304_fold2_1ef1803a55d5677d",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1217,7 +1181,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.045,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1225,18 +1189,18 @@
       "role": "retrained_poisoned"
     }
   },
-  "8d209c661c2083da94290fd2": {
-    "identity": "8cfcf30c37e253a3bad155eb6bfc008323f85220744a823a23e170c954b90056",
-    "run": "none_p0_seed6304_fold3_8cfcf30c37e253a3",
+  "8ff3f9dabadb20b6b3a45d0f": {
+    "identity": "e347ad183c0339cbe29951b502172b12b32e07cbc897e5e5d2e1afa589f73b54",
+    "run": "none_p0_seed6304_fold0_e347ad183c0339cb",
     "slot": {
-      "fold": 3,
+      "fold": 0,
       "poison": {
         "denominator": "eligible",
         "gaussian_std": 0.1,
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.01,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1244,17 +1208,18 @@
       "role": "poisoned"
     }
   },
-  "8f54f03b4cc6bb5e7bcc2124": {
-    "identity": "3a4aa65af47624136731054d7a02b2ab9a2b5f04aa0afecdd3ad684bd89dcedb",
-    "run": "none_p0_seed6304_fold4_3a4aa65af4762413",
+  "928d315827d1bc12c711c86d": {
+    "identity": "b8348fc368d6e1b63529077e13fe554fe903187367e24c7e54be291489e2cf7f",
+    "run": "none_p0_seed6304_fold1_b8348fc368d6e1b6",
     "slot": {
-      "fold": 4,
+      "fold": 1,
       "poison": {
         "denominator": "eligible",
-        "kind": "label_flip",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.045,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1262,9 +1227,28 @@
       "role": "poisoned"
     }
   },
-  "90ae6afa9a99323e6243b840": {
-    "identity": "09406e5e308fea3843a6927b0cb557bafe7f25dd8bf418a341ce2ceb8423a827",
-    "run": "none_p0_seed6304_fold1_09406e5e308fea38",
+  "94e745753df1f0cc7649bc76": {
+    "identity": "f3da4eedb0fb84c5dd291ab7570f2b7f46c15b323f80d3254995b792f91e6177",
+    "run": "none_p0_seed6304_fold2_f3da4eedb0fb84c5",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.015,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "9533186627aed734d752ff34": {
+    "identity": "e743787bc2f1271b3251340d391c5f2a1002c5263fa56a33e9deb00de2bbce25",
+    "run": "none_p0_seed6304_fold1_e743787bc2f1271b",
     "slot": {
       "fold": 1,
       "poison": {
@@ -1272,7 +1256,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.015,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1280,9 +1264,28 @@
       "role": "poisoned"
     }
   },
-  "9109a1e3010767b2e665e22a": {
-    "identity": "817efed1ad36e30514179d57e70555d208be74e1773835afddafaaeaa2a43849",
-    "run": "none_p0_seed6304_fold1_817efed1ad36e305",
+  "964651127e01d32cef0de3d9": {
+    "identity": "80fe88af88ec614340c58733ba0727a84b57e980df7bca3c6fd3db6aed04904c",
+    "run": "none_p0_seed6304_fold1_80fe88af88ec6143",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.09,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "9781adb110aaea6e9de43f9f": {
+    "identity": "88baf44a76b71aae8aac5426970a9ca8273973e902f1fe32a88b9ea924707181",
+    "run": "none_p0_seed6304_fold1_88baf44a76b71aae",
     "slot": {
       "fold": 1,
       "poison": {
@@ -1290,7 +1293,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.3,
+        "rate": 0.01,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1298,9 +1301,9 @@
       "role": "retrained_poisoned"
     }
   },
-  "94f880e62949f9988c1e20b4": {
-    "identity": "5c9249ab3d534cb55dd1ee5b63a9f5a3a77af88c8970d617db928c3a88cccc1c",
-    "run": "none_p0_seed6304_fold0_5c9249ab3d534cb5",
+  "97c5e11f11b0475f874385d3": {
+    "identity": "56a8ee60b3e34d3a6f05623695c933021cf58f2e08fea910cf26b946c244d905",
+    "run": "none_p0_seed6304_fold0_56a8ee60b3e34d3a",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1308,7 +1311,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.035,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1316,64 +1319,9 @@
       "role": "retrained_poisoned"
     }
   },
-  "9af7b48db413e583aa990256": {
-    "identity": "ba22887ae4e6472f114b195d3f3bcb77287c06fa21678e7eeff702b0bc734dd6",
-    "run": "none_p0_seed6304_fold4_ba22887ae4e6472f",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "9c4ffeae15cb75ac966cd12d": {
-    "identity": "4ee634d97ff4ce0e7e838207df9124bfda2c488d52a979453d51643e762f8b73",
-    "run": "none_p0_seed6304_fold4_4ee634d97ff4ce0e",
-    "slot": {
-      "fold": 4,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "none",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.0,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "9c9e2e473a8967885cb19237": {
-    "identity": "723886504a8e88db4b40d271c948850daf2f452daee7645388402f9ea01b1f33",
-    "run": "none_p0_seed6304_fold3_723886504a8e88db",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "9e1ac50aac335f8b6eec8e05": {
-    "identity": "350b3205573d9030413a95a8058e9bbb6338f6419d73e79d36d3b1a9ea312396",
-    "run": "none_p0_seed6304_fold1_350b3205573d9030",
+  "9ddb4740af2aa9097767726b": {
+    "identity": "335f8b617d17705fca8d2851c5dee6bfe638afb4903657b480671cb05da55482",
+    "run": "none_p0_seed6304_fold1_335f8b617d17705f",
     "slot": {
       "fold": 1,
       "poison": {
@@ -1381,80 +1329,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "9e3862989ab4ce4c793d287b": {
-    "identity": "1c9be257355217f6bd58f4f3935b1c3ab1e5fa6c5c3b91392baac02c5d315335",
-    "run": "none_p0_seed6304_fold0_1c9be257355217f6",
-    "slot": {
-      "fold": 0,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.25,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "a041e19479fc4f11a7b89a3d": {
-    "identity": "d04e1457d31a5ab68486c60e4ce1346e0dd32420872914e273dcfed90708051f",
-    "run": "none_p0_seed6304_fold3_d04e1457d31a5ab6",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "none",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.0,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "a21c6af0f8746bd1683137c7": {
-    "identity": "19e2c67adfd0190c8eb03cd5541f7147b6c3017417c4d7f9527a2a72b101396d",
-    "run": "none_p0_seed6304_fold3_19e2c67adfd0190c",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "a286660f03eb9a4030dab219": {
-    "identity": "8bd6791c1c88e84ac21f23b5fa62914a6fe2a2428713737772ccda21f037e937",
-    "run": "none_p0_seed6304_fold3_8bd6791c1c88e84a",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.1,
+        "rate": 0.04,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1463,8 +1338,8 @@
     }
   },
   "a364a056f5dfcc6527fd776e": {
-    "identity": "222c0a7016b692536792eedda7127052ea53de2c94f5a000f76f64652257ad42",
-    "run": "none_p0_seed6304_fold1_222c0a7016b69253",
+    "identity": "98c00224af398c3ff6b1cdb5b9c769069cdf3da2d5abd637d94951295bea8bc4",
+    "run": "none_p0_seed6304_fold1_98c00224af398c3f",
     "slot": {
       "fold": 1,
       "poison": {
@@ -1480,11 +1355,83 @@
       "role": "retrained_poisoned"
     }
   },
-  "a702fdf465bcfe327b496ba9": {
-    "identity": "7c07fa43a0881b62a6f7d6ed679c4766d9638557f59b79bc9f33bb772f15abca",
-    "run": "none_p0_seed6304_fold4_7c07fa43a0881b62",
+  "aa5107bee7c8e5414efaab1b": {
+    "identity": "ec7ec1120837c07b9ba4a7e5b3241f4b5a472493480e1a1e73a1bbaf32d4090f",
+    "run": "none_p0_seed6304_fold0_ec7ec1120837c07b",
     "slot": {
-      "fold": 4,
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.015,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "ab1a8ff16854008523e01086": {
+    "identity": "b330eed3a2ae5792e0eeaab3bb1c3bd762f43000b9c4659439ba9fd8dea336ff",
+    "run": "none_p0_seed6304_fold0_b330eed3a2ae5792",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.01,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "ab84a9c62cf53d8c027a0824": {
+    "identity": "2a4e479d427291a1126bf67b94c6c326af6e913ae9d34bbe673778cb76b4e1a1",
+    "run": "none_p0_seed6304_fold0_2a4e479d427291a1",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "ac403cc3b09da4c4013a09a4": {
+    "identity": "d6bb8c40778d45bfeea01a601d875b41672bf343ffd43653298f965d12fadbb1",
+    "run": "none_p0_seed6304_fold0_d6bb8c40778d45bf",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "acbae7bfd443327ed79b6731": {
+    "identity": "70f44148d9156bc23077db048903735de93a73b6c84510767912f51d0ed8062d",
+    "run": "none_p0_seed6304_fold1_70f44148d9156bc2",
+    "slot": {
+      "fold": 1,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
@@ -1498,46 +1445,9 @@
       "role": "poisoned"
     }
   },
-  "a7c3d673941c5b0000aa2259": {
-    "identity": "05f8e59d227a12b68bed64e255b8507ae6a77a23f0e78a0ff7bbe760b8e7b89f",
-    "run": "none_p0_seed6304_fold3_05f8e59d227a12b6",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.3,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "aa99c0c9b13b1670c5dac2b2": {
-    "identity": "55e770685c9697d791980644ced4568f7a4af37cba40c7bc0e8ffed5dcfa9773",
-    "run": "none_p0_seed6304_fold3_55e770685c9697d7",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.1,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "ac652fe528030308e1a1f0c3": {
-    "identity": "07c075ab599b3f9cede65e0928e3232e7126c771c1ba98404a6b71dcedeb36df",
-    "run": "none_p0_seed6304_fold0_07c075ab599b3f9c",
+  "afc24cf78cdd513d312b4ad5": {
+    "identity": "2e2bf8fc0156553a2c637daf832806794adc8206f6b5cd3f0402144305ff396a",
+    "run": "none_p0_seed6304_fold0_2e2bf8fc0156553a",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1546,7 +1456,7 @@
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.08,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1554,9 +1464,83 @@
       "role": "poisoned"
     }
   },
-  "acbae7bfd443327ed79b6731": {
-    "identity": "0a25ed3ef02bf5236fa6355fb204e612ced7c0121e4afe81446d9eba1b281c4b",
-    "run": "none_p0_seed6304_fold1_0a25ed3ef02bf523",
+  "afd0341ba074bd46d7c7728d": {
+    "identity": "df21f983bbcdd3f4a6dcc6b85f4c37fc0fc2bce03cf8ffc1a9083c524926df20",
+    "run": "none_p0_seed6304_fold2_df21f983bbcdd3f4",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "b428ae0f08c390417d139603": {
+    "identity": "1fa9e0dc79f34d66d6dbcee7b5b5508d9e370b01bf03247452c41e84e3584ed9",
+    "run": "none_p0_seed6304_fold0_1fa9e0dc79f34d66",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.08,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "b64927a18847bb973bd735a1": {
+    "identity": "ecc687cee51812a3593687ec5fe79dc16941530c88ede60cc8be7b9020cba2ee",
+    "run": "none_p0_seed6304_fold2_ecc687cee51812a3",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.07,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "b88cede16cb7411cce36db37": {
+    "identity": "3b39ac70a2793f40f16b33f984e6455dddd9fe8773cf6b8f927ef4fb2c47d209",
+    "run": "none_p0_seed6304_fold0_3b39ac70a2793f40",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "ba90da7f26ef85418dad5b1d": {
+    "identity": "c5f246ef9c3e7bdabb6dee238abe864c219db66cd88127eb3d01a6a1a9dfa7ab",
+    "run": "none_p0_seed6304_fold1_c5f246ef9c3e7bda",
     "slot": {
       "fold": 1,
       "poison": {
@@ -1564,108 +1548,17 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.1,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "b0e5bdfc0e716ca4ca2896a4": {
-    "identity": "8c026b27a64a331dc0df615f8ac75bebc623689e3d61c837dba87cf7449680c8",
-    "run": "none_p0_seed6304_fold2_8c026b27a64a331d",
-    "slot": {
-      "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "b350b01ab7388bd29c64e233": {
-    "identity": "b5d0d0e2c32a38b136f085242c40dd0adbefa45a1656e2e3e3aa4c6ad8819ffc",
-    "run": "none_p0_seed6304_fold3_b5d0d0e2c32a38b1",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.035,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
       "role": "retrained_poisoned"
-    }
-  },
-  "b3d181199521322ecd736494": {
-    "identity": "33ffa1292d6d794d6b7ff9ba757d1e9f6accec523fa14305df0251056006bd42",
-    "run": "none_p0_seed6304_fold3_33ffa1292d6d794d",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "b5093cb92379265e53beb68c": {
-    "identity": "88ebd37af71275dea27bf125a672de863ce185ffe99b3f91f9d6a7c8c8207dff",
-    "run": "none_p0_seed6304_fold3_88ebd37af71275de",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.1,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "b66f54e3566a81571e446104": {
-    "identity": "88264414deda30a668b7e958f7a27fae1e505e6a690035a8928b0ea3e97eb1d5",
-    "run": "none_p0_seed6304_fold2_88264414deda30a6",
-    "slot": {
-      "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.05,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
     }
   },
   "baa314cf978983331e2be6f6": {
-    "identity": "0732a409d1bdbd33b4869acd7da1d2dd7a172ee5dc3e1f274164184532a8750d",
-    "run": "none_p0_seed6304_fold2_0732a409d1bdbd33",
+    "identity": "0239e29badd9736dc0ed4f89685b4a333d15a3eb2ff33508642fe45df3dd1322",
+    "run": "none_p0_seed6304_fold2_0239e29badd9736d",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1681,35 +1574,17 @@
       "role": "retrained_poisoned"
     }
   },
-  "bd437a38b17fe4aa01abf6f4": {
-    "identity": "a15856551b435cfd9182c322d00cbf07be2af027eb67b58ca8d570a0a96a6381",
-    "run": "none_p0_seed6304_fold2_a15856551b435cfd",
+  "bc793c645cbabc05d04432b5": {
+    "identity": "b974ef1fad6450838dc569b01985d188dc3b3085ead08f412d2f1e43bd0040a3",
+    "run": "none_p0_seed6304_fold0_b974ef1fad645083",
     "slot": {
-      "fold": 2,
+      "fold": 0,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.05,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "be33e0e03089540a0e8d706a": {
-    "identity": "18722703568126c6055a1c1cb3c730e7a66223b172bfc445f956c34c3cbbcfc6",
-    "run": "none_p0_seed6304_fold3_18722703568126c6",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.05,
+        "rate": 0.07,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1717,18 +1592,238 @@
       "role": "poisoned"
     }
   },
-  "c81c9ff19fe39741904d4f7d": {
-    "identity": "c8fe3dfde80337c32d93f02a040f9e1a51bfb22731e9ff451da60b2680126fa4",
-    "run": "none_p0_seed6304_fold4_c8fe3dfde80337c3",
+  "be5b80a97702165aae8b0613": {
+    "identity": "1f6c7754482096ceb856307a3cefccefa5465c0bc20d8dcf6ffcca350a0eab3c",
+    "run": "none_p0_seed6304_fold0_1f6c7754482096ce",
     "slot": {
-      "fold": 4,
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.04,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "bf418f9afc12eb52c466d57f": {
+    "identity": "4cf311a65fdcdeb0c38fe0a3ab54ea27637510e4baf14bb1295ee96773a45743",
+    "run": "none_p0_seed6304_fold0_4cf311a65fdcdeb0",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.035,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "bfb2d6b72b567ab257eb75a5": {
+    "identity": "d74529ee817c47d8aa18668d0012da9b0a6478a49035d6f7d74dd6869b3e1b33",
+    "run": "none_p0_seed6304_fold1_d74529ee817c47d8",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.045,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c1eaa49d6d0bc97b8c80d6ad": {
+    "identity": "354717df8ec789acc272d1a4e528d7d2409109ed9a8e298ffaed4554dbdd6275",
+    "run": "none_p0_seed6304_fold1_354717df8ec789ac",
+    "slot": {
+      "fold": 1,
       "poison": {
         "denominator": "eligible",
         "gaussian_std": 0.1,
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.01,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c36ca77b852202b9be0bcac3": {
+    "identity": "1fa1fa11b727baca9500291be79cb09ba3df47ccd2eee8fecc8bc64b7efe271f",
+    "run": "none_p0_seed6304_fold0_1fa1fa11b727baca",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.015,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c40a7832eb427b31b75bc2f4": {
+    "identity": "7aff4fef452ba2ee6cc05d36648c2cae2752bed4cd673d93c632fba911ef7a0b",
+    "run": "none_p0_seed6304_fold1_7aff4fef452ba2ee",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.07,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c4568d62525433b3545c14aa": {
+    "identity": "78572346e9fa51863cddcfbc82db17b50c127af46e045f158d1a6df396288d0e",
+    "run": "none_p0_seed6304_fold1_78572346e9fa5186",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c49e92bd3bd3aaf8118a1bdd": {
+    "identity": "e85310cf03e308ba8da118eeb9de89fdbc5e7254bfb2a8044fbbdf9b8af491a8",
+    "run": "none_p0_seed6304_fold1_e85310cf03e308ba",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.09,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c6c27ef1d00261cc6fa36c33": {
+    "identity": "8449323a18519f601615475dbe6eac5cd5235c81c12dbca546614dc6f0241584",
+    "run": "none_p0_seed6304_fold2_8449323a18519f60",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.01,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c80578f99845a97bea2954e4": {
+    "identity": "c733517e6f217a6d8e48ef03198c26fbf0995d5539e288e2ad24a8d29b85f5e0",
+    "run": "none_p0_seed6304_fold2_c733517e6f217a6d",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "c82aa76285dcfc943f358654": {
+    "identity": "26b6d4506f34486918bf530415f73b60e2ae809e40e0e7dadd211f763ce61e8f",
+    "run": "none_p0_seed6304_fold1_26b6d4506f344869",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.06,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "c8c5566d6f20ad500cd86ef5": {
+    "identity": "4338830d19619c43e034ddaa00181ae1df7fa5f90a2d42854c2acc27e7e9382a",
+    "run": "none_p0_seed6304_fold2_4338830d19619c43",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.025,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "cba7a7cca5f1ef243a94f451": {
+    "identity": "590d5c3a842047aefde517a7f87408eec029baf0d897a143b3421ebe7098d3ac",
+    "run": "none_p0_seed6304_fold2_590d5c3a842047ae",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.03,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1737,8 +1832,8 @@
     }
   },
   "cbda49d738913771c401e498": {
-    "identity": "f9e48a86a6c95d0b98276bb13a1921f0444eaeab131e93bf6133781a2635d9d8",
-    "run": "none_p0_seed6304_fold2_f9e48a86a6c95d0b",
+    "identity": "f44678c5b33e693041895b9fd4bb254b419a6ef3b0190ed6e06191517728d045",
+    "run": "none_p0_seed6304_fold2_f44678c5b33e6930",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1754,36 +1849,17 @@
       "role": "poisoned"
     }
   },
-  "d3c59c6189ccdb3a18bb099a": {
-    "identity": "2b9aa8b8e39c628e16a2bda565ea79b1ff1924417ac1652f3d389ca4e74bf8af",
-    "run": "none_p0_seed6304_fold2_2b9aa8b8e39c628e",
+  "d0d0e35e6ea4372b13e99c9e": {
+    "identity": "0ffca1410ec29b683c9d1ea0812592727699bef5bc7a6b5d4e6b425349a0f45c",
+    "run": "none_p0_seed6304_fold2_0ffca1410ec29b68",
     "slot": {
       "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.4,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "d3c956fc247d372fa554ceb0": {
-    "identity": "e27c14d94cf3ef7e6856920d98bea20a7f6c1e3e6fcf90004ccec6e4b2df78ba",
-    "run": "none_p0_seed6304_fold4_e27c14d94cf3ef7e",
-    "slot": {
-      "fold": 4,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.05,
+        "rate": 0.035,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1791,9 +1867,9 @@
       "role": "poisoned"
     }
   },
-  "d3e3d9b81c229f97cee7fa64": {
-    "identity": "37873abc955a8bcbb3da03aed38272aaa40ce0396442a14d473de33e566357a4",
-    "run": "none_p0_seed6304_fold0_37873abc955a8bcb",
+  "d3b985486811de4ddca11c28": {
+    "identity": "f15eab5e887a0cfe7e70f9ae8479270030ae5ba25e2d58982a276b70d257545d",
+    "run": "none_p0_seed6304_fold0_f15eab5e887a0cfe",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1801,17 +1877,55 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.025,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "retrained_poisoned"
+      "role": "poisoned"
+    }
+  },
+  "d44d03a0597b49220d1357c0": {
+    "identity": "3bf2bc3f5d6cd9e29fe7806e2fc353c865542907864e4581c71ae2462b2a58b2",
+    "run": "none_p0_seed6304_fold1_3bf2bc3f5d6cd9e2",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.06,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "d599de070cde932fd4629a80": {
+    "identity": "3047012e42c7f07e548e45d001b38d69bff14a1768b16758b5bfdde2c771b9b1",
+    "run": "none_p0_seed6304_fold0_3047012e42c7f07e",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
     }
   },
   "d6c0126de73d34914de0e02e": {
-    "identity": "bf658bc98cfe74b9ca994cb6af73246337a600705aee6d025d2abf7e053de495",
-    "run": "none_p0_seed6304_fold2_bf658bc98cfe74b9",
+    "identity": "154c96de75085e4a2e950d79f764f7c6977f20a283cc82c99632f9cdd84e2a65",
+    "run": "none_p0_seed6304_fold2_154c96de75085e4a",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1829,8 +1943,8 @@
     }
   },
   "d7ca159db69a3f25d08c5e4b": {
-    "identity": "3a9d03208c2974d87af13b29cdc09bebfa293f007fe70f1cc58380b58a377fc7",
-    "run": "none_p0_seed6304_fold0_3a9d03208c2974d8",
+    "identity": "ee7418f33debf3a6de37a368782cdb6a068fd07a58d878721cdbfe7a3cd18a87",
+    "run": "none_p0_seed6304_fold0_ee7418f33debf3a6",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1839,6 +1953,24 @@
         "patch_size": 3,
         "patch_value": 255.0,
         "rate": 0.0,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "d992d36486170951db3a3181": {
+    "identity": "1ceff5234273b603e531a6804e7f9832abae959f6605c448f87e5413adcbf3bf",
+    "run": "none_p0_seed6304_fold1_1ceff5234273b603",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1847,8 +1979,8 @@
     }
   },
   "da75dc82a274b098f798fbb7": {
-    "identity": "64c53afdcd4d2b281881e85dd41d89be66c700f7797673442f6ae1260222319c",
-    "run": "none_p0_seed6304_fold0_64c53afdcd4d2b28",
+    "identity": "7329fb95dd70593bf73fc23b6d7b2840500942935c88880ff5fe034693a6cdc3",
+    "run": "none_p0_seed6304_fold0_7329fb95dd70593b",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1865,28 +1997,27 @@
       "role": "poisoned"
     }
   },
-  "dcc47204f135dc5801aa5b7f": {
-    "identity": "9db2fb2955900fdcede1aa0826dd8f1b981a0eade5b513c9597b3d1e4baad965",
-    "run": "none_p0_seed6304_fold0_9db2fb2955900fdc",
+  "dda7d0fd1a195b235b9e10cb": {
+    "identity": "49e5d74fde73dfdb5eefbbbe6c4e39ae834b99a31b027edc16ddfd2b5e19ca54",
+    "run": "none_p0_seed6304_fold0_49e5d74fde73dfdb",
     "slot": {
       "fold": 0,
       "poison": {
         "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
+        "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.045,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "poisoned"
+      "role": "retrained_poisoned"
     }
   },
-  "de048bb4255d7154dfe0cf25": {
-    "identity": "4039d4993c8aba484300fd64a2b18d2163049700a7cc366443f1109da29754f9",
-    "run": "none_p0_seed6304_fold2_4039d4993c8aba48",
+  "e03677c820059f1ee056aacd": {
+    "identity": "37582ca44bd115ee197085944454673143ee71ec998e80bc859d482a781eb116",
+    "run": "none_p0_seed6304_fold2_37582ca44bd115ee",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1895,7 +2026,7 @@
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.035,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1903,9 +2034,27 @@
       "role": "poisoned"
     }
   },
-  "e18d13f46a9d74a799126f28": {
-    "identity": "bae61b6bb2e34f3eaf457d13caa2030b5de0e5c3370ef6be6fa3313641ba9f42",
-    "run": "none_p0_seed6304_fold0_bae61b6bb2e34f3e",
+  "e06994c08bc83ea3c8bc7375": {
+    "identity": "8c0e05cc565ec6235143c0f034c1c29f0c5f5735c3aeec67dd906ec6f8925510",
+    "run": "none_p0_seed6304_fold2_8c0e05cc565ec623",
+    "slot": {
+      "fold": 2,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.08,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "poisoned"
+    }
+  },
+  "e27c42e625034df99c064e20": {
+    "identity": "9a7ac1f6c83e049232c0768fd0c8b7f74898b9227c30677181233bab7d1b9631",
+    "run": "none_p0_seed6304_fold0_9a7ac1f6c83e0492",
     "slot": {
       "fold": 0,
       "poison": {
@@ -1913,7 +2062,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.05,
+        "rate": 0.09,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1921,9 +2070,9 @@
       "role": "poisoned"
     }
   },
-  "e1a27718c8724ca236575492": {
-    "identity": "4f5b8d51765ebf90ee6575f2e5a8d4c5f7da31dbea41cd9962c94697e3d405e3",
-    "run": "none_p0_seed6304_fold1_4f5b8d51765ebf90",
+  "e7185dcd44e0c88b10baca01": {
+    "identity": "7aac1a853719bafe7fd838cf47a9ab5a6743c5da146d32c975fc66a6dd52a6bb",
+    "run": "none_p0_seed6304_fold1_7aac1a853719bafe",
     "slot": {
       "fold": 1,
       "poison": {
@@ -1931,7 +2080,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.06,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1939,9 +2088,9 @@
       "role": "retrained_poisoned"
     }
   },
-  "e3b556e35fdb31d24e712e56": {
-    "identity": "2358eeadad50959e40035c5b634f3ba7767f7aebeb8264afea700ce91fa5601d",
-    "run": "none_p0_seed6304_fold2_2358eeadad50959e",
+  "e7743487929830c6e15c0b2b": {
+    "identity": "6c609c018b60a9027663ca712417e03d319ba21909540b067a4e8d947315345a",
+    "run": "none_p0_seed6304_fold2_6c609c018b60a902",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1949,7 +2098,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.5,
+        "rate": 0.015,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -1957,28 +2106,9 @@
       "role": "poisoned"
     }
   },
-  "e4b7a42c8a642ff55aa926cc": {
-    "identity": "a12141b0a03bb52c2e04fff5371fa0105ff78c4b1c48b943c3f4b6655042d173",
-    "run": "none_p0_seed6304_fold2_a12141b0a03bb52c",
-    "slot": {
-      "fold": 2,
-      "poison": {
-        "denominator": "eligible",
-        "gaussian_std": 0.1,
-        "kind": "feature_randomization",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.25,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "e81e226595b909cfd241501c": {
-    "identity": "7f7b8e6c5a48d037f9a19df2fe8fa9eaa12477e9633f57f20aa85fbf6e1774b1",
-    "run": "none_p0_seed6304_fold2_7f7b8e6c5a48d037",
+  "e80f9d7b54974bb4eceaaad2": {
+    "identity": "3b5d94733f709a9ef74880bbb3081db604b1f6ae8342255ce02bc299f8137d77",
+    "run": "none_p0_seed6304_fold2_3b5d94733f709a9e",
     "slot": {
       "fold": 2,
       "poison": {
@@ -1986,35 +2116,17 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.2,
+        "rate": 0.09,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
       },
-      "role": "retrained_poisoned"
+      "role": "poisoned"
     }
   },
-  "e9851d161c8863bc9f476680": {
-    "identity": "70bd597f05dc7b7bb48d31a9de0b657a08312f482a15cc3f70a515b41c59dec9",
-    "run": "none_p0_seed6304_fold3_70bd597f05dc7b7b",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "none",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.0,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "retrained_poisoned"
-    }
-  },
-  "f637e8c6e8ac734efcc9750b": {
-    "identity": "e8e18691ebd8f7f8140a362dd3b533e3b9b686c16b6e846c9f212319cc8e95af",
-    "run": "none_p0_seed6304_fold0_e8e18691ebd8f7f8",
+  "ec4d18262fbf7cad9262d30d": {
+    "identity": "22fdf9b863f4375e41aabd92ea2dc7778569c1d1909be95291710ba607ba514f",
+    "run": "none_p0_seed6304_fold0_22fdf9b863f4375e",
     "slot": {
       "fold": 0,
       "poison": {
@@ -2023,7 +2135,7 @@
         "kind": "feature_randomization",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.3,
+        "rate": 0.06,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -2031,27 +2143,9 @@
       "role": "poisoned"
     }
   },
-  "f9ff562bb2fff9a7348291e9": {
-    "identity": "6a0d8e2fbd596c1f44a2098d37ae6fa95620db404e534015134d5a7a40c0e0a5",
-    "run": "none_p0_seed6304_fold3_6a0d8e2fbd596c1f",
-    "slot": {
-      "fold": 3,
-      "poison": {
-        "denominator": "eligible",
-        "kind": "label_flip",
-        "patch_size": 3,
-        "patch_value": 255.0,
-        "rate": 0.2,
-        "seed": 6304,
-        "source_class": 0,
-        "target_class": 2
-      },
-      "role": "poisoned"
-    }
-  },
-  "fa6ba1d83100923e5ff30d66": {
-    "identity": "02ea6f62bd95d23c5a1270015fa95df435bbd7c835a1c47efd1ae5e31f7c25b3",
-    "run": "none_p0_seed6304_fold2_02ea6f62bd95d23c",
+  "f2c3970098ccde88044b9a18": {
+    "identity": "d9dc5323a4669a9d4c823a65b69028a3413bde9ef7a3b45c4d460fe10e2b105b",
+    "run": "none_p0_seed6304_fold2_d9dc5323a4669a9d",
     "slot": {
       "fold": 2,
       "poison": {
@@ -2059,7 +2153,7 @@
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.06,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -2067,17 +2161,35 @@
       "role": "poisoned"
     }
   },
-  "fe8aef62dc313450f3d646c5": {
-    "identity": "025efbccb6fd43169f7b1078004f9a2b92d204ef42b1a7af9db14995cfa5d464",
-    "run": "none_p0_seed6304_fold3_025efbccb6fd4316",
+  "f38ef9414ff9fc5d19c6b93d": {
+    "identity": "e120da58bc940031f867eba44c604240a5193c2bf4e93c30dc196110864fe5f5",
+    "run": "none_p0_seed6304_fold2_e120da58bc940031",
     "slot": {
-      "fold": 3,
+      "fold": 2,
       "poison": {
         "denominator": "eligible",
         "kind": "label_flip",
         "patch_size": 3,
         "patch_value": 255.0,
-        "rate": 0.25,
+        "rate": 0.01,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "f618d8fc949b05072a77e5ed": {
+    "identity": "9c5d0054f019bfaa6d0877764ba38fd5b281f64b62302f46d6d771aa05db58ce",
+    "run": "none_p0_seed6304_fold0_9c5d0054f019bfaa",
+    "slot": {
+      "fold": 0,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
         "seed": 6304,
         "source_class": 0,
         "target_class": 2
@@ -2085,9 +2197,45 @@
       "role": "poisoned"
     }
   },
+  "fcde6568c47800f0e1a2bcf3": {
+    "identity": "309f6b5c58b0134de76f9362dd745110c719fdb6d1b146da12e8514cbac6f724",
+    "run": "none_p0_seed6304_fold1_309f6b5c58b0134d",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.02,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
+  "ff9f6ff816182e77c17d8ba6": {
+    "identity": "6ec1db14be51982d5c4440c982add2747a87e38ad91ed7f016ac0185d001b076",
+    "run": "none_p0_seed6304_fold1_6ec1db14be51982d",
+    "slot": {
+      "fold": 1,
+      "poison": {
+        "denominator": "eligible",
+        "kind": "label_flip",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.04,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "role": "retrained_poisoned"
+    }
+  },
   "ffaa17641dc7a2ef34d7d9f4": {
-    "identity": "bb94d5b1fe4628b30146bc8c77c5959480308f5e35417002261b171282d24db3",
-    "run": "none_p0_seed6304_fold1_bb94d5b1fe4628b3",
+    "identity": "7000e97a5a2a1d1865ef0196eba5253eed92bf3266004262c0bff514f4fb518c",
+    "run": "none_p0_seed6304_fold1_7000e97a5a2a1d18",
     "slot": {
       "fold": 1,
       "poison": {

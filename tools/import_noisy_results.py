@@ -70,7 +70,11 @@ def _probabilities(arrays, labels, ids, *, key="probabilities"):
 def source_digest(file):
     with ZipFile(file) as archive:
         names = checked_members(archive)
-        paths = sorted(n for n in names if n.startswith("src/") and n.endswith(".py")) + ["requirements.txt"]
+        # Current snapshots bind execution helpers too. Older snapshots contain
+        # only src/; preserve their original fingerprint ordering as well.
+        paths = (sorted(n for n in names if n.startswith("src/") and n.endswith(".py"))
+                 + sorted(n for n in names if n.startswith("tools/") and n.endswith(".py"))
+                 + ["requirements.txt"])
         digest = sha256()
         for name in paths:
             digest.update(name.encode())
@@ -78,7 +82,8 @@ def source_digest(file):
     return digest.hexdigest()
 
 
-def validate_study(staging, project, *, emit=print):
+def validate_study(staging, project, *, emit=print, original=None, folds=(0, 1, 2, 3, 4),
+                   historical_regime="historical"):
     staging, project = Path(staging), Path(project).resolve()
     indexes = list((staging / "results/noisy_training").glob("*/study.json"))
     if len(indexes) != 1:
@@ -88,14 +93,15 @@ def validate_study(staging, project, *, emit=print):
     if not record.get("complete"):
         raise ValueError("An unfinished study is not imported as complete.")
     protocol = record["protocol"]
-    if (protocol["seed"] != DEFAULT_SEED or protocol["training_noise"] != {"family": "combined", "level": .01}
-            or len(record["supervised"]) != 100 or len(record["unlearned"]) != 130):
-        raise ValueError("The completed five-fold noisy protocol/counts differ.")
+    if protocol["seed"] != DEFAULT_SEED or protocol["training_noise"] != {"family": "combined", "level": .01}:
+        raise ValueError("The completed noisy protocol differs.")
     if path.parent.name != artifacts.fingerprint(protocol)[:16]:
         raise ValueError("Study directory differs from its protocol fingerprint.")
-    original = load_completed_study(project, protocol["original_report"], progress=None).select_rates((.05, .1, .2, .3, .4, .5))
+    if original is None:
+        original = load_completed_study(project, protocol["original_report"], progress=None).select_rates((.05, .1, .2, .3, .4, .5))
+    _same(protocol["original_report"], original.report_path.relative_to(project).as_posix(), "original study")
     _same(protocol["original_source"], original.source_fingerprint, "original training source")
-    problems, historical, bindings = noisy_training.load_training_problems(original, (0, 1, 2, 3, 4))
+    problems, historical, bindings = noisy_training.load_training_problems(original, folds)
     _same(protocol["bindings"], bindings.to_dict("records"), "historical condition/model bindings")
     _same(protocol["problems"], [p.key for p in problems], "problem membership")
     _same(protocol["plan"], noisy_training.training_plan(problems).to_dict("records"), "fit budgets")
@@ -115,6 +121,9 @@ def validate_study(staging, project, *, emit=print):
         expected_supervised[p.original["path"].name] = p.original, p.arrays
         expected_supervised[p.reference["path"].name] = p.reference, p.reference_arrays
     _same(sorted(record["supervised"]), sorted(expected_supervised), "supervised problem IDs")
+    _same(sorted(record["unlearned"]), sorted(f"{p.key}_{method}" for p in problems
+                                           for method in ("guided", "uniform")), "unlearning problem IDs")
+    expected_count = len(expected_supervised) + 2 * len(problems)
     runs, source_hashes, manifest_files = {}, set(), []
 
     def read_run(link, stage, arrays, original_prediction):
@@ -153,6 +162,8 @@ def validate_study(staging, project, *, emit=print):
             source_hashes.add(digest)
         manifest_files.append(run["path"] / "manifest.json")
         runs[link] = run
+        if len(runs) % 30 == 0:
+            emit(f"Verified {len(runs)}/{expected_count} noisy manifests and numeric outputs.")
         return run
 
     for key, entry in record["supervised"].items():
@@ -187,9 +198,9 @@ def validate_study(staging, project, *, emit=print):
                                        p.config.unlearning.beta, method)
             np.testing.assert_allclose(run["metrics"]["target"], target, atol=1e-12, rtol=0)
     actual_manifests = {p.resolve() for stage in STAGES for p in (staging / "results/runs" / stage).glob("*/manifest.json")}
-    if actual_manifests != {p.resolve() for p in manifest_files} or len(runs) != 230:
+    if actual_manifests != {p.resolve() for p in manifest_files} or len(runs) != expected_count:
         raise ValueError("Unlinked or missing noisy models in the export.")
-    expected_evaluations = {("historical", "noisy", key) for key in historical}
+    expected_evaluations = {(historical_regime, "noisy", key) for key in historical}
     expected_evaluations |= {("noisy_trained", "ideal", run["path"].name) for run in runs.values()}
     actual_evaluations = set()
     by_name = {run["path"].name: run for run in runs.values()}
@@ -203,7 +214,7 @@ def validate_study(staging, project, *, emit=print):
             raise ValueError("Deployment file leaves the import staging directory.")
         _same(artifacts._file_digest(file), entry["sha256"], "deployment prediction checksum")
         arrays = artifacts.load_arrays(file)
-        if entry["regime"] == "historical":
+        if entry["regime"] == historical_regime:
             old = historical[entry["run_id"]]
             labels, ids = old.labels, old.sample_ids
         else:
@@ -211,9 +222,9 @@ def validate_study(staging, project, *, emit=print):
             labels, ids = pred["test_labels"], pred["test_sample_ids"]
         _probabilities(arrays, labels, ids)
     _same(sorted(actual_evaluations), sorted(expected_evaluations), "complete deployment coverage")
-    emit("Verified 230 model manifests/artifacts, complete update budgets, frozen inputs/teachers, and 460 evaluations.")
+    emit(f"Verified {len(runs)} model bundles, complete update budgets, frozen inputs/teachers, and {len(actual_evaluations)} evaluations.")
     return {"study_index": path.relative_to(staging).as_posix(), "complete": True,
-            "supervised": 100, "unlearning": 130, "deployment_prediction_files": len(actual_evaluations),
+            "supervised": len(expected_supervised), "unlearning": 2 * len(problems), "deployment_prediction_files": len(actual_evaluations),
             "bindings": len(bindings), "folds": sorted({p.fold for p in problems}),
             "training_engine": protocol["execution"]["engine"], "actual_training_runtime": runtime,
             "training_elapsed_seconds": record["elapsed_seconds"], "source_fingerprint": protocol["code_fingerprint"],

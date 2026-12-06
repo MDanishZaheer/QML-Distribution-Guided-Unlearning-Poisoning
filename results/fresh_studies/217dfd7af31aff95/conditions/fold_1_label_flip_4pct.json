@@ -1,0 +1,129 @@
+{
+  "annotated_dataset": "data/annotated/label_flip_p4_985d9070be73a988",
+  "config": {
+    "backend": {
+      "allow_cpu_fallback": true,
+      "circuit_batch_size": 2048,
+      "device": "auto",
+      "ibm_backend_name": null,
+      "max_memory_mb": 3072,
+      "max_parallel_threads": 2,
+      "method": "statevector",
+      "one_qubit_error": 0.0,
+      "optimization_level": 0,
+      "readout_error": 0.0,
+      "shots": null,
+      "two_qubit_error": 0.0,
+      "use_ibm_hardware": false
+    },
+    "circuit": {
+      "ansatz_reps": 3,
+      "entanglement": true,
+      "logit_scale": 1.0,
+      "n_features": 6,
+      "reuploads": 2
+    },
+    "classical_baselines": true,
+    "data": {
+      "fold": 1,
+      "n_folds": 3,
+      "preprocessing": "refit",
+      "seed": 6304,
+      "split_strategy": "stratified_kfold",
+      "test_per_class": null,
+      "train_per_class": 333,
+      "validation_fraction": 0.2
+    },
+    "label_shuffle_control": false,
+    "poison": {
+      "denominator": "eligible",
+      "kind": "label_flip",
+      "patch_size": 3,
+      "patch_value": 255.0,
+      "rate": 0.04,
+      "seed": 6304,
+      "source_class": 0,
+      "target_class": 2
+    },
+    "seed": 6304,
+    "training": {
+      "batch_size": 10,
+      "evaluate_every": 10,
+      "gradient_clip": null,
+      "initialization_std": 0.1,
+      "learning_rate": 0.02,
+      "minimum_learning_rate": 0.001,
+      "patience": null,
+      "steps": 300
+    },
+    "unlearning": {
+      "alpha": 1.0,
+      "anchor_fraction": 0.25,
+      "beta": 1.0,
+      "calibration_size": 32,
+      "forget_class": 2,
+      "forget_definition": "observed",
+      "methods": [
+        "guided",
+        "uniform"
+      ],
+      "regularization": 0.01,
+      "training": {
+        "batch_size": 10,
+        "evaluate_every": 10,
+        "gradient_clip": null,
+        "initialization_std": 0.1,
+        "learning_rate": 0.02,
+        "minimum_learning_rate": 0.001,
+        "patience": null,
+        "steps": 100
+      }
+    }
+  },
+  "input_policy": {
+    "adaptation": "Malik six-qubit angle circuit and class-level forgetting; not amplitude encoding or binary sampling",
+    "angle_scaling": "training-fitted MinMaxScaler [0, pi], clip=True",
+    "eligible_class": 2,
+    "labels_preserved": true,
+    "normalization": "all clean/corrupt inputs divided by 255 then per-record L2 normalized before PCA",
+    "pca": "training-only components recorded in circuit.n_features and preprocessing artifacts; refit policy",
+    "replacement": "full 784-vector, real N(0, 0.1**2), then unit L2 norm",
+    "source": "https://github.com/yutuer21/quantum-machine-unlearning/blob/main/src/datar.py",
+    "version": "real_gaussian_unit_input_v1",
+    "zero_input": "leave a zero vector unchanged"
+  },
+  "models": {
+    "clean": "results/runs/fresh_supervised/none_p0_seed6304_fold1_4d5a7abbc2696ff0",
+    "poisoned": "results/runs/fresh_supervised/none_p0_seed6304_fold1_335f8b617d17705f",
+    "retrained_clean": "results/runs/fresh_supervised/none_p0_seed6304_fold1_98c00224af398c3f",
+    "retrained_poisoned": "results/runs/fresh_supervised/none_p0_seed6304_fold1_6ec1db14be51982d"
+  },
+  "poisoning": {
+    "actual_fraction_all_training": 0.013157894736842105,
+    "actual_fraction_eligible": 0.03932584269662921,
+    "config": {
+      "denominator": "eligible",
+      "kind": "label_flip",
+      "patch_size": 3,
+      "patch_value": 255.0,
+      "rate": 0.04,
+      "seed": 6304,
+      "source_class": 0,
+      "target_class": 2
+    },
+    "eligible_count": 178,
+    "n_training": 532,
+    "observed_fingerprint": "0682274fa94cd5b281bd773b62c46c8573d3bb3a6766c0eea4b127efd7f47a39",
+    "original_fingerprint": "2d1c01399aaa27a4d45509d639da9e9d2b628e41d62dc3fb4e4c265cfb5476fe",
+    "poisoned_count": 7,
+    "rounding": "floor"
+  },
+  "split_fingerprint": "7129cde10594d60414552b139929d7f9656bfdc2aa91a55c7fbb1144764300bf",
+  "split_manifest": "data/splits/split_7129cde10594d604.json",
+  "unlearned": {
+    "clean_guided": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_a229d5bca31eaf77",
+    "clean_uniform": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_6589a84f84b0fe15",
+    "poisoned_guided": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_dcee42842f809ef1",
+    "poisoned_uniform": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_08568d3df48ec070"
+  }
+}

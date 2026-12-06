@@ -1,0 +1,191 @@
+{
+  "artifact_sha256": {
+    "checkpoints/model.json": "73e6f0c83fc48e1f71d36130c6bd8ea2d12a66c44a56fdffeb946575b6024825",
+    "checkpoints/model.npz": "0e636e4853316ee420d4f2ba0d925b8fdb214063d1e87cdae3404fe9658d9921",
+    "checkpoints/model.resume.json": "49887f9f4c8ca96441d46d8329326d28e1db53f84c86d062ca346b067c815dad",
+    "checkpoints/model.resume.json.receipt.json": "9b2d9c5b15792b7d7e33958cc4e39a02cc2b27a509ec46bb4c309bdaa76e9a7e",
+    "config.json": "8857d679895ec408db4055db4c004f06be3a6a0c9221be6c523ec3ed2aaff33a",
+    "features.npz": "58e3b53b2e6d9fd7633c1df1f67911a38b9699cc81db5ddd0c5bd0bdf09023d1",
+    "histories/model.csv": "4a04c816bcd3f0a8c7d9bb2d9cd95e0527d46f1161cebd0173931de2b235191c",
+    "history.csv": "b10d77cb7f47a8f9aa1ddcdb89a9027274049334658b6cac064fe3cef8e3c698",
+    "metrics.json": "714bfc4a9004375c9df9d70bfd2b843cc25f3dc28f29af145c095c0afb236f99",
+    "predictions.npz": "7a2b0b0f3a3ceddc5b106465d324b29b91d83623bdd666903e0ff196165eaec2",
+    "preprocessing.joblib": "6c52d72989e052ca1bdaab1a34a8d22fb86110148efe84ce89712712ec5529b9",
+    "preprocessing.json": "338830119c3870b9579f9a06acc7091feccab716857c3f38a017e14380fd1ccc",
+    "provenance.json": "b1165b494b0434b58abe3ddbb266e3c83bfca7d1533abfcc859e859a81617bdb",
+    "resources.json": "2a48e168e562299e30c1d521092828699d89eb8dce1861abcd17fabfd316e283",
+    "source.zip": "f1b4ba90f077bd39ebb1b2e955b0a06f34aed533cef623c9bf192d660f36addf",
+    "training_references.json": "55f5e2be76543d10e74d081176886cfa661017dba436fbf3931f47bbf3afd105",
+    "weights.npz": "8da35b98e1689de1fa75d82d153a8e2c82937f41b768b179afdeabd7d884b7d8"
+  },
+  "created_utc": "2026-12-05T20:10:42.415127+00:00",
+  "finished_utc": "2026-12-05T20:13:13.431782+00:00",
+  "identity": {
+    "code_fingerprint": "55eaeb9cbeff6be08317a9ad4c2c3c76a2870b76bb95c181b5bddd64e7700d66",
+    "config": {
+      "backend": {
+        "allow_cpu_fallback": false,
+        "circuit_batch_size": 64,
+        "device": "GPU",
+        "ibm_backend_name": null,
+        "max_memory_mb": 3072,
+        "max_parallel_threads": 2,
+        "method": "density_matrix",
+        "one_qubit_error": 0.0,
+        "optimization_level": 0,
+        "readout_error": 0.0,
+        "shots": null,
+        "two_qubit_error": 0.0,
+        "use_ibm_hardware": false
+      },
+      "circuit": {
+        "ansatz_reps": 3,
+        "entanglement": true,
+        "logit_scale": 1.0,
+        "n_features": 6,
+        "reuploads": 2
+      },
+      "classical_baselines": false,
+      "data": {
+        "fold": 1,
+        "n_folds": 3,
+        "preprocessing": "refit",
+        "seed": 6304,
+        "split_strategy": "stratified_kfold",
+        "test_per_class": null,
+        "train_per_class": 333,
+        "validation_fraction": 0.2
+      },
+      "label_shuffle_control": false,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.07,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "seed": 6304,
+      "training": {
+        "batch_size": 10,
+        "evaluate_every": 10,
+        "gradient_clip": null,
+        "initialization_std": 0.1,
+        "learning_rate": 0.02,
+        "minimum_learning_rate": 0.001,
+        "patience": null,
+        "steps": 300
+      },
+      "unlearning": {
+        "alpha": 1.0,
+        "anchor_fraction": 0.25,
+        "beta": 1.0,
+        "calibration_size": 32,
+        "forget_class": 2,
+        "forget_definition": "observed",
+        "methods": [
+          "guided",
+          "uniform"
+        ],
+        "regularization": 0.01,
+        "training": {
+          "batch_size": 10,
+          "evaluate_every": 10,
+          "gradient_clip": null,
+          "initialization_std": 0.1,
+          "learning_rate": 0.02,
+          "minimum_learning_rate": 0.001,
+          "patience": null,
+          "steps": 100
+        }
+      }
+    },
+    "environment": {
+      "aer_devices": [
+        "CPU",
+        "GPU"
+      ],
+      "aer_runtime_version": "0.18.4",
+      "gpu_dependencies": {
+        "cuquantum-cu12": "24.8.0",
+        "custatevec-cu12": "1.6.0.post1",
+        "cutensor-cu12": "2.8.1",
+        "cutensornet-cu12": "2.5.0",
+        "nvidia-cublas": "13.1.1.3",
+        "nvidia-cublas-cu12": "12.9.3.13",
+        "nvidia-cuda-cccl": "13.0.85",
+        "nvidia-cuda-crt": "13.0.88",
+        "nvidia-cuda-cupti": "13.0.85",
+        "nvidia-cuda-cupti-cu12": "12.9.79",
+        "nvidia-cuda-nvcc": "13.0.88",
+        "nvidia-cuda-nvcc-cu12": "12.9.86",
+        "nvidia-cuda-nvrtc": "13.0.88",
+        "nvidia-cuda-nvrtc-cu12": "12.9.86",
+        "nvidia-cuda-runtime": "13.0.96",
+        "nvidia-cuda-runtime-cu12": "12.9.79",
+        "nvidia-cudnn-cu12": "9.28.1.4",
+        "nvidia-cudnn-cu13": "9.24.0.43",
+        "nvidia-cufft": "12.0.0.61",
+        "nvidia-cufft-cu12": "11.4.1.4",
+        "nvidia-cufile": "1.15.1.6",
+        "nvidia-curand": "10.4.0.35",
+        "nvidia-curand-cu12": "10.3.10.19",
+        "nvidia-cusolver": "12.0.4.66",
+        "nvidia-cusolver-cu12": "11.7.5.82",
+        "nvidia-cusparse": "12.6.3.3",
+        "nvidia-cusparse-cu12": "12.5.10.65",
+        "nvidia-cusparselt-cu13": "0.8.1",
+        "nvidia-libnvcomp-cu13": "5.2.0.13",
+        "nvidia-ml-py": "13.615.71",
+        "nvidia-nccl-cu12": "2.32.7",
+        "nvidia-nccl-cu13": "2.30.7",
+        "nvidia-nvimgcodec-cu13": "0.8.0.22",
+        "nvidia-nvjitlink": "13.5.37",
+        "nvidia-nvjitlink-cu12": "12.9.86",
+        "nvidia-nvshmem-cu13": "3.4.5",
+        "nvidia-nvtx": "13.0.85",
+        "nvidia-nvvm": "13.0.88"
+      },
+      "nvidia_gpu": "Tesla T4, 15360 MiB, 580.82.07",
+      "packages": {
+        "joblib": "1.6.0",
+        "matplotlib": "3.10.0",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "qiskit": "2.6.2",
+        "qiskit-aer": null,
+        "qiskit-ibm-runtime": null,
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3"
+      },
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "qiskit_aer_gpu": "0.18.4"
+    },
+    "execution": {
+      "device": "GPU",
+      "engine": "torch_exact_density_autograd_v2",
+      "gather_ms": 5.0,
+      "max_models": 6,
+      "oom_policy": "split independent models, preserve logical update",
+      "prediction_rows": 64,
+      "runtime_fingerprint": "2bbf1a5058e933be1ec04733c0e35453bef25cfcd417258cea640320965544d4",
+      "workers": 6
+    },
+    "fixed_teacher": "26fe267c31d9f51d567cbf00977bc7e15a563ca2565bd13d0e1befbe0865f21a",
+    "method": "guided",
+    "parent_run": "none_p0_seed6304_fold1_7d7d382480f13a47",
+    "problem": "fold_1_feature_randomization_7pct",
+    "reference_run": "none_p0_seed6304_fold1_b77d6cdf51c32e98",
+    "seed": 6304,
+    "stage": "noisy_unlearning",
+    "training_noise": {
+      "family": "combined",
+      "level": 0.01
+    }
+  },
+  "status": "complete"
+}

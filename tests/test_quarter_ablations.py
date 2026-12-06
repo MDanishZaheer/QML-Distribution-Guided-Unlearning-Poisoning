@@ -110,6 +110,7 @@ class QuarterAblationTests(unittest.TestCase):
             self.assertTrue(any(name.startswith("results/runs/ablation_inputs_supervised/") for name in archive.namelist()))
             self.assertTrue(any(name.startswith("data/annotated/") for name in archive.namelist()))
 
+    @patch.dict("os.environ", {"QML_CHECKPOINT_POLICY": "periodic"})
     def test_interrupted_supervised_fit_resumes_and_review_guard_is_restored(self):
         original = stages.fit_vqc
         # Interrupt both workers after the intended committed update. Otherwise

@@ -9,21 +9,22 @@ READOUT_QUBITS = (3, 4, 5)
 
 
 def build_malik_circuit(config: CircuitConfig | None = None) -> QuantumCircuit:
-    """Return an unmeasured circuit with four x inputs and distinct theta weights.
+    """Return an unmeasured circuit with recorded inputs and distinct weights.
 
     Default: two feature-map/ansatz blocks, three ansatz repetitions per block,
-    72 weights and 48 CX gates. Changing repetitions or entanglement is an ablation.
+    72 weights. Four inputs give 48 CX gates; the new six-input study gives 56.
+    The six-input encoding extends the feature chain to all six qubits.
     """
     config = config or CircuitConfig()
-    inputs = ParameterVector("x", 4)
+    inputs = ParameterVector("x", config.n_features)
     weights = ParameterVector("theta", config.n_parameters)
     circuit = QuantumCircuit(6, name="malik_vqc")
     index = 0
     for _ in range(config.reuploads):
-        for qubit in range(4):
+        for qubit in range(config.n_features):
             circuit.ry(inputs[qubit], qubit)
         if config.entanglement:
-            for first, second in ((0, 1), (1, 2), (2, 3)):
+            for first, second in zip(range(config.n_features - 1), range(1, config.n_features)):
                 circuit.cx(first, second)
                 circuit.rz(inputs[first] * inputs[second], second)
                 circuit.cx(first, second)

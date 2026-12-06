@@ -12,6 +12,7 @@ from pathlib import Path
 from threading import Lock
 from unittest.mock import patch
 from uuid import uuid4
+from functools import partial
 
 import numpy as np
 import pandas as pd
@@ -33,21 +34,17 @@ from src.models.vqc import VQC
 from src.unlearning.targets import prepare_references
 
 
-PRIMARY_RATES = (0.05, 0.10, 0.20, 0.30, 0.40, 0.50)
-RATES = tuple(sorted((*PRIMARY_RATES, 0.25)))  # 25% supplies the requested OFAT inputs.
+PRIMARY_RATES = (.01, .015, .02, .025, .03, .035, .04, .045, .05, .06, .07, .08, .09, .10)
+RATES = PRIMARY_RATES  # Zero-record and identical-record aliases are reported separately.
 FRESH_STAGES = ("fresh_supervised", "fresh_unlearning")
 
 
 def base_config():
-    return ExperimentConfig(seed=DEFAULT_SEED,
-        data=DataConfig(train_per_class=140, test_per_class=None, split_strategy="stratified_kfold",
-                        n_folds=5, validation_fraction=0.2, seed=DEFAULT_SEED),
-        backend=BackendConfig(shots=None, method="statevector", device="auto"),
-        circuit=CircuitConfig(reuploads=2, ansatz_reps=3), training=TrainingConfig(steps=300),
-        unlearning=UnlearningConfig(training=TrainingConfig(steps=100)), classical_baselines=True)
+    from src.study_protocol import StudyProtocol
+    return StudyProtocol().base_config()
 
 
-def condition_configs(base, folds=(0, 1, 2, 3, 4), rates=RATES):
+def condition_configs(base, folds=(0, 1, 2), rates=RATES):
     folds, rates = tuple(folds), tuple(rates)
     if (base.seed != DEFAULT_SEED or base.data.seed != DEFAULT_SEED or base.backend.shots is not None
             or any(base.backend.noise_rates) or base.backend.use_ibm_hardware):
@@ -70,7 +67,7 @@ def condition_configs(base, folds=(0, 1, 2, 3, 4), rates=RATES):
     return result
 
 
-def study_plan(base=None, folds=(0, 1, 2, 3, 4), rates=RATES):
+def study_plan(base=None, folds=(0, 1, 2), rates=RATES):
     configs = condition_configs(base or base_config(), folds, rates)
     rows = []
     for (fold, name), config in configs.items():
@@ -149,7 +146,8 @@ def fresh_execution(root, service, label, review_guard=None):
             stack.enter_context(patch.object(artifacts, "create_run", restricted_create))
             stack.enter_context(patch.object(checkpoints, "create_run", restricted_create))
             stack.enter_context(patch.object(stages, "_identity", identity))
-            stack.enter_context(patch.object(stages, "ImagePreprocessor", UnitInputPreprocessor))
+            stack.enter_context(patch.object(stages, "ImagePreprocessor", partial(
+                UnitInputPreprocessor, n_components=service.circuit_config.n_features)))
             stack.enter_context(patch.object(stages, "VQC", factory))
             stack.enter_context(patch.object(stages, "fit_vqc", mirrored(fit)))
             stack.enter_context(patch.object(stages, "unlearn", mirrored(unlearn)))
@@ -371,19 +369,26 @@ class FreshStudy:
         return path
 
     def select_rates(self, rates=PRIMARY_RATES):
-        """Keep original primary/noise coverage; 25% remains separate ablation support."""
+        """Select explicit requested rates from this fresh study."""
         selected = copy(self)
         selected.conditions = {key: condition for key, condition in self.conditions.items()
                                if condition["config"]["poison"]["kind"] == "none"
                                or condition["config"]["poison"]["rate"] in rates}
         return selected
 
-    def ablation_problems(self, folds=None):
+    def ablation_problems(self, folds=None, rates=None):
+        """All unique primary problems by default; explicit rates select controls."""
+        from src.study_protocol import unique_condition_view
+
         folds = set(self.split_paths if folds is None else folds)
+        if not folds or not folds.issubset(self.split_paths):
+            raise ValueError("Select existing folds for the ablation study.")
+        selected = self if rates is not None else unique_condition_view(self)
         problems = []
-        for condition in self.conditions.values():
+        for condition in selected.conditions.values():
             config = experiment_config(condition["config"])
-            if config.data.fold not in folds or (config.poison.kind != "none" and config.poison.rate not in (.25, .5)):
+            if config.data.fold not in folds or (rates is not None
+                    and config.poison.kind != "none" and config.poison.rate not in rates):
                 continue
             case = "clean" if config.poison.kind == "none" else "poisoned"
             name = "clean" if case == "clean" else f"{config.poison.kind}_{config.poison.rate * 100:g}pct"
@@ -391,6 +396,8 @@ class FreshStudy:
                 condition["models"][case], condition["models"][f"retrained_{case}"],
                 condition["unlearned"][f"{case}_guided"], condition["unlearned"][f"{case}_uniform"],
                 baseline_origin="fresh_protocol"))
-        if len(problems) != 5 * len(folds):
-            raise ValueError("Ablations require clean and both attacks at 25%/50% in each selected fold.")
+        if rates is not None and len(problems) != (1 + 2 * len(rates)) * len(folds):
+            raise ValueError("Ablations require clean and both attacks at every selected component-study rate.")
+        if {problem.fold for problem in problems} != folds:
+            raise ValueError("Ablation inputs are missing a selected fold.")
         return problems

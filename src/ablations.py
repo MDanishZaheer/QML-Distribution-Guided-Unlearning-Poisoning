@@ -363,7 +363,8 @@ def run_study(review, problems, execution, *, force_retrain=False, baseline_chec
     protocol = {"version": 1, "original_report": review.report_path.relative_to(root).as_posix(),
                 "original_source": review.source_fingerprint, "problems": [problem.key for problem in problems],
                 "teachers": [problem.baseline["path"].name for problem in problems],
-                "sweeps": SWEEPS, "seed": DEFAULT_SEED, "updates": 100,
+                "sweeps": SWEEPS, "seed": DEFAULT_SEED,
+                "updates": problems[0].config.unlearning.training.steps,
                 "code_fingerprint": source, "environment": environment, "execution": asdict(execution)}
     study_id = fingerprint(protocol)[:16]
     destination = root / "results/ablations" / study_id

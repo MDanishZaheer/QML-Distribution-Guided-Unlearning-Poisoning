@@ -97,13 +97,13 @@ class FeatureRandomizationTests(unittest.TestCase):
         self.assertFalse(np.intersect1d(processor.fit_sample_ids_, self.splits.test.sample_ids).size)
         np.testing.assert_array_equal(unit_inputs(np.zeros((1, 28, 28))), np.zeros((1, 784)))
 
-    def test_planned_five_fold_counts_and_probe_are_not_trained_parents(self):
-        plan = study_plan()
-        self.assertEqual(len(plan), 265)
-        self.assertEqual((plan.stage == "supervised").sum(), 115)
-        self.assertEqual((plan.stage == "unlearning").sum(), 150)
-        self.assertEqual(plan.condition.nunique(), 15)
-        self.assertEqual(set(plan.fold), set(range(5)))
+    def test_explicit_toy_plan_and_probe_are_not_trained_parents(self):
+        plan = study_plan(self.config, folds=(0,), rates=(.25, .5))
+        self.assertEqual(len(plan), 18)
+        self.assertEqual((plan.stage == "supervised").sum(), 8)
+        self.assertEqual((plan.stage == "unlearning").sum(), 10)
+        self.assertEqual(plan.condition.nunique(), 5)
+        self.assertEqual(set(plan.fold), {0})
         problem = benchmark_problem(self.config, self.splits)
         self.assertIn("untrained_probe", str(problem.parent["path"]))
         with TemporaryDirectory() as directory:
@@ -187,6 +187,7 @@ class FeatureRandomizationTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "missing or changed"):
                 FreshStudy(root, index)
 
+    @patch.dict("os.environ", {"QML_CHECKPOINT_POLICY": "periodic"})
     def test_interruption_preserves_completed_models_and_resumes_optimizer(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)

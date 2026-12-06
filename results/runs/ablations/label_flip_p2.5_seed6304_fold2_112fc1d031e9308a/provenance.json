@@ -1,0 +1,77 @@
+{
+  "code_fingerprint": "33e7d93dcd55487c2da052c79771c5a2ebc228bd84a46782cc524e646971032f",
+  "environment": {
+    "aer_devices": [
+      "CPU"
+    ],
+    "aer_runtime_version": "0.18.4",
+    "nvidia_gpu": "Tesla T4, 15360 MiB, 580.82.07",
+    "packages": {
+      "joblib": "1.6.0",
+      "matplotlib": "3.10.0",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "qiskit": "2.6.2",
+      "qiskit-aer": "0.18.4",
+      "qiskit-ibm-runtime": null,
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3"
+    },
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "qiskit_aer_gpu": null
+  },
+  "execution": {
+    "circuit_batch_size": 2048,
+    "device": "CPU",
+    "gather_ms": 2,
+    "gpu_parameter_batching": false,
+    "memory_mb": 2842,
+    "runtime_binding": false,
+    "threads": 2,
+    "workers": 3
+  },
+  "method": "guided",
+  "parent_artifacts": {
+    "checkpoints/model.json": "ea5c1b47b7b6fb8368513b5d34c2bb29140746446af586bf63a63e9ad06713d6",
+    "checkpoints/model.npz": "776cebfb57439c838e667ac9449fb1962d008f75828cc359918fb4a5e42448f2",
+    "checkpoints/model.resume.json": "22f18b69485a8a6076e69653e650049f37b38db2e1c83f087ac5cf4f26fa1e4a",
+    "checkpoints/model.resume.json.receipt.json": "d351c23535390667496f79c35154bb8e2ea6bf63054decacbd06fa1086b2d007",
+    "classical_models.joblib": "9b52304f9f47d62d74ef1e5c7298625a010c0fa09c19e479a6873d469279e980",
+    "config.json": "75188b872cd302716bd4cd558368cccb917a00f51066c6d28f02c50ac5a0ab3e",
+    "features.npz": "eaa7e495ee510e67de67c21a2e048584a5524b740666034704f0a661829c85ee",
+    "histories/model.csv": "70f9b6b1d26a38b2230413dcda7d42909bbbde716adf5e0db572519f385bfc22",
+    "history.csv": "57a3c19e87f891ea68f433b9da90648285029fa9febe5d07e2ffebe93103fd6f",
+    "metrics.json": "b41eddaef2d517046a0784672c43cb21256acec917391bc5fa463761f2c077ff",
+    "predictions.npz": "5c58cb92ce3c19d51884e08f0f2780b8e291cb181c32ba11ba49f876fd4acf2d",
+    "preprocessing.joblib": "21ed30fc61c45a12e8079df859b06270adaffeee51d142d67d8e48514d5dd279",
+    "preprocessing.json": "6f0235cf80c7982056274c82e74f46ece0e461adc510e14093bf5ec04e8ad608",
+    "provenance.json": "60a24de11a92ef707300a3df2fac63aa6317759faf9eb7bfbfb9159f84bb77a8",
+    "resources.json": "5a6a3015cb05c6e5f247d1de319a183efec2aca4a994075429a0af8d67c225b4",
+    "source.zip": "5db5735a3daa950f73f1883cf82462e719a24f994164238b21eae2968fdf26cf",
+    "weights.npz": "c5d064705cd82056122d5594a2f5cd0774618618acaadde20e0e1d6e5bffa308"
+  },
+  "parent_run": "none_p0_seed6304_fold2_5925ec9e32d47b66",
+  "reference_run": "none_p0_seed6304_fold2_4338830d19619c43",
+  "stage": "focused_guided_ablation",
+  "teacher_artifacts": {
+    "checkpoints/model.json": "cce4a09947a6f88c0337209665984824e6e3f0b5541b8fb0c7192b92c9ad9416",
+    "checkpoints/model.npz": "c486fcc396ac8ced3f52a678df3fbd5e277e8731b4b23c114777f5d02f13af0a",
+    "checkpoints/model.resume.json": "e9b736b4f83ef26f107d83a635cad33b548ef13241dfd8451f46a5b713eb3c72",
+    "checkpoints/model.resume.json.receipt.json": "619663dcb8f76479197ce41bf467c4e007e6c7fd17467a27ca1c827a241092bf",
+    "config.json": "1bf19f583b0e5f395cec1dda4ce3483ff471302e366383c5c1837d900e877b29",
+    "histories/model.csv": "fde983b4cbcfe0ef1d32caf6ae59601bbda03e495fa999c7168dc689de00538d",
+    "history.csv": "5bc7bb36545b2b3c861a190ce931b9d6c62c3910f50d5dc47788c94bc6eec16b",
+    "metrics.json": "70b588d7716a8e1db93ef20b7d8ec7c8ec4398b18c8467a9bd43b9e11ead3da1",
+    "predictions.npz": "ea16f2d92870bcd345788f1dd3f828f690abbbb62caba7329c650f2286d49174",
+    "preprocessing.joblib": "fef7bdbc09643332f13b98700912b394d0b5a907079c47bb84f5c4fbbd0d8aa1",
+    "preprocessing.json": "6f0235cf80c7982056274c82e74f46ece0e461adc510e14093bf5ec04e8ad608",
+    "provenance.json": "39ec23c5d705ddf920468b5580d50c9ccdfe80c92e03820fc7cdefbdf6bbb44b",
+    "references.npz": "2eef5ce380752c9f6b866ddf57b70b4f98a306d2c23c65f9b2ad675c2c6ab37d",
+    "resources.json": "a560313563b40f71cb83dfe489de2f67024f91ea13cd37c9adb87060faf467fe",
+    "source.zip": "5db5735a3daa950f73f1883cf82462e719a24f994164238b21eae2968fdf26cf",
+    "training_references.json": "bbe22e25aefa927c3975520a3d92aeda99b39da298c93c4d377e57bbbc880e6c",
+    "weights.npz": "9b11336dfef5fb06dcfa9f7e931cb7424ca1416ebd91da52bc95f3407bf593fd"
+  },
+  "teacher_run": "none_p0_seed6304_fold2_c37c397460d31997"
+}

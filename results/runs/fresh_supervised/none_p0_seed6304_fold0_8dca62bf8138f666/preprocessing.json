@@ -1,0 +1,29 @@
+{
+  "angle_range": [
+    0.0,
+    3.141592653589793
+  ],
+  "clip": true,
+  "explained_variance_ratio": [
+    0.303038870712748,
+    0.13095252469874957,
+    0.0677894076711634,
+    0.05500702239170626,
+    0.046270692054626826,
+    0.02723366719254397
+  ],
+  "input_policy": {
+    "adaptation": "Malik six-qubit angle circuit and class-level forgetting; not amplitude encoding or binary sampling",
+    "angle_scaling": "training-fitted MinMaxScaler [0, pi], clip=True",
+    "eligible_class": 2,
+    "labels_preserved": true,
+    "normalization": "all clean/corrupt inputs divided by 255 then per-record L2 normalized before PCA",
+    "pca": "training-only components recorded in circuit.n_features and preprocessing artifacts; refit policy",
+    "replacement": "full 784-vector, real N(0, 0.1**2), then unit L2 norm",
+    "source": "https://github.com/yutuer21/quantum-machine-unlearning/blob/main/src/datar.py",
+    "version": "real_gaussian_unit_input_v1",
+    "zero_input": "leave a zero vector unchanged"
+  },
+  "n_fit_samples": 338,
+  "total_explained_variance": 0.630292184721538
+}

@@ -1,0 +1,28 @@
+{
+  "candidates": [
+    {
+      "circuit_batch_size": 2048,
+      "device": "CPU",
+      "gather_ms": 2,
+      "gpu_parameter_batching": false,
+      "gradient_requests_per_second": 1.2373019199335287,
+      "memory_mb": 2842,
+      "passed": true,
+      "runtime_binding": false,
+      "seconds": 2.4246305219999726,
+      "threads": 2,
+      "workers": 3
+    }
+  ],
+  "selected": {
+    "circuit_batch_size": 2048,
+    "device": "CPU",
+    "gather_ms": 2,
+    "gpu_parameter_batching": false,
+    "memory_mb": 2842,
+    "runtime_binding": false,
+    "threads": 2,
+    "workers": 3
+  },
+  "synthetic_only": true
+}

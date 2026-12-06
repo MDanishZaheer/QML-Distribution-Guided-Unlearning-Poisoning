@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "memory": {
+        "max_successful_gradient_models": 3,
+        "oom_splits": 0,
+        "peak_allocated_bytes": 506616832,
+        "peak_reserved_bytes": 610271232
+      },
+      "models": 3,
+      "models_per_second": 9.647835512123017,
+      "safe_memory": true,
+      "seconds": 0.31095057499999257
+    },
+    {
+      "memory": {
+        "max_successful_gradient_models": 6,
+        "oom_splits": 0,
+        "peak_allocated_bytes": 945624576,
+        "peak_reserved_bytes": 1071644672
+      },
+      "models": 6,
+      "models_per_second": 10.838352255132827,
+      "safe_memory": true,
+      "seconds": 0.5535896840000305
+    }
+  ],
+  "runtime": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda": "13.0",
+    "deterministic_algorithms": true,
+    "device": "cuda:0",
+    "dtype": "complex128/float64",
+    "engine": "torch_exact_density_autograd_v2",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208,
+    "numpy": "2.4.6",
+    "python": "3.13.16",
+    "source": {
+      "src/config.py": "171fbf9aab6bb25d5c5f63c93e360de1da03a27e14de4b63452c14c95f54de1c",
+      "src/models/circuits.py": "62997aaa2a3a65e6e412e1fdf1898481fa94eec5b31b7895e1c71188d7c581e1",
+      "src/models/torch_schedule.py": "672116887bb8bca0e524f1fcbe2cc3996ee4abb95d39652b4c48674d45b8bf76",
+      "tools/torch_density_probe.py": "545382f6eb5fe6883204b9584599e7737d38373c8db2c55932ff6f0d164e3d75",
+      "tools/torch_noisy_service.py": "f7bdf0a7d6d5e8001008b5a8585c538ceabdd4666d8b602e1d9c688c373a145e",
+      "tools/torch_noisy_worker.py": "39d685ab0083bb2d52fb4efef5b52ab0f679fcbbc01c2bff9d0ba89936c60ab6"
+    },
+    "torch": "2.14.1+cu130"
+  },
+  "selected": {
+    "device": "GPU",
+    "engine": "torch_exact_density_autograd_v2",
+    "gather_ms": 5.0,
+    "max_models": 6,
+    "oom_policy": "split independent models, preserve logical update",
+    "prediction_rows": 64,
+    "runtime_fingerprint": "2bbf1a5058e933be1ec04733c0e35453bef25cfcd417258cea640320965544d4",
+    "workers": 6
+  },
+  "synthetic_only": true
+}

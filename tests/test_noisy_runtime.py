@@ -65,6 +65,7 @@ class NoisyRuntimeTests(unittest.TestCase):
         self.assertTrue(any("START" in message for message in self.messages))
         self.assertTrue(any("loaded" in message for message in self.messages))
 
+    @patch.dict("os.environ", {"QML_CHECKPOINT_POLICY": "periodic"})
     def test_interrupted_old_fit_resumes_with_new_step_heartbeat_and_same_run_path(self):
         old_fit = training.fit_vqc
         def interrupted(*args, **kwargs):

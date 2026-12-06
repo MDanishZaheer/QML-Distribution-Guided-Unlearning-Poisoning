@@ -1,0 +1,75 @@
+{
+  "ablation_planning_hours": [
+    7,
+    9
+  ],
+  "already_present_exact_model_files": 6786,
+  "archive_noisy_training_enabled": false,
+  "changed_import_files": [],
+  "combined_fit_planning_hours": [
+    12,
+    18
+  ],
+  "duplicate_configurations": 0,
+  "fixed_weight_noise_jobs_excluded_from_fit_counts": true,
+  "fixed_weight_noise_runtime_not_benchmarked": true,
+  "latest_cohort_repeats_19_already_completed_configurations": true,
+  "mechanism_planning_hours": [
+    0.5,
+    1
+  ],
+  "missing_import_files": [],
+  "new_files_needed_on_identical_import": 0,
+  "noisy_estimate_scope": "Estimate from saved short T4 FP64 gradient benchmark, not completed new-study noisy fits.",
+  "noisy_planning_hours": [
+    4,
+    8
+  ],
+  "notebook_execution_record": "results/reviews/execution_20261204T153654903836Z/execution.json",
+  "observed_cohort_timing": [
+    {
+      "fits_per_hour": 58.24588777070255,
+      "index": "c986beeb16c3d016",
+      "measured_new_fits": 377,
+      "measured_wall_hours": 6.4725599425,
+      "projected_training_hours": 7.021954950881963,
+      "recorded_unique_fits": 563,
+      "remaining_in_cohort": 409,
+      "workers": 3
+    },
+    {
+      "fits_per_hour": 60.84397046753303,
+      "index": "8f88f936614ea7f4",
+      "measured_new_fits": 358,
+      "measured_wall_hours": 5.883902665277778,
+      "projected_training_hours": 7.034386426644941,
+      "recorded_unique_fits": 544,
+      "remaining_in_cohort": 428,
+      "workers": 6
+    }
+  ],
+  "original_manifests_unchanged": 471,
+  "planned_fits": {
+    "ablations": 972,
+    "mechanisms": 36,
+    "noisy_training": 285,
+    "primary": 285
+  },
+  "predictions_generated": false,
+  "remaining_fits": {
+    "ablations": 409,
+    "mechanisms": 36,
+    "noisy_training": 285,
+    "primary": 0
+  },
+  "total_planned": 1578,
+  "total_remaining": 730,
+  "total_verified": 848,
+  "training_performed": false,
+  "verified_fits": {
+    "ablations": 563,
+    "mechanisms": 0,
+    "noisy_training": 0,
+    "primary": 285
+  }
+}

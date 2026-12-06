@@ -197,7 +197,9 @@ class FocusedAblationTests(unittest.TestCase):
                 baseline = tables["summary"].loc[tables["summary"].parameter == "baseline"].iloc[0]
                 self.assertAlmostEqual(row.delta_retained_accuracy, candidate.retained_accuracy - baseline.retained_accuracy)
             figures = comparison_figures(tables)
-            self.assertEqual(len(figures), 4)
+            # This fixture varies only alpha; default lambda/beta rows do not
+            # establish an executed sweep for those parameters.
+            self.assertEqual(set(figures), {"ablation_alpha"})
             for figure in figures.values():
                 plt.close(figure)
             destination = export_study(index_path, self.root)
@@ -216,7 +218,7 @@ class FocusedAblationTests(unittest.TestCase):
 
     def test_drive_backup_flushes_interruption_and_preserves_newer_local_progress(self):
         durable, local = self.root / "drive/model.resume.json", self.root / "runtime/model.resume.json"
-        mirror = CheckpointMirror(durable)
+        mirror = CheckpointMirror(durable, policy="periodic")
         mirror.enabled, mirror.local = True, local
         with self.assertRaises(KeyboardInterrupt):
             with mirror as progress_file:
@@ -224,7 +226,7 @@ class FocusedAblationTests(unittest.TestCase):
                 raise KeyboardInterrupt("synthetic runtime interrupt")
         self.assertEqual(load_json(durable)["step"], 2)
         save_json(local, {"identity": "test", "step": 3})
-        resumed = CheckpointMirror(durable)
+        resumed = CheckpointMirror(durable, policy="periodic")
         resumed.enabled, resumed.local = True, local
         with resumed as progress_file:
             self.assertEqual(load_json(progress_file)["step"], 3)

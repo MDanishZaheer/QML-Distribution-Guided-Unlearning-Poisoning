@@ -30,6 +30,7 @@ class CheckpointSession:
 
     force_retrain: bool = False
     _runs: dict = field(default_factory=dict, init=False, repr=False)
+    _catalog: dict = field(default_factory=dict, init=False, repr=False)
 
     def owns(self, run):
         return run is not None and Path(run["path"]).resolve() in self._runs.values()
@@ -40,7 +41,16 @@ class CheckpointSession:
         key = (str(directory), fingerprint(identity))
         path = self._runs.get(key)
         if path is None and reuse and not self.force_retrain:
-            matches = matching_manifests(directory, identity)
+            if directory not in self._catalog:
+                catalog = {}
+                for file in directory.glob("*/manifest.json"):
+                    manifest = load_json(file)
+                    if manifest.get("status") != "retired":
+                        catalog.setdefault(fingerprint(manifest["identity"]), []).append((file.parent, manifest))
+                for matches in catalog.values():
+                    matches.sort(key=lambda item: item[1]["created_utc"], reverse=True)
+                self._catalog[directory] = catalog
+            matches = self._catalog[directory].get(fingerprint(identity), [])
             if matches:
                 path = matches[0][0]
         if path is not None:

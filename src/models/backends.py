@@ -145,8 +145,8 @@ class CircuitExecutor:
     def run(self, features: np.ndarray, weights: np.ndarray) -> np.ndarray:
         """Evaluate aligned rows: one four-feature input and one weight vector each."""
         features, weights = np.asarray(features, float), np.asarray(weights, float)
-        if features.ndim != 2 or features.shape[1] != 4:
-            raise ValueError("features must have shape (n, 4).")
+        if features.ndim != 2 or features.shape[1] != len(self.input_parameters):
+            raise ValueError(f"features must have shape (n, {len(self.input_parameters)}).")
         if weights.shape != (len(features), len(self.weight_parameters)):
             raise ValueError("weights must have shape (n, number_of_weights).")
         if not np.isfinite(features).all() or not np.isfinite(weights).all():

@@ -5,6 +5,7 @@ from threading import Event, Thread, Lock
 import json
 import os
 import hashlib
+import tempfile
 from datetime import datetime, timezone
 from uuid import uuid4
 
@@ -50,21 +51,27 @@ def _publish_checkpoint(path, content):
 
 
 class CheckpointMirror:
-    """Save each update directly, or use an explicitly configured runtime mirror.
+    """Keep optimizer updates local; publish to durable storage after a model fit.
 
-    By default the optimizer writes atomically to its final project path.
-    Set QML_RUNTIME_CHECKPOINT_DIR to a fast scratch directory to enable periodic
-    backups (default 5 s). Normal interruption flushes the last complete update.
-    Losing the scratch filesystem can lose updates since the last backup.
+    The default model_complete policy has no timer or intermediate uploads.
+    A failed/interrupted fit stays runtime-local. Completed fits are published
+    before their final artifact bundles are marked complete. The optional
+    periodic policy is retained for explicitly selected recovery experiments.
     """
 
-    def __init__(self, durable_path, interval=5.0):
+    def __init__(self, durable_path, interval=5.0, *, policy=None):
         self.durable = Path(durable_path)
+        self.policy = policy or os.environ.get("QML_CHECKPOINT_POLICY", "model_complete")
+        if self.policy not in ("model_complete", "periodic"):
+            raise ValueError("Checkpoint policy must be model_complete or periodic.")
         self.interval = interval
         if interval <= 0:
             raise ValueError("Checkpoint backup interval must be positive.")
         scratch = os.environ.get("QML_RUNTIME_CHECKPOINT_DIR")
+        if self.policy == "model_complete" and not scratch:
+            scratch = str(Path(tempfile.gettempdir()) / "qml_runtime_checkpoints")
         self.enabled = bool(scratch)
+        self.thread = None
         self.stop = Event()
         self.flush_lock = Lock()
         self.error = None
@@ -81,8 +88,9 @@ class CheckpointMirror:
             self._flush_unlocked()
 
     def flush_now(self):
-        """Publish initial state immediately, in addition to periodic/final backups."""
-        self._flush()
+        """Only the explicitly selected periodic policy publishes intermediate states."""
+        if self.policy == "periodic":
+            self._flush()
 
     def _flush_unlocked(self):
         if not self.local.exists() or not self.enabled:
@@ -128,27 +136,39 @@ class CheckpointMirror:
                     _atomic_bytes(self.local, content)
             elif errors:
                 raise ValueError("No verified checkpoint generation is recoverable.") from errors[0]
-            else:
+            elif self.policy == "periodic":
                 # A forced fitting session never resumes a leftover local attempt.
                 self.local.unlink(missing_ok=True)
-            self.thread = Thread(target=self._loop, name="checkpoint-backup", daemon=True)
-            self.thread.start()
+            # A model-complete fit may reuse its own valid runtime-local state
+            # after a manual interrupt. Optimizer identity checks remain strict.
+            if self.policy == "periodic":
+                self.thread = Thread(target=self._loop, name="checkpoint-backup", daemon=True)
+                self.thread.start()
         return self.local
 
-    def __exit__(self, *args):
+    def __exit__(self, exception_type, exception, traceback):
         if self.enabled:
             self.stop.set()
-            self.thread.join()
-            self._flush()
+            if self.thread is not None:
+                self.thread.join()
+            if self.policy == "periodic" or exception_type is None:
+                self._flush()
             if self.error is not None:
                 raise RuntimeError("Checkpoint backup failed; runtime progress remains available.") from self.error
 
 
-def verify_checkpoint_storage(root):
+def verify_checkpoint_storage(root, *, require_drive=False):
     """Exercise atomic save, read-back and recovery on the selected durable filesystem."""
     root = Path(root).resolve()
     if not root.is_dir():
         raise FileNotFoundError(f"Project directory does not exist: {root}")
+    drive_verified = None
+    if require_drive:
+        mount = Path("/content/drive")
+        drive_verified = mount.is_mount() and root.is_relative_to((mount / "MyDrive").resolve())
+        if not drive_verified:
+            raise RuntimeError("Colab training requires the project under mounted /content/drive/MyDrive. "
+                               "Run the Drive setup cell first; runtime-only checkpoint storage is not accepted.")
     destination = root / "results/maintenance"
     probe = destination / f"storage_probe_{uuid4().hex}.resume.json"
     mirror = CheckpointMirror(probe)
@@ -160,10 +180,15 @@ def verify_checkpoint_storage(root):
         if saved["step"] != 1:
             raise OSError("Durable checkpoint probe did not round-trip.")
         report = {"verified": True, "project_root": str(root), "runtime_mirror": mirror.enabled,
+                  "drive_mount_verified": drive_verified,
+                  "checkpoint_root": str(root / "results/runs"),
                   "verified_utc": datetime.now(timezone.utc).isoformat(),
                   "probe_sha256": hashlib.sha256(content).hexdigest(),
-                  "backup_interval_seconds": 5,
-                  "limitation": "Read-back verifies this filesystem. With a runtime mirror, scratch loss can discard updates since its last backup."}
+                  "checkpoint_policy": mirror.policy,
+                  "backup_interval_seconds": mirror.interval if mirror.policy == "periodic" and mirror.enabled else None,
+                  "limitation": "Read-back verifies this filesystem, not completion of remote Drive uploads. "
+                                "With model_complete policy, an unfinished model has no new durable optimizer checkpoint; "
+                                "runtime loss can require restarting that model. Queued Drive writes may also be lost."}
         _atomic_bytes(destination / "checkpoint_storage_check.json", json.dumps(report, indent=2).encode())
         return report
     finally:

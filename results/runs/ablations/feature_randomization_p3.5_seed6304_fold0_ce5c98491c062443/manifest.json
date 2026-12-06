@@ -1,0 +1,182 @@
+{
+  "artifact_sha256": {
+    "checkpoints/model.json": "0000b6a6b365b5c4026ccbd22e13e4cd664070efd51ee1f29e07c43c8ceb07a2",
+    "checkpoints/model.npz": "0093c3324deb56d993bb2b4f8f4cc649d891526a81aa78e7677b78e995753f51",
+    "checkpoints/model.resume.json": "7664024e0835c76406f63ef6d76756c672124a19056216df878c5d820da0a983",
+    "checkpoints/model.resume.json.receipt.json": "1e54c2a8a2eb85000c78b681b15d3a7263e41cdae18034a073af69efca971ba9",
+    "config.json": "6bedb7b41db067b4c0781e70f076cf2d0429de45f4eb4fd3a23ce88555a01e33",
+    "datasets.json": "aab43c69b3cdc7c9b2d53fdd48bda8c1898a678d6f6a612b5377d97dd091a3e4",
+    "histories/model.csv": "ed320df3d07fdd5cb3dcc6468bacb07b07dbfd33038bac65e00e467b152654c5",
+    "history.csv": "eeb8b4d3abcc6fe6f6a6443a2a212d7031ccf569531b44f1157ce83a6a935d00",
+    "metrics.json": "ecd181eba6149a182f4baee58b1caa887b98bbb027cfbc23a1f5321ad6efad72",
+    "predictions.npz": "96966b000de9d8ec23ee7980f1843100a24899b818c8303cb720d3dca9189864",
+    "preprocessing.joblib": "b9024219edaed9cb34531cbf0b6635e4340de07f38a264128a227f6a01cf2aea",
+    "preprocessing.json": "61e0948db4c32d96878cc397950d84515fb84eca789bb51970fa63d94312fbff",
+    "provenance.json": "181d98e3ebab06df5042bf053f7dac5772f81e0488a9b63b83c80709b23c1075",
+    "references.npz": "a3ec31aa228a181155db3cb36dac1e26a19911e0c9c6a5e9091795298e0a4c29",
+    "resources.json": "aa8e337d626d4ff9b34f19d38fec1b77da99ab6038bde1553347a680ad69faa4",
+    "source.zip": "5db5735a3daa950f73f1883cf82462e719a24f994164238b21eae2968fdf26cf",
+    "training_references.json": "4231e5e394965c451b5083a1cc191629d8965fcf7458bbe7c848a11dd02fe130",
+    "weights.npz": "7c6342b958de309bf931c98aed9e89d60c9a4b8ba06c1f7d256d4f88f08ab7c9"
+  },
+  "created_utc": "2026-12-01T16:46:28.657158+00:00",
+  "finished_utc": "2026-12-01T16:55:24.623066+00:00",
+  "identity": {
+    "code_fingerprint": "33e7d93dcd55487c2da052c79771c5a2ebc228bd84a46782cc524e646971032f",
+    "config": {
+      "backend": {
+        "allow_cpu_fallback": true,
+        "circuit_batch_size": 2048,
+        "device": "auto",
+        "ibm_backend_name": null,
+        "max_memory_mb": 3072,
+        "max_parallel_threads": 2,
+        "method": "statevector",
+        "one_qubit_error": 0.0,
+        "optimization_level": 0,
+        "readout_error": 0.0,
+        "shots": null,
+        "two_qubit_error": 0.0,
+        "use_ibm_hardware": false
+      },
+      "circuit": {
+        "ansatz_reps": 3,
+        "entanglement": true,
+        "logit_scale": 1.0,
+        "n_features": 6,
+        "reuploads": 2
+      },
+      "classical_baselines": true,
+      "data": {
+        "fold": 0,
+        "n_folds": 3,
+        "preprocessing": "refit",
+        "seed": 6304,
+        "split_strategy": "stratified_kfold",
+        "test_per_class": null,
+        "train_per_class": 333,
+        "validation_fraction": 0.2
+      },
+      "label_shuffle_control": false,
+      "poison": {
+        "denominator": "eligible",
+        "gaussian_std": 0.1,
+        "kind": "feature_randomization",
+        "patch_size": 3,
+        "patch_value": 255.0,
+        "rate": 0.035,
+        "seed": 6304,
+        "source_class": 0,
+        "target_class": 2
+      },
+      "seed": 6304,
+      "training": {
+        "batch_size": 10,
+        "evaluate_every": 10,
+        "gradient_clip": null,
+        "initialization_std": 0.1,
+        "learning_rate": 0.02,
+        "minimum_learning_rate": 0.001,
+        "patience": null,
+        "steps": 300
+      },
+      "unlearning": {
+        "alpha": 0.5,
+        "anchor_fraction": 0.25,
+        "beta": 1.0,
+        "calibration_size": 32,
+        "forget_class": 2,
+        "forget_definition": "observed",
+        "methods": [
+          "guided"
+        ],
+        "regularization": 0.01,
+        "training": {
+          "batch_size": 10,
+          "evaluate_every": 10,
+          "gradient_clip": null,
+          "initialization_std": 0.1,
+          "learning_rate": 0.02,
+          "minimum_learning_rate": 0.001,
+          "patience": null,
+          "steps": 100
+        }
+      }
+    },
+    "environment": {
+      "aer_devices": [
+        "CPU"
+      ],
+      "aer_runtime_version": "0.18.4",
+      "nvidia_gpu": "Tesla T4, 15360 MiB, 580.82.07",
+      "packages": {
+        "joblib": "1.6.0",
+        "matplotlib": "3.10.0",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "qiskit": "2.6.2",
+        "qiskit-aer": "0.18.4",
+        "qiskit-ibm-runtime": null,
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3"
+      },
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "qiskit_aer_gpu": null
+    },
+    "execution": {
+      "circuit_batch_size": 2048,
+      "device": "CPU",
+      "gather_ms": 2,
+      "gpu_parameter_batching": false,
+      "memory_mb": 2842,
+      "runtime_binding": false,
+      "threads": 2,
+      "workers": 3
+    },
+    "method": "guided",
+    "parent_artifacts": {
+      "checkpoints/model.json": "076a8172bf3649c4613d3d8b0ceb927e1ffcbb6a2a6b162f32d41f7bc739638b",
+      "checkpoints/model.npz": "67a3898dda84c6b71249c7610ae6c4885c6907f32f34e479cbefcd4f4b9775d3",
+      "checkpoints/model.resume.json": "be6f13543c78897a00794397926d2c9896d72eb3adf6f82b63eb0bca871c7a3d",
+      "checkpoints/model.resume.json.receipt.json": "e9fe33dd5a6359c5b4b9060dfca84f56ea13fdfcecaa8869988186b3e6cdc52b",
+      "classical_models.joblib": "eb1d1cf3210c8ce249b087d7d132948dd4425d8627f371914af30d4672eaab76",
+      "config.json": "55336255e5c8c4ddde42bfdd75357d101785e56d0ce6456965aba544e1d2ec79",
+      "features.npz": "7ff5f637f3844af92e513ac6d7446a93d80dad1b01c8bfc35d197a6e5ce6540d",
+      "histories/model.csv": "b85640e615a8ee23f74780c0c22e818c8c3aabfb26d77b38e23944b73959d357",
+      "history.csv": "8ce77c17f6ae5bfc50a4e384e60a9fd49c3b1ae8dbce8a5d0d760819a53dd879",
+      "metrics.json": "1634336cdfb2b0007f0d0515637ba195baf00c66d730207c9fb144bc33f5b1ed",
+      "predictions.npz": "2b199101bc6ec5c10512db76bc8ff9f4109e14f351ed42fa88a0029da55dc2b3",
+      "preprocessing.joblib": "b9024219edaed9cb34531cbf0b6635e4340de07f38a264128a227f6a01cf2aea",
+      "preprocessing.json": "61e0948db4c32d96878cc397950d84515fb84eca789bb51970fa63d94312fbff",
+      "provenance.json": "ce8b57c10527557f04995b8b751d6afd87f94ad538afff352b126cd45fc2bac4",
+      "resources.json": "f618321a0acbdbe38f74aab087e40410bb31225abb193c5b74f55bffb028b43c",
+      "source.zip": "5db5735a3daa950f73f1883cf82462e719a24f994164238b21eae2968fdf26cf",
+      "weights.npz": "46f43f38bcce9061c879a3d29c93288fac029cb49a32f61beb94c8edb2bb243f"
+    },
+    "parent_run": "none_p0_seed6304_fold0_90b5ed90c82f5970",
+    "reference_run": "none_p0_seed6304_fold0_e2940688e4fe60e7",
+    "stage": "focused_guided_ablation",
+    "teacher_artifacts": {
+      "checkpoints/model.json": "93ba0310039793a7753067726d59ccdc45777baee6df074130f16f1988efe158",
+      "checkpoints/model.npz": "01b0abc7becc3c58c9efb79c5fb1e2292b431cd8370d05c532d4b426afb2f541",
+      "checkpoints/model.resume.json": "d8d92f7e3022b010ff7fa5293c62bed326addfa364e11fe3a3b9ed26e8412b6d",
+      "checkpoints/model.resume.json.receipt.json": "e6254cc2c0311c3a20c255337822beda0098fdbb68c33c582dc12403a52c0441",
+      "config.json": "adbf1c495ff23a06a9dfc2877d3082400821199b8050b87418d230ddddbcb23f",
+      "histories/model.csv": "bda1e23ca46cdb450d5b5ed89c2d5112819aa29ccaa411f5059dadb44d9ad85e",
+      "history.csv": "5976fc99700981d238310f7d69be19dd0ec402b0aac2c2161f1bdbae59d6c3f7",
+      "metrics.json": "ff3a56633df05ed35ea929b910b0ba4040a17a4a9217a8c430eac072ac990381",
+      "predictions.npz": "1f089a85113272cb8b0b2bad59f11f94cdcd614e0c271561e1779c31edbaeabb",
+      "preprocessing.joblib": "58d24365d6356278c057fbf4a0362f0fb8e56bdd91e5c877dd5cbeac40e474c3",
+      "preprocessing.json": "61e0948db4c32d96878cc397950d84515fb84eca789bb51970fa63d94312fbff",
+      "provenance.json": "418c0539a409335b91ee989c90da7f008bf7b5dcab0b7f269a7a56f830940ce8",
+      "references.npz": "a3eafdbeaba5924b82e32fa3ff995daa01e0324e3c54cc284ce84b813b4dd166",
+      "resources.json": "56c895f286c870b1268145a4cd680b90a818024c41f7d115f8e3c0e0aa0ad4c0",
+      "source.zip": "5db5735a3daa950f73f1883cf82462e719a24f994164238b21eae2968fdf26cf",
+      "training_references.json": "49e249e56f4ff569d5303593106b420235153aa106c8568d2a28d264e4b6afa1",
+      "weights.npz": "8c92f7303067a27f54166802f92e2fbc9a252b6c9dee8ccbf6961d10408f4810"
+    },
+    "teacher_run": "none_p0_seed6304_fold0_3a3d2252c1934cc8"
+  },
+  "status": "complete"
+}

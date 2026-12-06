@@ -98,7 +98,7 @@ def noise_tables(index_file, root):
                          [f"unlearning_delta_{m}" for m in METRICS] + [f"noise_interaction_{m}" for m in METRICS], folds)}
 
 
-def noise_figures(tables, conditions=("clean", "label_flip_50pct", "feature_randomization_50pct")):
+def noise_figures(tables, conditions=("clean", "label_flip_10pct", "feature_randomization_10pct")):
     """Selected-condition curves; every condition/rate remains in the exported tables."""
     frame = tables["summary"]
     if frame.empty:

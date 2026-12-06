@@ -20,7 +20,7 @@ def input_diagnostics(configs, splits):
     for (fold, name), config in configs.items():
         if fold not in processors:
             data = splits[fold].train
-            processors[fold] = UnitInputPreprocessor(config.seed).fit(data.images, data.sample_ids)
+            processors[fold] = UnitInputPreprocessor(config.seed, config.circuit.n_features).fit(data.images, data.sample_ids)
         variant = feature_variant(splits[fold].train, config.poison)
         selected = variant.is_poisoned
         if not selected.any():
@@ -102,7 +102,7 @@ def detailed_figures(study, fold=0):
     """Selected-fold trajectories and class errors next to the aggregate results."""
     from sklearn.metrics import ConfusionMatrixDisplay
     figures = {}
-    names = ("clean", "label_flip_50pct", "feature_randomization_50pct")
+    names = ("clean", "label_flip_10pct", "feature_randomization_10pct")
     for name in names:
         condition = study.conditions.get(f"fold_{fold}_{name}")
         if condition is None:

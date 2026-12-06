@@ -39,8 +39,8 @@ class VQC:
 
     def _validate_inputs(self, features, weights):
         features, weights = np.asarray(features, float), np.asarray(weights, float)
-        if features.ndim != 2 or features.shape[1] != 4:
-            raise ValueError("features must have shape (n, 4).")
+        if features.ndim != 2 or features.shape[1] != self.circuit_config.n_features:
+            raise ValueError(f"features must have shape (n, {self.circuit_config.n_features}).")
         if weights.shape != (self.n_parameters,):
             raise ValueError(f"Expected {self.n_parameters} weights.")
         if not np.isfinite(features).all() or not np.isfinite(weights).all():

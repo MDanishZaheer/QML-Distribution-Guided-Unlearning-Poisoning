@@ -80,7 +80,7 @@ def load_arrays(path: Path | str) -> dict[str, np.ndarray]:
 
 def source_fingerprint(root: Path | str = PROJECT_ROOT) -> str:
     root = Path(root)
-    files = sorted((root / "src").rglob("*.py")) + [root / "requirements.txt"]
+    files = sorted((root / "src").rglob("*.py")) + sorted((root / "tools").glob("*.py")) + [root / "requirements.txt"]
     digest = hashlib.sha256()
     for path in files:
         if path.exists():
@@ -93,6 +93,8 @@ def save_source_snapshot(path: Path | str):
     """Keep the exact source files available even before the project has Git commits."""
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         for file in sorted((PROJECT_ROOT / "src").rglob("*.py")):
+            archive.write(file, file.relative_to(PROJECT_ROOT).as_posix())
+        for file in sorted((PROJECT_ROOT / "tools").glob("*.py")):
             archive.write(file, file.relative_to(PROJECT_ROOT).as_posix())
         archive.write(PROJECT_ROOT / "requirements.txt", "requirements.txt")
 

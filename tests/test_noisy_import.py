@@ -76,6 +76,20 @@ class NoisyImportTests(unittest.TestCase):
             archive.write(self.root / "requirements.txt", "requirements.txt")
         self.assertEqual(source_digest(path), artifacts.source_fingerprint(self.root))
 
+    def test_current_source_fingerprint_includes_helper_code(self):
+        (self.root / "src").mkdir()
+        (self.root / "tools").mkdir()
+        (self.root / "src/algorithm.py").write_text("# synthetic algorithm\n")
+        (self.root / "tools/worker.py").write_text("raise AssertionError('do not execute')\n")
+        (self.root / "requirements.txt").write_text("synthetic-only\n")
+        path = self.root / "source.zip"
+        with ZipFile(path, "w") as archive:
+            for name in ("src/algorithm.py", "tools/worker.py", "requirements.txt"):
+                archive.write(self.root / name, name)
+        self.assertEqual(source_digest(path), artifacts.source_fingerprint(self.root))
+        (self.root / "tools/worker.py").write_text("# changed execution helper\n")
+        self.assertNotEqual(source_digest(path), artifacts.source_fingerprint(self.root))
+
     def test_unsafe_zip_members_and_case_duplicates_are_rejected(self):
         for names in (("../outside",), ("/absolute",), ("a\\b",), ("C:/drive",), ("a.json", "A.json")):
             buffer = BytesIO()
