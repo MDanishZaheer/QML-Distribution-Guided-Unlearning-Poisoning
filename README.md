@@ -2,7 +2,7 @@
 
 The research question is: **At what levels of training-data poisoning, if any, does distribution-guided quantum machine unlearning begin to lose effectiveness, and which components contribute to any observed degradation?** Robustness and an undetected threshold are valid outcomes.
 
-`main_project.ipynb` is the single entry point for execution, tables, figures and interpretation. It uses numbered research steps and short cells. Reusable code belongs under `src/`; Phase 2 remains deferred.
+`main_project.ipynb` is the single entry point for execution, tables, figures and interpretation. It uses numbered research steps and short cells. Reusable code belongs under `src/`. Sections 1–10 preserve the MNIST study; Section 11 reviews Fashion-MNIST, and Section 12 displays both datasets separately.
 
 ## Project layout
 
@@ -73,7 +73,39 @@ The completed noisy index is `results/noisy_training/95e65142cfa0e945/study.json
 
 Tables and PNG/PDF figures are written under `results/updated_studies/<id>/analysis/`. The notebook displays the circuit, poisoning examples, PCA diagnostics, primary outcomes, paired poisoning effects, parameter ablations, mechanism controls, fixed-weight noise and noisy-training outcomes. Verified CSV caches avoid rereading thousands of raw predictions in later reviews.
 
-## Execute or resume a study
+## Fashion-MNIST saved results alongside MNIST
+
+Fashion-MNIST has a separate checksum-bound selection at
+`results/datasets/fashion_mnist/selection.json`. It does not replace the MNIST
+master, model bundles or ablation selection. Its original master is
+`results/updated_studies/fashion_mnist/classes_0_1_6_two_attacks_v4/88253d0d4942f653/study.json`.
+Models retain their recorded relative paths under `results/runs/`; raw images,
+memberships and annotated inputs retain their paths under `data/`.
+
+The verified Fashion archive supplies **246 primary fits, 972 nondefault parameter
+ablations, 36 teacher controls and six completed noisy supervised/retraining fits**:
+**1,260 of 1,500 planned fits**. The remaining 240 noisy fits are not available in
+this download. No noisy unlearning/deployment results are substituted or generated.
+Six unfinished noisy starts are retained as recovery-only bytes under the import
+audit. The original partial noisy index keeps `complete=False`.
+
+Original Fashion labels 0/1/6 map to model labels 0/1/2: retain T-shirt/top and
+Trouser, forget every original Shirt. Label flipping changes selected Shirts to
+T-shirt/top; randomization replaces selected Shirt inputs while preserving labels.
+The same selected Shirt IDs are used for both attacks at a matched fold/rate.
+Retraining removes all true Shirts, including relabeled ones, allowing one retained
+reference per fold in each training regime. MNIST instead flips 0 to 2 and removes
+observed-label-2 records. State these protocol differences in cross-dataset claims;
+the notebook keeps their fold statistics separate.
+
+Fashion tables and PNG/PDF figures are exported to
+`results/datasets/fashion_mnist/analysis/`. Separate-dataset comparison tables and
+figures are exported to `results/datasets/comparison/analysis/`. Root saved review
+does not train missing Fashion fits. The separately running `Colab/` execution
+copy remains unchanged. Actual noiseless training used GPU Aer; the six completed
+noisy models used the PyTorch FP64 exact-density engine on Tesla T4.
+
+## Execute or resume the MNIST study
 
 To execute deliberately, restart the kernel and set `SAVED_RESULTS_ONLY=False`. The five stage flags then enable primary training, parameter ablations, mechanism controls, noisy training and fixed-weight noise evaluation. Disable individual stage flags to defer them. MNIST downloads require an enabled download flag and a missing raw archive.
 
@@ -111,6 +143,13 @@ Noisy training and unlearning use **PyTorch FP64 exact density evolution/autodif
 Counts are planned, calculated from realized memberships. Classical baselines and fixed-weight prediction jobs are separate. Parameter sweeps use noiseless Aer; noisy optimization uses default unlearning parameters.
 
 Report retained accuracy, digit-wise recall, forgotten confidence, retraining KL, targets, paired effects, resources and completed coverage together. Three folds/one seed describe fold variability. Aliases/shared references are not independent replications. Behavioral forgetting is not certified deletion; synthetic noise is not calibrated hardware evidence; quantum superiority is not assumed.
+
+## Planned extensions
+
+- Complete the remaining Fashion-MNIST noisy fits in its original execution environment, then reassess trends alongside the preserved MNIST results. Current imported Fashion coverage and protocol differences are recorded above.
+- Explore **[FaLW](https://arxiv.org/abs/2601.18650v2)** as a candidate adaptation for **instance-level unlearning**. Start with a feasibility pilot and compare with retraining after removing the exact requested records. Expand only if pilot outcomes are plausible and reproducible. FaLW remains unimplemented. Instance-level evaluation must preserve other examples from the same classes rather than seek whole-class suppression.
+
+These extensions do not change the registered MNIST protocol, current fit counts, or saved checkpoints. The presentation is finished; further slide updates are out of scope.
 
 ## Software checks
 

@@ -646,9 +646,13 @@ def main():
         "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
         "language_info": {"name": "python", "version": "3.12"}},
         "nbformat": 4, "nbformat_minor": 5}
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from tools.add_fashion_notebook import add_fashion_cells
+    add_fashion_cells(notebook)
     destination = Path(__file__).resolve().parents[1] / "main_project.ipynb"
     destination.write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Wrote {len(cells)} unexecuted notebook cells: {destination}")
+    print(f"Wrote {len(notebook['cells'])} unexecuted notebook cells: {destination}")
 
 
 if __name__ == "__main__":

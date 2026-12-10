@@ -1,0 +1,181 @@
+{
+  "artifact_sha256": {
+    "checkpoints/model.json": "a0251373bba4fb4bf074080d2e620c8ed311ba7e226e8dcb457933c22f1c614d",
+    "checkpoints/model.npz": "5e4ef2db55297a0e9dd92a971a9c4e23bc61b7311ce477a2db85b9a018fb1972",
+    "checkpoints/model.resume.json": "99331d7a633c09f2d1a75bda967157c1475d28382b5e5972825002d7a15e4d6b",
+    "checkpoints/model.resume.json.receipt.json": "65218e764f7e81797be2d5bdac45a3e67983b2ac35683c129b7a2c62f72bb3bc",
+    "config.json": "fc5b320f67e435c9640d09725370ea75546dd50cfe9f9d1854090595a41a8736",
+    "features.npz": "f19e69be907eb16ffee4605a97778b8c50e56eed819d094c70dd4705f13b7951",
+    "histories/model.csv": "340073ce7cf1c058ff43643834edecdf9a1de4be3fd993a6eed5ddadefe23d15",
+    "history.csv": "d3f0a038d1cb6acb8e75664500b1ffce2a602b51aefae5183c275dd0b77edfd4",
+    "metrics.json": "bd1d7a2f6a54f1aedd90eedcef7ce7d5ba7baed253ed499a3ce59db84b81e70f",
+    "predictions.npz": "8febcd5c994d204b814ead6b03732c1b37850001efed44871c5135d6ebaf5556",
+    "preprocessing.joblib": "1eca6a409ac4dc6cd7a1f23f9938595496630c0919f515ad7b679f52e7a23406",
+    "preprocessing.json": "ffb0de19613e2fe332a88e164b1f13964d97a62d6a520a0dfed98d22311e75ce",
+    "provenance.json": "de2a58107f9d3a6ec35e918a05cf26f7cab1311459f62e6243c14114a5f94f77",
+    "resources.json": "22876be6ed34ed0e4525cf74b694ccb7b9d18e94298c00f54bbeeeb133b27520",
+    "source.zip": "8ae8f9f5129f4de3d282125ce5ec0d83c7a5af6eb386d879bc7a4d8689d683e3",
+    "weights.npz": "7b8cbfbae2aa0b75ed28a336eef2fc435789f135135eb7d4a2f5213c7d168b68"
+  },
+  "created_utc": "2026-12-10T06:20:25.702250+00:00",
+  "finished_utc": "2026-12-10T06:27:20.827603+00:00",
+  "identity": {
+    "code_fingerprint": "0cccda3036d2adccb83b8c5332084b4047512d056e4bc3ff8338e4acf5e513dd",
+    "config": {
+      "backend": {
+        "allow_cpu_fallback": false,
+        "circuit_batch_size": 32,
+        "device": "GPU",
+        "ibm_backend_name": null,
+        "max_memory_mb": 3072,
+        "max_parallel_threads": 2,
+        "method": "density_matrix",
+        "one_qubit_error": 0.0,
+        "optimization_level": 0,
+        "readout_error": 0.0,
+        "shots": null,
+        "two_qubit_error": 0.0,
+        "use_ibm_hardware": false
+      },
+      "circuit": {
+        "ansatz_reps": 3,
+        "entanglement": true,
+        "logit_scale": 1.0,
+        "n_features": 6,
+        "reuploads": 2
+      },
+      "classical_baselines": false,
+      "data": {
+        "dataset": "fashion_mnist",
+        "fold": 1,
+        "n_folds": 3,
+        "preprocessing": "refit",
+        "seed": 6304,
+        "source_classes": [
+          0,
+          1,
+          6
+        ],
+        "split_strategy": "stratified_kfold",
+        "test_per_class": null,
+        "train_per_class": 333,
+        "validation_fraction": 0.2
+      },
+      "poison": {
+        "kind": "none",
+        "rate": 0.0
+      },
+      "seed": 6304,
+      "training": {
+        "batch_size": 10,
+        "evaluate_every": 10,
+        "gradient_clip": null,
+        "initialization_std": 0.1,
+        "learning_rate": 0.02,
+        "minimum_learning_rate": 0.001,
+        "patience": null,
+        "steps": 300
+      }
+    },
+    "environment": {
+      "aer_devices": [
+        "CPU",
+        "GPU"
+      ],
+      "aer_runtime_version": "0.18.4",
+      "gpu_dependencies": {
+        "cuquantum-cu12": "24.8.0",
+        "custatevec-cu12": "1.6.0.post1",
+        "cutensor-cu12": "2.9.0",
+        "cutensornet-cu12": "2.5.0",
+        "nvidia-cublas": "13.1.1.3",
+        "nvidia-cublas-cu12": "12.9.3.13",
+        "nvidia-cuda-cccl": "13.0.85",
+        "nvidia-cuda-crt": "13.0.88",
+        "nvidia-cuda-cupti": "13.0.85",
+        "nvidia-cuda-cupti-cu12": "12.9.79",
+        "nvidia-cuda-nvcc": "13.0.88",
+        "nvidia-cuda-nvcc-cu12": "12.9.86",
+        "nvidia-cuda-nvrtc": "13.0.88",
+        "nvidia-cuda-nvrtc-cu12": "12.9.86",
+        "nvidia-cuda-runtime": "13.0.96",
+        "nvidia-cuda-runtime-cu12": "12.9.79",
+        "nvidia-cudnn-cu12": "9.28.1.4",
+        "nvidia-cudnn-cu13": "9.24.0.43",
+        "nvidia-cufft": "12.0.0.61",
+        "nvidia-cufft-cu12": "11.4.1.4",
+        "nvidia-cufile": "1.15.1.6",
+        "nvidia-curand": "10.4.0.35",
+        "nvidia-curand-cu12": "10.3.10.19",
+        "nvidia-cusolver": "12.0.4.66",
+        "nvidia-cusolver-cu12": "11.7.5.82",
+        "nvidia-cusparse": "12.6.3.3",
+        "nvidia-cusparse-cu12": "12.5.10.65",
+        "nvidia-cusparselt-cu13": "0.8.1",
+        "nvidia-libnvcomp-cu13": "5.2.0.13",
+        "nvidia-ml-py": "13.615.71",
+        "nvidia-nccl-cu12": "2.32.7",
+        "nvidia-nccl-cu13": "2.30.7",
+        "nvidia-nvimgcodec-cu13": "0.8.0.22",
+        "nvidia-nvjitlink": "13.5.37",
+        "nvidia-nvjitlink-cu12": "12.9.86",
+        "nvidia-nvshmem-cu13": "3.4.5",
+        "nvidia-nvtx": "13.0.85",
+        "nvidia-nvvm": "13.0.88"
+      },
+      "nvidia_gpu": "Tesla T4, 15360 MiB, 580.82.07",
+      "packages": {
+        "joblib": "1.6.0",
+        "matplotlib": "3.10.0",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "qiskit": "2.6.2",
+        "qiskit-aer": null,
+        "qiskit-ibm-runtime": null,
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3"
+      },
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "qiskit_aer_gpu": "0.18.4"
+    },
+    "execution": {
+      "device": "GPU",
+      "engine": "torch_exact_density_autograd_v2",
+      "gather_ms": 5.0,
+      "max_models": 6,
+      "oom_policy": "split independent models, preserve logical update",
+      "prediction_rows": 32,
+      "runtime_fingerprint": "b970647c385134b51a17b08bee624a613c88f125ae2f5605e4cdf7aafb6c132f",
+      "workers": 6
+    },
+    "frozen_numeric_features": "aeeaf54e929745d412031c023701904f0f868ecb3419c02cf701fae0d7ac7652",
+    "historical_artifacts": {
+      "checkpoints/model.json": "061716ff246ec2a83640c8e2bbc2c705321467c8e1d2da21db440a6e4f0523d8",
+      "checkpoints/model.npz": "16d75c3ac759b66f074afb6d09a4b353d0d1e7b435f2cdf4cec1c20a99fcfcd4",
+      "checkpoints/model.resume.json": "af42a2d402d6f3b839216f61217a3968ea2c53e1ef050593d5df7fe88d800b53",
+      "checkpoints/model.resume.json.receipt.json": "ba3a96fb349936994843c9575fc644c048bc8f80e3c54d5cd714ae2dd7b4dc9d",
+      "classical_models.joblib": "a705ab23a8da59ac776efbe4d5ead3082b710e1c34316805a7430262aa787157",
+      "config.json": "b681540c10b619f0bcfff815d901580b823d0d3f8b56b957d875cab18576a2d9",
+      "features.npz": "f19e69be907eb16ffee4605a97778b8c50e56eed819d094c70dd4705f13b7951",
+      "histories/model.csv": "41bfd0c89e7f0f68adba7696d2cc94181bbeef305463d05d59c448b9d9ad6706",
+      "history.csv": "046110f3bedc3cde072b0a8ea2ec1e94a4dcce71e8ed874d5ce34e9c3bc93153",
+      "metrics.json": "c0e60fdfb23c5e3f83629b26c43835fce6a26207a24109a94847eca981f21994",
+      "predictions.npz": "9922067b623041368fff611ba4f4fb865f45cdce43dce3c1dacd96555e84f812",
+      "preprocessing.joblib": "1eca6a409ac4dc6cd7a1f23f9938595496630c0919f515ad7b679f52e7a23406",
+      "preprocessing.json": "ffb0de19613e2fe332a88e164b1f13964d97a62d6a520a0dfed98d22311e75ce",
+      "provenance.json": "28e8302d3ba97c92eb2f95b17a1d4ee2c842d16a00be106652c921eceba15f19",
+      "resources.json": "4190aa7d937cc17559349d95011161facaae875eaf169fab7bb919ef405effa6",
+      "source.zip": "8ae8f9f5129f4de3d282125ce5ec0d83c7a5af6eb386d879bc7a4d8689d683e3",
+      "weights.npz": "163e3ae847bb190dcbf80ed16c8702b8cbec56b3ff6044fa4622c7116b3134fe"
+    },
+    "historical_problem": "none_p0_seed6304_fold1_32c3ae8410268497",
+    "seed": 6304,
+    "stage": "noisy_supervised",
+    "training_noise": {
+      "family": "combined",
+      "level": 0.01
+    }
+  },
+  "status": "complete"
+}

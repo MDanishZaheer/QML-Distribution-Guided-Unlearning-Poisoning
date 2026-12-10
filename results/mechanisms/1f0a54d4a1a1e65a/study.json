@@ -1,0 +1,1009 @@
+{
+  "audits": [
+    {
+      "clean_teacher_q_0": 0.5293529698037486,
+      "clean_teacher_q_1": 0.47064703019625154,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 0,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.011623798906038355,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5520662933290428,
+      "normal_q_1": 0.4479337066709572,
+      "normal_q_2": 0.0,
+      "problem": "fold_0_feature_randomization_shirt_10pct",
+      "target_l1_shift": 0.04542664705058852
+    },
+    {
+      "clean_teacher_q_0": 0.5293529698037486,
+      "clean_teacher_q_1": 0.47064703019625154,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 0,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.0011091913744046094,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5293500492218898,
+      "normal_q_1": 0.4706499507781103,
+      "normal_q_2": 0.0,
+      "problem": "fold_0_feature_randomization_shirt_1pct",
+      "target_l1_shift": 5.84116371754595e-06
+    },
+    {
+      "clean_teacher_q_0": 0.5293529698037486,
+      "clean_teacher_q_1": 0.47064703019625154,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 0,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.011508064700167483,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5144705040985735,
+      "normal_q_1": 0.48552949590142636,
+      "normal_q_2": 0.0,
+      "problem": "fold_0_feature_randomization_shirt_5pct",
+      "target_l1_shift": 0.02976493141034986
+    },
+    {
+      "clean_teacher_q_0": 0.5293529698037486,
+      "clean_teacher_q_1": 0.47064703019625154,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 0,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.004726987723360023,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5366737779030704,
+      "normal_q_1": 0.46332622209692964,
+      "normal_q_2": 0.0,
+      "problem": "fold_0_label_flip_shirt_to_tshirt_10pct",
+      "target_l1_shift": 0.014641616198643681
+    },
+    {
+      "clean_teacher_q_0": 0.5293529698037486,
+      "clean_teacher_q_1": 0.47064703019625154,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 0,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.0004096276721716587,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5274668948275479,
+      "normal_q_1": 0.47253310517245195,
+      "normal_q_2": 0.0,
+      "problem": "fold_0_label_flip_shirt_to_tshirt_1pct",
+      "target_l1_shift": 0.0037721499524010493
+    },
+    {
+      "clean_teacher_q_0": 0.5293529698037486,
+      "clean_teacher_q_1": 0.47064703019625154,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 0,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.0041386655130773,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5338995656088239,
+      "normal_q_1": 0.466100434391176,
+      "normal_q_2": 0.0,
+      "problem": "fold_0_label_flip_shirt_to_tshirt_5pct",
+      "target_l1_shift": 0.009093191610150875
+    },
+    {
+      "clean_teacher_q_0": 0.5646971412402025,
+      "clean_teacher_q_1": 0.4353028587597974,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 1,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.013094646361171641,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5491469945560853,
+      "normal_q_1": 0.4508530054439148,
+      "normal_q_2": 0.0,
+      "problem": "fold_1_feature_randomization_shirt_10pct",
+      "target_l1_shift": 0.031100293368234666
+    },
+    {
+      "clean_teacher_q_0": 0.5646971412402025,
+      "clean_teacher_q_1": 0.4353028587597974,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 1,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.006163255413738609,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.552260216545515,
+      "normal_q_1": 0.44773978345448495,
+      "normal_q_2": 0.0,
+      "problem": "fold_1_feature_randomization_shirt_1pct",
+      "target_l1_shift": 0.024873849389375036
+    },
+    {
+      "clean_teacher_q_0": 0.5646971412402025,
+      "clean_teacher_q_1": 0.4353028587597974,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 1,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.014697058709794038,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5299670975182745,
+      "normal_q_1": 0.4700329024817254,
+      "normal_q_2": 0.0,
+      "problem": "fold_1_feature_randomization_shirt_5pct",
+      "target_l1_shift": 0.06946008744385601
+    },
+    {
+      "clean_teacher_q_0": 0.5646971412402025,
+      "clean_teacher_q_1": 0.4353028587597974,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 1,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.0013375531896425595,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5599532506096151,
+      "normal_q_1": 0.44004674939038496,
+      "normal_q_2": 0.0,
+      "problem": "fold_1_label_flip_shirt_to_tshirt_10pct",
+      "target_l1_shift": 0.009487781261174999
+    },
+    {
+      "clean_teacher_q_0": 0.5646971412402025,
+      "clean_teacher_q_1": 0.4353028587597974,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 1,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.00034144840516612114,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5643662848140251,
+      "normal_q_1": 0.435633715185975,
+      "normal_q_2": 0.0,
+      "problem": "fold_1_label_flip_shirt_to_tshirt_1pct",
+      "target_l1_shift": 0.0006617128523550564
+    },
+    {
+      "clean_teacher_q_0": 0.5646971412402025,
+      "clean_teacher_q_1": 0.4353028587597974,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 1,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.0007311969974974783,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.56208180347071,
+      "normal_q_1": 0.43791819652929004,
+      "normal_q_2": 0.0,
+      "problem": "fold_1_label_flip_shirt_to_tshirt_5pct",
+      "target_l1_shift": 0.005230675538985152
+    },
+    {
+      "clean_teacher_q_0": 0.5429490766734285,
+      "clean_teacher_q_1": 0.45705092332657143,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 2,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.00914394180042284,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5332625679208325,
+      "normal_q_1": 0.4667374320791675,
+      "normal_q_2": 0.0,
+      "problem": "fold_2_feature_randomization_shirt_10pct",
+      "target_l1_shift": 0.019373017505192103
+    },
+    {
+      "clean_teacher_q_0": 0.5429490766734285,
+      "clean_teacher_q_1": 0.45705092332657143,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 2,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.00823172402961466,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5416801050538348,
+      "normal_q_1": 0.45831989494616515,
+      "normal_q_2": 0.0,
+      "problem": "fold_2_feature_randomization_shirt_1pct",
+      "target_l1_shift": 0.0025379432391874346
+    },
+    {
+      "clean_teacher_q_0": 0.5429490766734285,
+      "clean_teacher_q_1": 0.45705092332657143,
+      "clean_teacher_q_2": 0.0,
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 2,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.00850842738236455,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5426510402053516,
+      "normal_q_1": 0.45734895979464846,
+      "normal_q_2": 0.0,
+      "problem": "fold_2_feature_randomization_shirt_5pct",
+      "target_l1_shift": 0.0005960729361539352
+    },
+    {
+      "clean_teacher_q_0": 0.5429490766734285,
+      "clean_teacher_q_1": 0.45705092332657143,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 2,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.000710112571496973,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5461686645132129,
+      "normal_q_1": 0.4538313354867871,
+      "normal_q_2": 0.0,
+      "problem": "fold_2_label_flip_shirt_to_tshirt_10pct",
+      "target_l1_shift": 0.006439175679568698
+    },
+    {
+      "clean_teacher_q_0": 0.5429490766734285,
+      "clean_teacher_q_1": 0.45705092332657143,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 2,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.0006202023142018979,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5475248234800272,
+      "normal_q_1": 0.45247517651997293,
+      "normal_q_2": 0.0,
+      "problem": "fold_2_label_flip_shirt_to_tshirt_1pct",
+      "target_l1_shift": 0.00915149361319717
+    },
+    {
+      "clean_teacher_q_0": 0.5429490766734285,
+      "clean_teacher_q_1": 0.45705092332657143,
+      "clean_teacher_q_2": 0.0,
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 2,
+      "forgotten_true_zeros": 0,
+      "mean_anchor_kl_to_clean_teacher": 0.0009031226298538178,
+      "n_anchors": 90,
+      "n_calibration": 32,
+      "n_forget": 177,
+      "normal_q_0": 0.5474074617067788,
+      "normal_q_1": 0.45259253829322127,
+      "normal_q_2": 0.0,
+      "problem": "fold_2_label_flip_shirt_to_tshirt_5pct",
+      "target_l1_shift": 0.008916770066700441
+    }
+  ],
+  "complete": true,
+  "protocol": {
+    "code_fingerprint": "0cccda3036d2adccb83b8c5332084b4047512d056e4bc3ff8338e4acf5e513dd",
+    "controls": [
+      "clean_target_only",
+      "clean_anchors_only"
+    ],
+    "environment": {
+      "aer_devices": [
+        "CPU",
+        "GPU"
+      ],
+      "aer_runtime_version": "0.18.4",
+      "gpu_dependencies": {
+        "cuquantum-cu12": "24.8.0",
+        "custatevec-cu12": "1.6.0.post1",
+        "cutensor-cu12": "2.9.0",
+        "cutensornet-cu12": "2.5.0",
+        "nvidia-cublas": "13.1.1.3",
+        "nvidia-cublas-cu12": "12.9.3.13",
+        "nvidia-cuda-cccl": "13.0.85",
+        "nvidia-cuda-crt": "13.0.88",
+        "nvidia-cuda-cupti": "13.0.85",
+        "nvidia-cuda-cupti-cu12": "12.9.79",
+        "nvidia-cuda-nvcc": "13.0.88",
+        "nvidia-cuda-nvcc-cu12": "12.9.86",
+        "nvidia-cuda-nvrtc": "13.0.88",
+        "nvidia-cuda-nvrtc-cu12": "12.9.86",
+        "nvidia-cuda-runtime": "13.0.96",
+        "nvidia-cuda-runtime-cu12": "12.9.79",
+        "nvidia-cudnn-cu12": "9.28.1.4",
+        "nvidia-cudnn-cu13": "9.24.0.43",
+        "nvidia-cufft": "12.0.0.61",
+        "nvidia-cufft-cu12": "11.4.1.4",
+        "nvidia-cufile": "1.15.1.6",
+        "nvidia-curand": "10.4.0.35",
+        "nvidia-curand-cu12": "10.3.10.19",
+        "nvidia-cusolver": "12.0.4.66",
+        "nvidia-cusolver-cu12": "11.7.5.82",
+        "nvidia-cusparse": "12.6.3.3",
+        "nvidia-cusparse-cu12": "12.5.10.65",
+        "nvidia-cusparselt-cu13": "0.8.1",
+        "nvidia-libnvcomp-cu13": "5.2.0.13",
+        "nvidia-ml-py": "13.615.71",
+        "nvidia-nccl-cu12": "2.32.7",
+        "nvidia-nccl-cu13": "2.30.7",
+        "nvidia-nvimgcodec-cu13": "0.8.0.22",
+        "nvidia-nvjitlink": "13.5.37",
+        "nvidia-nvjitlink-cu12": "12.9.86",
+        "nvidia-nvshmem-cu13": "3.4.5",
+        "nvidia-nvtx": "13.0.85",
+        "nvidia-nvvm": "13.0.88"
+      },
+      "nvidia_gpu": "Tesla T4, 15360 MiB, 580.82.07",
+      "packages": {
+        "joblib": "1.6.0",
+        "matplotlib": "3.10.0",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "qiskit": "2.6.2",
+        "qiskit-aer": null,
+        "qiskit-ibm-runtime": null,
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3"
+      },
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "qiskit_aer_gpu": "0.18.4"
+    },
+    "execution": {
+      "circuit_batch_size": 2048,
+      "device": "GPU",
+      "gather_ms": 3,
+      "gpu_parameter_batching": true,
+      "memory_mb": 1024,
+      "runtime_binding": true,
+      "threads": 1,
+      "workers": 3
+    },
+    "original_report": "results/fresh_studies/4408b6431e024ef2/study.json",
+    "parents": [
+      "none_p0_seed6304_fold0_b240341e034177e1",
+      "none_p0_seed6304_fold0_0cc67a12498c2e19",
+      "none_p0_seed6304_fold0_06401ad51b9e3901",
+      "none_p0_seed6304_fold0_bf905fcd7d3bb3f2",
+      "none_p0_seed6304_fold0_36cb3833d91ca2b5",
+      "none_p0_seed6304_fold0_a1f42cd2e04b12d6",
+      "none_p0_seed6304_fold1_3fd7acef6f034e07",
+      "none_p0_seed6304_fold1_b54799d532fcca3a",
+      "none_p0_seed6304_fold1_562d50b8de4691d2",
+      "none_p0_seed6304_fold1_334c3053e611e2ef",
+      "none_p0_seed6304_fold1_48d839edeb4a667a",
+      "none_p0_seed6304_fold1_e50717421c5a5ac6",
+      "none_p0_seed6304_fold2_2576a2227382ad60",
+      "none_p0_seed6304_fold2_b6abb1d404b70653",
+      "none_p0_seed6304_fold2_74ede7be56d9c936",
+      "none_p0_seed6304_fold2_11e1c993227ce507",
+      "none_p0_seed6304_fold2_c54abf1390205e4c",
+      "none_p0_seed6304_fold2_13f82bddc701433a"
+    ],
+    "problems": [
+      "fold_0_feature_randomization_shirt_10pct",
+      "fold_0_feature_randomization_shirt_1pct",
+      "fold_0_feature_randomization_shirt_5pct",
+      "fold_0_label_flip_shirt_to_tshirt_10pct",
+      "fold_0_label_flip_shirt_to_tshirt_1pct",
+      "fold_0_label_flip_shirt_to_tshirt_5pct",
+      "fold_1_feature_randomization_shirt_10pct",
+      "fold_1_feature_randomization_shirt_1pct",
+      "fold_1_feature_randomization_shirt_5pct",
+      "fold_1_label_flip_shirt_to_tshirt_10pct",
+      "fold_1_label_flip_shirt_to_tshirt_1pct",
+      "fold_1_label_flip_shirt_to_tshirt_5pct",
+      "fold_2_feature_randomization_shirt_10pct",
+      "fold_2_feature_randomization_shirt_1pct",
+      "fold_2_feature_randomization_shirt_5pct",
+      "fold_2_label_flip_shirt_to_tshirt_10pct",
+      "fold_2_label_flip_shirt_to_tshirt_1pct",
+      "fold_2_label_flip_shirt_to_tshirt_5pct"
+    ]
+  },
+  "records": [
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 0,
+      "method": "guided",
+      "problem": "fold_0_feature_randomization_shirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_e2b8a00235c9ae9e",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 0,
+      "method": "uniform",
+      "problem": "fold_0_feature_randomization_shirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_3e92ee3df90cc35a",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 0,
+      "method": "guided",
+      "problem": "fold_0_feature_randomization_shirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_c998d94fc40f521d",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 0,
+      "method": "uniform",
+      "problem": "fold_0_feature_randomization_shirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_f5bc159f5b4b910d",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 0,
+      "method": "guided",
+      "problem": "fold_0_feature_randomization_shirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_ccefa6957ab600b4",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 0,
+      "method": "uniform",
+      "problem": "fold_0_feature_randomization_shirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_d3be13c3b6f71c8f",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 0,
+      "method": "guided",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_3f575aac76a8a0ff",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 0,
+      "method": "uniform",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_2c52058b6c1a8e51",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 0,
+      "method": "guided",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_3f8bc8839a0d1659",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 0,
+      "method": "uniform",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_3012f28a275a087d",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 0,
+      "method": "guided",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_14bd4aa29a18e71a",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 0,
+      "method": "uniform",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold0_ac0250503eee5dde",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 1,
+      "method": "guided",
+      "problem": "fold_1_feature_randomization_shirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_9024576dfc58db3a",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 1,
+      "method": "uniform",
+      "problem": "fold_1_feature_randomization_shirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_7ef68f4ab5398f9a",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 1,
+      "method": "guided",
+      "problem": "fold_1_feature_randomization_shirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_86c5423c0b155e8d",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 1,
+      "method": "uniform",
+      "problem": "fold_1_feature_randomization_shirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_bc32fffe33fc121c",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 1,
+      "method": "guided",
+      "problem": "fold_1_feature_randomization_shirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_0417cd39d8246f2f",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 1,
+      "method": "uniform",
+      "problem": "fold_1_feature_randomization_shirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_e7a5cbc422fe6f21",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 1,
+      "method": "guided",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_9ee6d8039b981aba",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 1,
+      "method": "uniform",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_ceeb00759c6c0743",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 1,
+      "method": "guided",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_da9be8c11d0bfc1e",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 1,
+      "method": "uniform",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_1e2af49558b2fd50",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 1,
+      "method": "guided",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_36da94259f662179",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 1,
+      "method": "uniform",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold1_0eecbff549d5d316",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 2,
+      "method": "guided",
+      "problem": "fold_2_feature_randomization_shirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_23c18bb27ae17cb9",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 2,
+      "method": "uniform",
+      "problem": "fold_2_feature_randomization_shirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_15c5d606c06fada2",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 2,
+      "method": "guided",
+      "problem": "fold_2_feature_randomization_shirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_1cd57f0a2dc5180e",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 2,
+      "method": "uniform",
+      "problem": "fold_2_feature_randomization_shirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_3bee7cb12940e242",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 2,
+      "method": "guided",
+      "problem": "fold_2_feature_randomization_shirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_6cffc5048aec49c1",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 2,
+      "method": "uniform",
+      "problem": "fold_2_feature_randomization_shirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_82f9a5f8a1b5e4b6",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 2,
+      "method": "guided",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_64251951d6d67d6f",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 2,
+      "method": "uniform",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_521169c6c8951872",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 2,
+      "method": "guided",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_a5f70b054173b6a8",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 2,
+      "method": "uniform",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_d42f441bf581483b",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 2,
+      "method": "guided",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_8dc7a6ac124f5878",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 2,
+      "method": "uniform",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/fresh_unlearning/none_p0_seed6304_fold2_35472be6a3df39dc",
+      "status": "reused_new_study_baseline"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 0,
+      "method": "clean_anchors_only",
+      "problem": "fold_0_feature_randomization_shirt_10pct",
+      "run": "results/runs/mechanisms/feature_randomization_p10_seed6304_fold0_b0dc025a1b1a3e14",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 1,
+      "method": "clean_anchors_only",
+      "problem": "fold_1_feature_randomization_shirt_10pct",
+      "run": "results/runs/mechanisms/feature_randomization_p10_seed6304_fold1_00b2884bb59cf799",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 2,
+      "method": "clean_anchors_only",
+      "problem": "fold_2_feature_randomization_shirt_10pct",
+      "run": "results/runs/mechanisms/feature_randomization_p10_seed6304_fold2_17619965b426e089",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 0,
+      "method": "clean_anchors_only",
+      "problem": "fold_0_feature_randomization_shirt_1pct",
+      "run": "results/runs/mechanisms/feature_randomization_p1_seed6304_fold0_6a527f09e0ad631a",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 2,
+      "method": "clean_anchors_only",
+      "problem": "fold_2_feature_randomization_shirt_1pct",
+      "run": "results/runs/mechanisms/feature_randomization_p1_seed6304_fold2_da5a2eb92d58e53a",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 1,
+      "method": "clean_anchors_only",
+      "problem": "fold_1_feature_randomization_shirt_1pct",
+      "run": "results/runs/mechanisms/feature_randomization_p1_seed6304_fold1_2ef07b1e377af19d",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 0,
+      "method": "clean_anchors_only",
+      "problem": "fold_0_feature_randomization_shirt_5pct",
+      "run": "results/runs/mechanisms/feature_randomization_p5_seed6304_fold0_6e9c2f741f320c3d",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 1,
+      "method": "clean_anchors_only",
+      "problem": "fold_1_feature_randomization_shirt_5pct",
+      "run": "results/runs/mechanisms/feature_randomization_p5_seed6304_fold1_af03c14360c185d9",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 2,
+      "method": "clean_anchors_only",
+      "problem": "fold_2_feature_randomization_shirt_5pct",
+      "run": "results/runs/mechanisms/feature_randomization_p5_seed6304_fold2_8549ae2d57dd9082",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 0,
+      "method": "clean_anchors_only",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/mechanisms/label_flip_p10_seed6304_fold0_6f24618aded44685",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 1,
+      "method": "clean_anchors_only",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/mechanisms/label_flip_p10_seed6304_fold1_f1b2746a3a473a66",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 2,
+      "method": "clean_anchors_only",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/mechanisms/label_flip_p10_seed6304_fold2_e95fa9283782d80e",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 0,
+      "method": "clean_anchors_only",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/mechanisms/label_flip_p1_seed6304_fold0_3622dd56083d004e",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 1,
+      "method": "clean_anchors_only",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/mechanisms/label_flip_p1_seed6304_fold1_e2789d5ad974ec53",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 2,
+      "method": "clean_anchors_only",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/mechanisms/label_flip_p1_seed6304_fold2_dc46c28a6b9df14c",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 1,
+      "method": "clean_anchors_only",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/mechanisms/label_flip_p5_seed6304_fold1_65e5f1dfa175432c",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 0,
+      "method": "clean_anchors_only",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/mechanisms/label_flip_p5_seed6304_fold0_cbd435a10099e45a",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 2,
+      "method": "clean_anchors_only",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/mechanisms/label_flip_p5_seed6304_fold2_d52a9b742d139f80",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 0,
+      "method": "clean_target_only",
+      "problem": "fold_0_feature_randomization_shirt_10pct",
+      "run": "results/runs/mechanisms/feature_randomization_p10_seed6304_fold0_471b442d179cde30",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 1,
+      "method": "clean_target_only",
+      "problem": "fold_1_feature_randomization_shirt_10pct",
+      "run": "results/runs/mechanisms/feature_randomization_p10_seed6304_fold1_95054fbf0b8a8c14",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_10pct",
+      "fold": 2,
+      "method": "clean_target_only",
+      "problem": "fold_2_feature_randomization_shirt_10pct",
+      "run": "results/runs/mechanisms/feature_randomization_p10_seed6304_fold2_7d9be04d0b4c734b",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 0,
+      "method": "clean_target_only",
+      "problem": "fold_0_feature_randomization_shirt_1pct",
+      "run": "results/runs/mechanisms/feature_randomization_p1_seed6304_fold0_acd6df063cbd819a",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 1,
+      "method": "clean_target_only",
+      "problem": "fold_1_feature_randomization_shirt_1pct",
+      "run": "results/runs/mechanisms/feature_randomization_p1_seed6304_fold1_29c13134ce35e99b",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_1pct",
+      "fold": 2,
+      "method": "clean_target_only",
+      "problem": "fold_2_feature_randomization_shirt_1pct",
+      "run": "results/runs/mechanisms/feature_randomization_p1_seed6304_fold2_6ff0dfbc1b760d6f",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 0,
+      "method": "clean_target_only",
+      "problem": "fold_0_feature_randomization_shirt_5pct",
+      "run": "results/runs/mechanisms/feature_randomization_p5_seed6304_fold0_7924eef39d07ff54",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 2,
+      "method": "clean_target_only",
+      "problem": "fold_2_feature_randomization_shirt_5pct",
+      "run": "results/runs/mechanisms/feature_randomization_p5_seed6304_fold2_554b53bfd0a41f93",
+      "status": "trained"
+    },
+    {
+      "condition": "feature_randomization_shirt_5pct",
+      "fold": 1,
+      "method": "clean_target_only",
+      "problem": "fold_1_feature_randomization_shirt_5pct",
+      "run": "results/runs/mechanisms/feature_randomization_p5_seed6304_fold1_185b6e4b732b779d",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 1,
+      "method": "clean_target_only",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/mechanisms/label_flip_p10_seed6304_fold1_1e2e2e9af05a357e",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 2,
+      "method": "clean_target_only",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/mechanisms/label_flip_p10_seed6304_fold2_1d96bb567c1daca9",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_10pct",
+      "fold": 0,
+      "method": "clean_target_only",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_10pct",
+      "run": "results/runs/mechanisms/label_flip_p10_seed6304_fold0_1722104c73a8dc03",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 0,
+      "method": "clean_target_only",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/mechanisms/label_flip_p1_seed6304_fold0_b9e88b30756f697b",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 1,
+      "method": "clean_target_only",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/mechanisms/label_flip_p1_seed6304_fold1_f2886ad87c98db98",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_1pct",
+      "fold": 2,
+      "method": "clean_target_only",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_1pct",
+      "run": "results/runs/mechanisms/label_flip_p1_seed6304_fold2_eb50171c037aa589",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 1,
+      "method": "clean_target_only",
+      "problem": "fold_1_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/mechanisms/label_flip_p5_seed6304_fold1_e6bae07e1a35f81f",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 0,
+      "method": "clean_target_only",
+      "problem": "fold_0_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/mechanisms/label_flip_p5_seed6304_fold0_97b184c582604c37",
+      "status": "trained"
+    },
+    {
+      "condition": "label_flip_shirt_to_tshirt_5pct",
+      "fold": 2,
+      "method": "clean_target_only",
+      "problem": "fold_2_label_flip_shirt_to_tshirt_5pct",
+      "run": "results/runs/mechanisms/label_flip_p5_seed6304_fold2_761015b2c1abddeb",
+      "status": "trained"
+    }
+  ]
+}

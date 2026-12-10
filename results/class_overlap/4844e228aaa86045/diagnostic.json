@@ -1,0 +1,99 @@
+{
+  "checkpoint_type": "preprocessing_only",
+  "complete": true,
+  "data_scope": "clean_training_partitions_only",
+  "files": {
+    "class_mapping.csv": "a3cbd9008534e6b1376176acb38fb1cf4845f3566ddac24ed04a87caa6bfb261",
+    "class_overlap.csv": "e434ff0ffca1d658e0233976ae15281d1e4883b024e97fdc23d4a07ca2dfe48c",
+    "class_overlap.pdf": "2e4acf6eda36d95a7100918a2b607de75653d9091dd7c40690bab434ecf39510",
+    "class_overlap.png": "b3345e1698eea19995e9ef83ea3c1d6fede6069c2e22bde087c1a1d9087821a0",
+    "class_pca_projection.pdf": "cfa36799f5ed353217c4f469f7ba9c0df7ba14323c98ff6bcfafa057f050dd34",
+    "class_pca_projection.png": "ffab36015bcd21603d9b8360762a163e4c3e54ccbfde3a85382c91849ac14f95",
+    "pca_variance.csv": "5c7490866933c4da4de75915b67279645e57c23fc85b54676bd1df756a2dd7e0",
+    "preprocessing_fold_0.joblib": "0ee4d4beb829afb93b653d3bcc97ba09db15e1b30aea03ba8543150771df88be",
+    "preprocessing_fold_0.json": "59e50baa47c41eaa9288336939bad3f8200c8f9124f5addc107c3e40b713cf48",
+    "preprocessing_fold_1.joblib": "99e2dc8a664b1f074b76bd46c4cee515e1c3ebfdcec299e2a088edb161398e00",
+    "preprocessing_fold_1.json": "cd28b95d54ff56d442bf964fdc76fbcfea2c3494af2ea597b1b3587bb5aeae0b",
+    "preprocessing_fold_2.joblib": "ef80803ab0340e34dee36f98e9459b6af02965d6c403a2c83b2558de9291e5e9",
+    "preprocessing_fold_2.json": "ac2faf38441f93d277905f1ee56268718870c50bd60bb6c2c00329965f341235",
+    "summary.csv": "5494b2d2f2e71de9539ab29bfe529bbee76937438e67c21bfc5b5103985c8269",
+    "training_pca_projection.csv": "dc7e24f678ad545c0d5bfd943103a0c5935658a8cbadb5daf807b538884b4960"
+  },
+  "identity": {
+    "class_names": [
+      "T-shirt/top",
+      "Trouser",
+      "Shirt"
+    ],
+    "dataset": "fashion_mnist",
+    "kind": "clean_training_class_geometry",
+    "n_features": 6,
+    "seed": 6304,
+    "source_classes": [
+      0,
+      1,
+      6
+    ],
+    "sources": {
+      "src/data/dataset.py": "1c3fa6ad29dcf3f0b2198b7cd671139d052a084a657113c4eda3412864057367",
+      "src/data/fashion_mnist.py": "62326cec94926b4bf02e730a1cc81c8f333f6312a387ec2a673ca84f88195e48",
+      "src/data/feature_randomization.py": "d864c30e2a06f280d297fbeaab29209aedfd273395d80009a3e4baadb78d6ba0",
+      "src/data/preprocessing.py": "ba8e5e67bf515f732ca42d1f4d33fbc527feded80275c0e3a8bcadba4a09b4c7",
+      "src/evaluation/class_overlap.py": "7e681bb18cce9d3997cb89ec1008f011cf2206199affd2f92939d822eb4eb04f",
+      "tools/run_class_overlap.py": "6576eec1ac0b22f932e77c9a6bb086bf4b26dcbc6759476fca1318c35b919674"
+    },
+    "splits": {
+      "0": "52e08893b44bfb38a77e0687c69906858f6b681f775772e450a1de275d55e291",
+      "1": "d6c5f3f77b28ab6edfd4eef041d775f5e5a5c4fd01d666b217329a74c2220381",
+      "2": "6993ed386267ddbcecac7469517534d66ec35953f2d1bbfb3c330c726446d73e"
+    }
+  },
+  "interpretation": "Descriptive geometry in a fixed class selection. No test-based class/feature selection or causal unlearning claim.",
+  "protocol": {
+    "ablation_scope": "all_unique_primary_conditions",
+    "batch_size": 10,
+    "class_names": [
+      "T-shirt/top",
+      "Trouser",
+      "Shirt"
+    ],
+    "dataset": "fashion_mnist",
+    "label": "fashion_mnist_shirt_forgetting_six_input_v2",
+    "mechanism_rates": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "n_features": 6,
+    "n_folds": 3,
+    "per_class": 333,
+    "requested_percent": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0
+    ],
+    "seed": 6304,
+    "source_classes": [
+      0,
+      1,
+      6
+    ],
+    "supervised_steps": 300,
+    "unlearning_steps": 100,
+    "validation_fraction": 0.2
+  },
+  "quantum_models_trained": 0
+}

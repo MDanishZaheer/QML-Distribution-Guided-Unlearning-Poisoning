@@ -35,6 +35,7 @@ def protect_review(*, allow_inference=False):
     targets = [
         "src.checkpoints.CheckpointSession.open", "src.checkpoints.retire_pilot_checkpoints",
         "src.artifacts.create_run", "src.data.dataset.download_mnist",
+        "src.data.fashion_mnist.download_fashion_mnist",
         "src.data.preprocessing.ImagePreprocessor.fit",
         "src.training.fit_vqc", "src.unlearning.methods.unlearn",
         "src.models.classical.fit_classical_baselines",

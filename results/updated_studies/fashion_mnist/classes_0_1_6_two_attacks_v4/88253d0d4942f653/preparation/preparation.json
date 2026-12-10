@@ -1,0 +1,34 @@
+{
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Shirt"
+  ],
+  "dataset": "fashion_mnist",
+  "description": "Training-only preprocessing diagnostics, not trained-model findings.",
+  "files": {
+    "class_mapping.csv": "c4977e0f8bbf7a7a37ab6262bb367bb24b347a385c858a9de2b7f05395255938",
+    "class_overlap.csv": "ba42e491ced2b8aec50aeba73fb0d12b9cc3ca0f4ef0ca309eb264c97debabee",
+    "class_overlap.png": "42f0407290d8ca71ec94d30704f055df9dfd562df501d61fd1841d3cceddec88",
+    "class_pca_projection.csv": "19eb71bb7240daf77ca4b03484540a1385f358da7949acaa564c4b804a68fa82",
+    "class_pca_projection.png": "2a8b56953061268eb0fbf7267bd61510deb49cdc6cdb36f85ba8dcd96dd474f9",
+    "feature_randomization_shirt_10pct_examples.png": "be7c45d3a00a0f6ed34a384e8775e03a9176b984fd1ba539fd4df3abe48a11c5",
+    "fit_plan.csv": "67a916a8c1674f80d47e17c32162d6caccc6d31d8290f5a07a9f0789678fb9c2",
+    "input_diagnostics.csv": "ad5a29d24a81d54ffe82a8f56a12cae4e6d0f50759a046fb353f2bf178d021ec",
+    "label_flip_shirt_to_tshirt_10pct_examples.png": "ccdc85fd5ded58dd0778de15cac6071d9c72ef133d11adbdfadde116bb639ec5",
+    "memberships.csv": "0e7c295edf9c32a9a1f1a03ec35ab23421f722b3ee98ac553f37b8c177048a6c",
+    "pca_variance.csv": "015a5a4f404036e3d3452b570a63d62272045aa152760c2d86706e7f86844e03",
+    "poison_budgets.csv": "dc8207a27e6461bf56fa4084271d7744714c3daf470d4f2e5dead341f5af9d8f",
+    "training_input_changes.png": "7aadc8b0e0822d890b06fd630ffdbff1e3baa3cecbacdec8396264f4031cd427"
+  },
+  "source_classes": [
+    0,
+    1,
+    6
+  ],
+  "split_fingerprints": {
+    "0": "52e08893b44bfb38a77e0687c69906858f6b681f775772e450a1de275d55e291",
+    "1": "d6c5f3f77b28ab6edfd4eef041d775f5e5a5c4fd01d666b217329a74c2220381",
+    "2": "6993ed386267ddbcecac7469517534d66ec35953f2d1bbfb3c330c726446d73e"
+  }
+}

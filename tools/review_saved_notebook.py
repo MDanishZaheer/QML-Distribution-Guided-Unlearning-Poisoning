@@ -80,6 +80,16 @@ if noisy_index is not None:
         ['condition', 'fold', 'role', 'training_regime', 'deployment']).any()
     audit_summary['complete_noisy_fits'] = len(noisy_saved['supervised']) + len(noisy_saved['unlearned'])
     audit_summary['noisy_deployment_prediction_files'] = len(noisy_saved['evaluations'])
+if 'fashion' in globals():
+    assert fashion.index['complete']
+    assert fashion_results['ablations']['coverage'].completed.all()
+    assert len(fashion.problems) == 81
+    assert len(fashion.checked_optimizers) == int(fashion.coverage().completed.sum())
+    assert not combined_results['fold_summary'].duplicated(
+        ['dataset', 'seed', 'attack', 'poison_rate', 'model', 'metric']).any()
+    audit_summary['fashion_coverage'] = fashion.coverage().to_dict('records')
+    audit_summary['fashion_verified_model_bundles'] = len(fashion.runs)
+    audit_summary['datasets_displayed'] = ['mnist', 'fashion_mnist']
 print(json.dumps(audit_summary))
 ''')
     try:

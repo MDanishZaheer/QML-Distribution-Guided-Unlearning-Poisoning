@@ -1,0 +1,64 @@
+{
+  "changes": {
+    "forget_confidence_delta": -0.08903037454601348,
+    "forget_confidence_reduction": 0.08903037454601348,
+    "forget_recall_delta": -0.49549549549549554,
+    "retained_accuracy_delta": -0.027027027027027084
+  },
+  "models": {
+    "model": {
+      "accuracy": 0.6126126126126126,
+      "confusion_matrix": [
+        [
+          95,
+          8,
+          8
+        ],
+        [
+          7,
+          103,
+          1
+        ],
+        [
+          86,
+          19,
+          6
+        ]
+      ],
+      "forget_confidence": 0.28222964852814186,
+      "forget_recall": 0.05405405405405406,
+      "forgotten_mass_on_retained": 0.29677245334909547,
+      "n_forget": 111,
+      "n_retained": 222,
+      "n_samples": 333,
+      "recall_by_class": {
+        "0": 0.8558558558558559,
+        "1": 0.9279279279279279,
+        "2": 0.05405405405405406
+      },
+      "retained_accuracy": 0.8918918918918919
+    }
+  },
+  "reference_audit": {
+    "anchor_accuracy_observed_labels": 0.9555555555555556,
+    "anchor_accuracy_original_labels": 0.9555555555555556,
+    "n_anchors": 90,
+    "n_calibration": 32,
+    "n_forget": 177
+  },
+  "retraining_comparison": {
+    "candidate_forgotten_mass": 0.29677245334909547,
+    "conditional_kl_max": 0.08105117354961461,
+    "conditional_kl_mean": 0.016326303900801264,
+    "conditional_kl_median": 0.01118387307103011,
+    "evaluation_subset": "clean retained test",
+    "full_kl_mean": 0.014576731392781796,
+    "kl_direction": "reference || candidate",
+    "reference_forgotten_mass": 0.29610707896312666
+  },
+  "target": [
+    0.5425494945749665,
+    0.45745050542503357,
+    0.0
+  ]
+}
